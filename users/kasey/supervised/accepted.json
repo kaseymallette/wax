@@ -199,6 +199,48 @@
       ],
       "revision": "b4c288e20d30fdb30a2307432bb48a1696652769d678a4c4179ac2ff204eda7d",
       "acceptedAt": "2026-11-25T21:23:01.972Z"
+    },
+    {
+      "username": "kasey",
+      "profileId": "kasey-pop-hip-hop",
+      "weekStart": "2026-11-02",
+      "day": 1,
+      "sourceRevision": "00db38e90b8ed0d67457045d1f2da80734d39149cd2a4d74a0763ba4c666c98f",
+      "trackIds": [
+        "2b8RCiPb2rtG5AQ1FwyUZX",
+        "6igsoAR6Co9u7Rq3U7mlOD",
+        "5yrtAPrprvrdJDCTSFn91U",
+        "3dT126FgdirenOn5aDXHBE",
+        "1i2ujygcFXUBEJucbsBvKQ",
+        "4v5kAh2wWyCSuKuhMJK8u6",
+        "2wIcebwzceIwgonsDICx6P",
+        "6g1B0hd6rlT3xP3mERUnz8",
+        "54N8YQb53fKmVCNmbwoSVi",
+        "3wuCCNCnBhJlwkIJTBZFiv",
+        "3aw9iWUQ3VrPQltgwvN9Xu",
+        "3bd1f4vkL6NMwL4BRV31wA",
+        "1oTHteQbmJw15rPxPVXUTv",
+        "6PGrYbKY6I0LnKmAseNBO2",
+        "5zn1hpm9N0ylKB7kOtpCw2",
+        "15JINEqzVMv3SvJTAXAKED",
+        "0kXHpsg9SmpRqsQ4wQvQsK",
+        "2CSRrnOEELmhpq8iaAi9cd",
+        "6qa6a2fsCbLMkSIoZEfvTJ",
+        "3SKH53SPQbEnZR4cJPVaz2",
+        "5Ar7TB13XZYF6sDb6RoyWz",
+        "1myE3bHoWoSO5hyr3MxdHJ",
+        "5rPzPAaOUceS8HiAculegz",
+        "0BgPOcHQkswYenPLchHsaB",
+        "7ccC26pJ3aDG81sS4FwdXF",
+        "4SE4yewyGpOYfxfx59Yjc5",
+        "2ppAkaBj4vaL0qsFm1TOKI",
+        "6itF8MROxH2MKs5oBuvUTz",
+        "7cyBdix7HId2onf99SrJBV",
+        "53BirqAVvxjDPQCH316BNM",
+        "02PyZNzTdzA1Nbxycnv93V"
+      ],
+      "revision": "1942791f45f6acced5ba31015519fbd956ba5bae5dd3668e50ff1d7688f86fbb",
+      "acceptedAt": "2026-12-10T00:48:05.068Z"
     }
   ]
 }
