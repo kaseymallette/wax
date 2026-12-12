@@ -1,0 +1,20 @@
+# Reference CSV paths are relative to this file.
+username: kasey
+profiles:
+  - id: feminist
+    name: Feminist
+    referenceCsvPath: profiles/Feminist.csv
+    constraints:
+      femaleVocals: true
+  - id: intense
+    name: Intense
+    referenceCsvPath: profiles/Intense.csv
+  - id: eccentric
+    name: Eccentric
+    referenceCsvPath: profiles/Eccentric.csv
+  - id: confident
+    name: Confident
+    referenceCsvPath: profiles/Confident.csv
+  - id: introspective
+    name: Introspective
+    referenceCsvPath: profiles/Introspective.csv
