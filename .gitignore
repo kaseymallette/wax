@@ -21,5 +21,14 @@ users/*/state/
 
 users/*/snapshots/
 
-# Personal v2 files stay local during the v3 migration.
-users/
+# Keep personal files local; track the v3 reference config and CSVs.
+users/*
+!users/kasey/
+users/kasey/*
+!users/kasey/config.yaml
+!users/kasey/profiles/
+users/kasey/profiles/*
+!users/kasey/profiles/*.csv
+!users/kasey/playlists/
+users/kasey/playlists/*
+!users/kasey/playlists/profile-mix.csv

@@ -1,4 +1,5 @@
 import { angularPartition } from "./angularPartition";
+import { camelotDistance, camelotNumberDistance, parseCamelot } from "./camelot";
 
 const PLAYLIST_COUNT = 7;
 const KMEANS_MAX_ITERS = 25;
@@ -75,7 +76,17 @@ export type PlaylistSourceTrack = {
   albumYear?: number | null;
 };
 
-type BuildDailyPlaylistsOptions = {
+export type NearestNeighborOptions = {
+  // One wheel step contributes this much alongside standardized BPM and mood.
+  // Zero reproduces BPM/mood-only sequencing. Incomplete key coverage disables
+  // Camelot for the whole pool, rather than inventing keys or rewarding gaps.
+  camelotWeight?: number;
+  // Experimental: after two actually similar key transitions, softly favor
+  // a 3–4-number jump. BPM/mood can override this preference at any step.
+  harmonicPattern?: "similar-similar-different";
+};
+
+type BuildDailyPlaylistsOptions = NearestNeighborOptions & {
   firstTrackByPlaylist?: Record<string | number, string>;
   grouping?: "angular" | "kmeans";
 };
@@ -88,6 +99,21 @@ function distance(a: Vector2, b: Vector2): number {
   const db = a.bpm - b.bpm;
   const dm = a.mood - b.mood;
   return Math.hypot(db, dm);
+}
+
+function resolveCamelotWeight(tracks: PlaylistSourceTrack[], options: NearestNeighborOptions): number {
+  const weight = options.camelotWeight ?? 0.5;
+  if (!Number.isFinite(weight) || weight < 0) throw new Error("Camelot weight must be a finite, nonnegative number.");
+  return tracks.every(track => parseCamelot(track.camelot) !== null) ? weight : 0;
+}
+
+function transitionDistance(a: CandidateTrack, b: CandidateTrack, camelotWeight: number, preferContrast = false): number {
+  let harmonic = camelotWeight > 0 ? camelotDistance(a.track.camelot, b.track.camelot) : 0;
+  if (camelotWeight > 0 && preferContrast) {
+    const steps = camelotNumberDistance(a.track.camelot, b.track.camelot)!;
+    harmonic = Math.min(Math.abs(steps - 3), Math.abs(steps - 4));
+  }
+  return Math.hypot(distance(a.normalized, b.normalized), camelotWeight * (harmonic ?? 0));
 }
 
 function mean(values: number[]): number {
@@ -189,6 +215,8 @@ function orderClusterMembers(
   cluster: Cluster,
   playlistIndex: number,
   firstTrackByPlaylist?: Record<string | number, string>,
+  camelotWeight = 0,
+  harmonicPattern?: NearestNeighborOptions["harmonicPattern"],
 ): CandidateTrack[] {
   if (cluster.members.length <= 1) return [...cluster.members];
 
@@ -219,26 +247,58 @@ function orderClusterMembers(
   }
 
   const ordered: CandidateTrack[] = [remaining.splice(startIdx, 1)[0]];
+  let similarTransitions = 0;
   while (remaining.length > 0) {
     const current = ordered[ordered.length - 1];
     let nextIdx = 0;
     let nextDist = Number.POSITIVE_INFINITY;
 
     for (let i = 0; i < remaining.length; i += 1) {
-      const d = distance(current.normalized, remaining[i].normalized);
+      const preferContrast = harmonicPattern === "similar-similar-different" && similarTransitions >= 2;
+      const d = transitionDistance(current, remaining[i], camelotWeight, preferContrast);
       if (d < nextDist || (d === nextDist && remaining[i].track.id.localeCompare(remaining[nextIdx].track.id) < 0)) {
         nextDist = d;
         nextIdx = i;
       }
     }
 
-    ordered.push(remaining.splice(nextIdx, 1)[0]);
+    const next = remaining.splice(nextIdx, 1)[0];
+    if (camelotWeight > 0 && harmonicPattern) {
+      const steps = camelotDistance(current.track.camelot, next.track.camelot)!;
+      similarTransitions = steps <= 1 ? similarTransitions + 1 : 0;
+    }
+    ordered.push(next);
   }
 
   return ordered;
 }
 
+// Sequence one combined pool with the same normalization and greedy ordering
+// used by daily playlists, without partitioning it into seven groups.
+export function sequenceTracksNearestNeighbors<T extends PlaylistSourceTrack>(tracks: T[], firstTrackId?: string, options: NearestNeighborOptions = {}): T[] {
+  const camelotWeight = resolveCamelotWeight(tracks, options);
+  const byId = new Map(tracks.map(track => [track.id, track]));
+  if (byId.size !== tracks.length) throw new Error("Track IDs must be unique.");
+  if (firstTrackId !== undefined && !byId.has(firstTrackId)) throw new Error("The opening song must be in the playlist.");
+  const candidates = normalizeCandidates(tracks.map(track => {
+    if (!isFiniteNumber(track.bpm) || !isFiniteNumber(track.energy) || !isFiniteNumber(track.dance) || !isFiniteNumber(track.valence)) {
+      throw new Error(`Missing audio features for ${track.id}`);
+    }
+    const mood = track.energy + track.dance + track.valence;
+    return { track, raw: { bpm: track.bpm, mood }, moodValue: mood };
+  }));
+  const ordered = orderClusterMembers(
+    { centroid: { bpm: 0, mood: 0 }, members: candidates },
+    1,
+    firstTrackId === undefined ? undefined : { 1: firstTrackId },
+    camelotWeight,
+    options.harmonicPattern,
+  );
+  return ordered.map(candidate => byId.get(candidate.track.id)!);
+}
+
 export function buildDailyPlaylists(tracks: PlaylistSourceTrack[], options: BuildDailyPlaylistsOptions = {}): DailyPlaylistsResult {
+  const camelotWeight = resolveCamelotWeight(tracks, options);
   if (tracks.length < 70 || tracks.length > 700) throw new Error("A profile must contain 70–700 tracks.");
   if (new Set(tracks.map(t => t.id)).size !== tracks.length) throw new Error("Track IDs must be unique.");
   const eligibleTracks = tracks;
@@ -261,7 +321,7 @@ export function buildDailyPlaylists(tracks: PlaylistSourceTrack[], options: Buil
   const normalized = normalizeCandidates(candidatesRaw);
 
   const k = Math.min(PLAYLIST_COUNT, Math.max(1, normalized.length || 1));
-  // Group in BPM–valence space; sequencing still uses normalized BPM–Mood.
+  // Group in BPM–valence space; sequence using normalized BPM/mood and Camelot.
   let clusters: Cluster[];
   let mondaySector = 0;
   if (options.grouping === "kmeans") {
@@ -301,7 +361,7 @@ export function buildDailyPlaylists(tracks: PlaylistSourceTrack[], options: Buil
     const rank = ranked.indexOf(group) + 1;
     const playlistIndex = i + 1;
     const orderingMode = DAILY_PLAYLIST_ORDERING_MODE;
-    const ordered = orderClusterMembers(cluster, playlistIndex, options.firstTrackByPlaylist);
+    const ordered = orderClusterMembers(cluster, playlistIndex, options.firstTrackByPlaylist, camelotWeight, options.harmonicPattern);
     const tracksOut: DailyPlaylistTrack[] = ordered.map((c) => ({
       id: c.track.id,
       name: c.track.name,

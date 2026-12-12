@@ -30,14 +30,16 @@ The December run is an experiment, not a commitment to a particular weekly relea
 
 ### 1.1 Import the five curated playlists
 
-| Profile | Reference tracks | Reference playlist |
+| Profile | Reference tracks | Reference CSV |
 | --- | ---: | --- |
-| Feminist | 10 | [Spotify](https://open.spotify.com/playlist/1GMXqayQOMKOQXtt7wKHLW) |
-| Intense | 10 | [Spotify](https://open.spotify.com/playlist/6hrvrM7ricQdYXh8GfTOev) |
-| Eccentric | 10 | [Spotify](https://open.spotify.com/playlist/0OmXGuqC2jwcWCFuDa9H4C) |
-| Confident | 10 | [Spotify](https://open.spotify.com/playlist/3ou5EJCtjTzsrtlUbKv7fu) |
-| Introspective | 10 | [Spotify](https://open.spotify.com/playlist/3dbPYKoqx3OGhWMURLwOqm) |
+| Feminist | 10 | [Feminist.csv](users/kasey/profiles/Feminist.csv) |
+| Intense | 10 | [Intense.csv](users/kasey/profiles/Intense.csv) |
+| Eccentric | 10 | [Eccentric.csv](users/kasey/profiles/Eccentric.csv) |
+| Confident | 10 | [Confident.csv](users/kasey/profiles/Confident.csv) |
+| Introspective | 10 | [Introspective.csv](users/kasey/profiles/Introspective.csv) |
 | **Total** | **50** | |
+
+The [profile configuration](users/kasey/config.yaml) maps each profile to its reference CSV. CSV paths are relative to the configuration file. These versioned files are the starting reference snapshot for v3; the discovery pipeline will consume this configuration as it is implemented.
 
 These are the listener's initial five choices, not mandatory categories for other users. Feminist has one explicit requirement: female vocals. Other profiles are flexible guides to discovery.
 
@@ -105,6 +107,10 @@ Start with an inexpensive greedy nearest-neighbor sequence over the 50 selected 
 | Mood (optional) | Difference between consistently defined mood features, if reliable data exists |
 
 Start with BPM and Camelot, and experiment with weights and starting track later. Missing data must not be treated as zero or invented by the LLM. Verify a lawful, affordable source of audio features before implementation; use a simple deterministic fallback if coverage is inadequate. Sequencing is a secondary experiment, not a prerequisite for discovery.
+
+The [50-song profile mix](users/kasey/playlists/profile-mix.csv) combines all five reference profiles, starting with “Better If Worse.” It uses standardized BPM and Mood (Energy + Dance + Valence), plus Camelot wheel distance weighted at `0.5`. The selected ordering adds a soft “similar → similar → different” preference: after two consecutive transitions with Camelot distance at most one, it favors a three- or four-number jump in either direction, allowing either A or B. During that contrast step, the key penalty is distance from the preferred jump sizes instead of distance from the current key. BPM and mood still contribute, so the pattern can be overridden. Any transition outside the similar range resets the streak.
+
+The reusable nearest-neighbor function enables this preference with `harmonicPattern: "similar-similar-different"`; ordinary nearest neighbors remains its default. Setting `camelotWeight` to `0` restores BPM/mood-only ordering. If any key is missing or invalid, the entire input pool falls back to BPM/mood-only ordering. All 50 reference tracks currently have valid Camelot codes. Without a requested opener, the starting track is chosen nearest the BPM/mood center.
 
 ### 2.5 Control recurring costs
 
