@@ -1,5 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { buildDailyPlaylists } from "./dailyPlaylists";
 import { loadPreflight, readProfileTracks } from "./profileConfig";
 function tracks(n: number) { return Array.from({length:n},(_,i) => ({ id:String(i), name:`Song ${i}`, artists:"Artist", album:"", bpm:60+i%140, energy:i%101, dance:(i*3)%101, valence:(i*7)%101 })); }
@@ -37,17 +40,32 @@ test("each step follows the nearest remaining song in normalized BPM/Mood space"
     for(let i=0;i<p.trackCount-1;i++) assert.ok(p.tracks.slice(i+1).every(t=>dist(p.tracks[i],p.tracks[i+1])<=dist(p.tracks[i],t)+1e-10));
   }
 });
-test("mom's three CSVs generate all 700 songs", () => {
-  const report=loadPreflight("kaseysmom");
-  assert.equal(report.valid,true);
-  assert.deepEqual(report.profiles.map(p=>buildDailyPlaylists(readProfileTracks(p.path)).playlists.map(d=>d.trackCount)), [Array(7).fill(35),Array(7).fill(35),Array(7).fill(30)]);
+test("three temporary CSV collections generate all 700 songs", () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "wax-collections-"));
+  try {
+    const dir = path.join(root, "users", "test");
+    fs.mkdirSync(dir, { recursive: true });
+    const profiles = [245, 245, 210].map((count, i) => {
+      const masterCsvPath = `collection-${i}.csv`;
+      const rows = tracks(count).map(t => `${t.name},${t.artists},${String(i * 1000 + Number(t.id)).padStart(22, "0")},${t.bpm},${t.energy},${t.dance},${t.valence}`);
+      fs.writeFileSync(path.join(dir, masterCsvPath), "Song,Artist,Spotify Track Id,BPM,Energy,Dance,Valence\n" + rows.join("\n"));
+      return { id: `collection-${i}`, name: `Collection ${i}`, masterCsvPath };
+    });
+    fs.writeFileSync(path.join(dir, "config.json"), JSON.stringify({ username: "test", profiles }));
+    const report = loadPreflight("test", root);
+    assert.equal(report.valid, true);
+    assert.deepEqual(report.profiles.map(p => buildDailyPlaylists(readProfileTracks(p.path)).playlists.map(d => d.trackCount)), [Array(7).fill(35), Array(7).fill(35), Array(7).fill(30)]);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
 });
 
 test("weekday ranks follow mean BPM and saved opening songs follow their clusters", async () => {
   const { remapOpeningSongs } = await import("./dailyPlaylists");
   const result = buildDailyPlaylists(tracks(193));
   const ranked = [...result.playlists].sort((a,b)=>b.averageBpm-a.averageBpm);
-  assert.deepEqual(result.playlists.map(p=>p.bpmRank),[1,3,6,4,2,5,7]);
+  assert.deepEqual(result.playlists.map(p=>p.bpmRank).sort((a,b)=>a-b),[1,2,3,4,5,6,7]);
+  assert.deepEqual(buildDailyPlaylists(tracks(193), { grouping: "kmeans" }).playlists.map(p=>p.bpmRank),[1,3,6,4,2,5,7]);
   for (const p of result.playlists) {
     assert.equal(p.averageBpm,p.tracks.reduce((sum,t)=>sum+t.bpm,0)/p.trackCount);
     assert.equal(p.averageBpm,ranked[p.bpmRank-1].averageBpm);

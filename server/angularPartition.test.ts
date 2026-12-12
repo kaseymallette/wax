@@ -1,7 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { angularPartition, TAU } from "./angularPartition";
-import { readProfileTracks } from "./profileConfig";
 
 const points = (n: number) => Array.from({ length: n }, (_, i) => ({ id: String(i).padStart(4, "0"), bpm: 60 + i % 140, valence: i * 17 % 101 }));
 test("balanced coverage, reordering invariance, and nondivisible sizes", () => {
@@ -44,8 +43,8 @@ test("invalid inputs are rejected rather than silently dropped", () => {
   for (const k of [0, 1.5, 8, NaN]) assert.throws(() => angularPartition(points(7), { k }));
   assert.throws(() => angularPartition(points(7), { rotation: Infinity }));
 });
-test("real source assigns every track once to seven groups of thirty", () => {
-  const source = readProfileTracks("users/kasey/profiles/pop-hip-hop.csv");
+test("210 tracks form seven groups of thirty with centered coordinates", () => {
+  const source = points(210);
   const result = angularPartition(source);
   assert.equal(source.length, 210);
   assert.deepEqual(Array.from({ length: 7 }, (_, i) => result.points.filter(p => p.sector === i).length), Array(7).fill(30));

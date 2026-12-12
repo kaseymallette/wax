@@ -4,7 +4,7 @@ import { useTheme } from "@/lib/theme";
 import { Button } from "@/components/ui/button";
 import { Moon, Sun } from "lucide-react";
 
-export function Layout({ children }: { children: React.ReactNode }) {
+export function Layout({ children, weeklyReview = false }: { children: React.ReactNode; weeklyReview?: boolean }) {
   const [location] = useLocation();
   const { theme, toggle } = useTheme();
   const profileId = location.split("/")[2];
@@ -23,9 +23,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </div>
     </header>
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
-      <nav aria-label="Playlist workflow" className="mb-8 flex flex-wrap gap-x-5 gap-y-3 border-b border-border pb-5 sm:gap-x-8">
+      {weeklyReview ? <nav aria-label="Weekly review" className="mb-8 border-b border-border pb-5 text-sm font-semibold text-primary">Weekly review</nav> : <nav aria-label="Playlist workflow" className="mb-8 flex flex-wrap gap-x-5 gap-y-3 border-b border-border pb-5 sm:gap-x-8">
         {steps.map((step, index) => <Link key={step.label} href={step.href} aria-current={step.active ? "step" : undefined} className={`flex items-center gap-2 text-xs sm:text-sm ${step.active ? "font-semibold text-primary" : "text-muted-foreground hover:text-foreground"}`}><span className={`flex h-6 w-6 items-center justify-center rounded-full border ${step.active ? "border-primary bg-primary/10" : "border-border"}`}>{index + 1}</span>{step.label}</Link>)}
-      </nav>
+      </nav>}
       {children}
     </main>
   </div>;

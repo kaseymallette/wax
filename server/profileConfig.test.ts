@@ -12,6 +12,19 @@ function csv(count: number) {
   return "Song,Artist,Spotify Track Id,BPM,Energy,Dance,Valence\n" + Array.from({length: count}, (_, i) => `Song,Artist,${String(i).padStart(22, "0")},100,50,50,50`).join("\n");
 }
 const profile = { id: "mom-rock", name: "Rock", masterCsvPath: "rock.csv" };
+test("a fresh checkout without personal profiles reports an empty setup instead of a file error", () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "wax-empty-"));
+  try {
+    const report = loadPreflight("local", root);
+    assert.equal(report.setupRequired, true);
+    assert.equal(report.valid, false);
+    assert.deepEqual(report.errors, []);
+    assert.deepEqual(report.profiles, []);
+    assert.deepEqual(fs.readdirSync(root), []);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
 test("config rejects missing fields, duplicate IDs, empty paths and no enabled profiles", () => {
   for (const value of [{}, {username:"mom", profiles:[profile, profile]}, {username:"mom", profiles:[{...profile, masterCsvPath:""}]}, {username:"mom", profiles:[{...profile, enabled:false}]}]) {
     assert.equal(configSchema.safeParse(value).success, false);

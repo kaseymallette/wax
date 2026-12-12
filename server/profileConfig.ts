@@ -28,6 +28,7 @@ export type ProfileReport = {
 };
 export type PreflightReport = {
   username: string; configPath: string; valid: boolean; errors: string[];
+  setupRequired?: boolean;
   requiredRange: { min: number; max: number }; profiles: ProfileReport[];
 };
 
@@ -63,10 +64,14 @@ export function validateCsv(source: string): { trackCount: number; errors: strin
   return { trackCount, errors };
 }
 
-export function loadPreflight(username = process.env.WAX_USER || "kaseysmom", root = process.cwd()): PreflightReport {
+export function loadPreflight(username = process.env.WAX_USER || "local", root = process.cwd()): PreflightReport {
   const report: PreflightReport = { username, configPath: "", valid: false, errors: [], requiredRange: { min: 70, max: 700 }, profiles: [] };
   if (!slug.safeParse(username).success) { report.errors.push("WAX_USER must be a lowercase username with optional hyphens."); return report; }
   report.configPath = path.resolve(root, "users", username, "config.json");
+  if (!fs.existsSync(report.configPath)) {
+    report.setupRequired = true;
+    return report;
+  }
   try {
     const config = configSchema.parse(JSON.parse(fs.readFileSync(report.configPath, "utf8")));
     if (config.username !== username) throw new Error(`Config username must match WAX_USER (${username}).`);

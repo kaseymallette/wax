@@ -28,6 +28,15 @@ export function ProfilePreflight({ children }: { children: ReactNode }) {
     },
     refetchOnWindowFocus: true,
   });
+  if (query.data?.setupRequired) return <Layout weeklyReview>
+    <p className="collection-eyebrow"><Disc3 size={15} /> WAX WEEKLY</p>
+    <h1 className="mt-5 font-display text-4xl font-bold tracking-tight">Your next discoveries start here.</h1>
+    <p className="mt-4 max-w-xl text-muted-foreground">This will be your place to review each weekly playlist: did you like the song, and was it new to you?</p>
+    <section className="mt-8 rounded-xl border border-border p-6" aria-labelledby="weekly-empty-title">
+      <h2 id="weekly-empty-title" className="font-display text-xl font-bold">No weekly pressing yet</h2>
+      <p className="mt-2 text-muted-foreground">The first playlist and feedback controls are coming as the new discovery workflow takes shape.</p>
+    </section>
+  </Layout>;
   if (query.data?.valid && location !== "/") return <>{children}</>;
   const profiles = query.data?.profiles ?? [];
   const total = profiles.reduce((sum, profile) => sum + (profile.trackCount ?? 0), 0);
