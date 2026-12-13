@@ -41,6 +41,8 @@ The December run is an experiment, not a commitment to a particular weekly relea
 
 The [profile configuration](users/kasey/config.yaml) maps each profile to its reference CSV. CSV paths are relative to the configuration file. These versioned files are the starting reference snapshot for v3; the discovery pipeline will consume this configuration as it is implemented.
 
+The reference playlists are exported manually using [Chosic’s Spotify Playlist Exporter](https://www.chosic.com/spotify-playlist-exporter/). The supplied CSVs contain BPM, Camelot, Energy, Dance and Valence for the sequencing code. WAX calculates Mood from the exported Energy, Dance and Valence values.
+
 These are the listener's initial five choices, not mandatory categories for other users. Feminist has one explicit requirement: female vocals. Other profiles are flexible guides to discovery.
 
 Capture a versioned, human-confirmed snapshot of titles, artists and profile assignments. Some playlists have changed during planning; confirm their final contents rather than relying on an earlier tracklist. Keep reference selections separate from recommendations. Use human-supplied reference data and independently licensed metadata for AI analysis; review Spotify's developer terms before any ingestion of Spotify-derived content into a model.
@@ -202,6 +204,12 @@ API documentation: [Last.fm](https://www.last.fm/api) · [ListenBrainz](https://
 
 Normalize track and artist identifiers, deduplicate alternate releases where they represent the same recording, and preserve every retrieval path rather than discarding provenance. Keep seed relationships, release dates, query IDs, retrieval timestamps and source evidence. Filter the original reference tracks and previously recommended or known tracks where records permit. Do not assume the absence of a listening-history record proves a song is unheard.
 
+**Candidate playlist and metadata export.** Resolve candidates to Spotify track IDs and publish the deduplicated, available tracks to a separate candidate staging playlist. The Last.fm stream contributes up to 2,500 raw results before deduplication; the full inventory also includes recent-release and semantic-search candidates. Keep the staging playlist separate from the final WAX Weekly pressing.
+
+Export the candidate playlist manually through [Chosic’s Spotify Playlist Exporter](https://www.chosic.com/spotify-playlist-exporter/), then import BPM, Camelot, Energy, Dance and Valence into the inventory by Spotify track ID. Preserve each candidate’s existing profile and retrieval provenance when merging the CSV. Compare the exported IDs with the staging playlist to detect missing rows or incomplete features. Test Chosic’s coverage on the first full candidate pool; if an export limit prevents complete coverage, split the staging export into smaller playlists and merge by track ID.
+
+The candidate publisher will need batching: Spotify’s [Add Items to Playlist endpoint](https://developer.spotify.com/personal/documentation/web-api/reference/add-items-to-playlist) accepts up to 100 items per request. The current publisher handles at most 100 tracks, so extend it for larger candidate pools and verify the saved track list before export. This is planned work; the 50-song profile mix publisher does not yet implement that larger-pool workflow.
+
 Use inexpensive deterministic filtering before paid research. Test a lightweight LLM screening stage and reserve deeper song-level investigation for promising candidates. Cache eligible research findings and retain unused candidates for future runs, subject to source licensing and retention restrictions.
 
 ### 2.3 Select the first pressing
@@ -214,13 +222,15 @@ Retain the model's rationale and any ranking scores for analysis, but distinguis
 
 Start with an inexpensive greedy nearest-neighbor sequence over the 50 selected tracks. The playlist is a single combined listening experience; the profiles are retained separately in the data.
 
+Use the Chosic metadata already imported from the candidate staging playlist in Section 2.2. After selecting the final 50 tracks, sequence them with the existing code before publishing the WAX Weekly pressing. Re-export only if selected tracks were added after the candidate export or their required features are incomplete. Candidate retrieval can proceed before metadata enrichment; the imported features are then available for candidate evaluation and final sequencing.
+
 | Feature | Proposed distance |
 | --- | --- |
 | BPM | Normalized tempo difference; consider half-time and double-time equivalence |
 | Camelot key | Harmonic compatibility on the circular Camelot wheel, including compatible relative major/minor transitions |
 | Mood (optional) | Difference between consistently defined mood features, if reliable data exists |
 
-Start with BPM and Camelot, and experiment with weights and starting track later. Missing data must not be treated as zero or invented by the LLM. Verify a lawful, affordable source of audio features before implementation; use a simple deterministic fallback if coverage is inadequate. Sequencing is a secondary experiment, not a prerequisite for discovery.
+Reuse the profile mix’s BPM/Mood scoring and Camelot jump preference as the initial sequencing method, then adjust weights and starting track through listening. Check the Chosic export for missing values before sequencing. The current code requires numeric BPM, Energy, Dance and Valence; incomplete rows should be identified and corrected or re-exported before running it. A missing or invalid Camelot code falls back to BPM/Mood-only ordering for the whole input pool. Missing values must not be treated as zero or invented by the LLM. Sequencing remains separate from candidate discovery.
 
 The current [50-song profile mix](users/kasey/playlists/profile-mix.csv) is the reference-song sequencing experiment, starting with “Better If Worse.” Its implemented BPM/Mood scoring and listener-directed Camelot jumps are described in [How the profile mix is sequenced](#how-the-profile-mix-is-sequenced). This reference mix is separate from the future weekly discovery selections.
 
