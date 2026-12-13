@@ -6,7 +6,7 @@
 **Repository:** [WAX](https://github.com/kaseymallette/wax)  
 **Website:** [waxweekly.com](https://waxweekly.com/)
 
-## 1. Purpose
+## Purpose
 
 WAX is a personal, noncommercial music discovery agent. Instead of organizing recommendations around fixed genres or trying to reproduce historical listening behavior, WAX begins with a small, deliberately curated collection of songs that express different aspects of the listener's identity.
 
@@ -14,7 +14,7 @@ The aim is to discover music the listener enjoys and has not heard before, regar
 
 The redesigned WAX will publish one Spotify playlist of 50 songs each week, with ten discoveries originating from each of five profiles. The website will preserve those five groups and an archive of every weekly pressing.
 
-## 2. Development order
+## Development
 
 Create a new development branch in the existing repository (suggested name: `feat/profile-discovery`) and preserve the current implementation. Do not redesign the website until the discovery pipeline has produced an initial playlist.
 
@@ -45,7 +45,9 @@ These are the listener's initial five choices, not mandatory categories for othe
 
 Capture a versioned, human-confirmed snapshot of titles, artists and profile assignments. Some playlists have changed during planning; confirm their final contents rather than relying on an earlier tracklist. Keep reference selections separate from recommendations. Use human-supplied reference data and independently licensed metadata for AI analysis; review Spotify's developer terms before any ingestion of Spotify-derived content into a model.
 
-#### Wax Weekly - Kasey - Profile Mix
+### 1.2 Create the profile mix
+
+**Wax Weekly - Kasey - Profile Mix**
 
 [Listen on Spotify](https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a) · [Playlist CSV](users/kasey/playlists/profile-mix.csv)
 
@@ -53,7 +55,7 @@ Capture a versioned, human-confirmed snapshot of titles, artists and profile ass
 
 All 50 reference songs, in playlist order. **Mood = Energy + Dance + Valence** (raw sum, 0–300); the sequencing algorithm standardizes this value internally.
 
-##### How the profile mix is sequenced
+#### How the profile mix is sequenced
 
 The mix uses [`sequenceTracksNearestNeighbors`](server/dailyPlaylists.ts), which reuses the local app’s normalization and greedy nearest-neighbor ordering. All 50 reference songs form one candidate pool; the five profiles remain in the data but do not divide the listening order into separate groups.
 
@@ -102,62 +104,62 @@ sequenceTracksNearestNeighbors(tracks, "3TP8KZt9tJGyeBRVyDysp9", {
 
 The pattern is an explicit listening preference, not a learned model. Ordinary nearest neighbors remains the function’s default when the pattern option is omitted. Setting `camelotWeight: 0` restores BPM/Mood-only ordering. Missing or nonnumeric BPM, Energy, Dance, or Valence stops sequencing; a missing or invalid Camelot code disables key scoring and the pattern for the whole input pool. All 50 reference songs currently have valid keys. The sequence behavior is covered in [the nearest-neighbor tests](server/dailyPlaylists.test.ts) and [the Camelot tests](server/camelot.test.ts).
 
-##### Profile mix tracklist
+#### Profile mix tracklist
 
-| # | Song | Artist | Profile | BPM | Camelot | Mood |
-| ---: | --- | --- | --- | ---: | --- | ---: |
-| 1 | Better If Worse (with Matt Maeson) | HAFFWAY, Matt Maeson | Introspective | 124 | 11A | 183 |
-| 2 | Never Have I Ever | Rainbow Kitten Surprise | Introspective | 130 | 12A | 195 |
-| 3 | No Room in Frame | Death Cab for Cutie | Introspective | 125 | 12B | 180 |
-| 4 | .intoodeep. | Dead Poet Society | Intense | 125 | 4B | 177 |
-| 5 | Dirty Love | Mt. Joy | Introspective | 125 | 4A | 187 |
-| 6 | For I Am Death | The Pretty Reckless | Intense | 139 | 4A | 188 |
-| 7 | COMË N GO | Yeat | Confident | 145 | 8A | 179 |
-| 8 | BURNER PHONE | cleopatrick | Intense | 136 | 9A | 181 |
-| 9 | Landfill | Daughter | Feminist | 126 | 10A | 149 |
-| 10 | I Really Want You to Hate Me | MEG MYERS | Feminist | 124 | 6A | 156 |
-| 11 | Like a Boy | Ciara | Feminist | 132 | 5A | 185 |
-| 12 | exes | Tate McRae | Confident | 137 | 4A | 200 |
-| 13 | The Way She Looks | Two Feet | Introspective | 135 | 11A | 212 |
-| 14 | Hollywood Swinging | Kool &amp; The Gang | Confident | 111 | 11A | 201 |
-| 15 | Messy | Lola Young | Feminist | 111 | 11B | 200 |
-| 16 | Not a Mistake | NOMARKMORE | Intense | 120 | 3B | 196 |
-| 17 | Your Chaos | NOMARKMORE | Intense | 124 | 2B | 184 |
-| 18 | Weirdo | K.Flay | Eccentric | 94 | 2B | 177 |
-| 19 | Starburster | Fontaines D.C. | Eccentric | 98 | 6B | 173 |
-| 20 | When I'm Small | Phantogram | Feminist | 92 | 6B | 183 |
-| 21 | Youth | Glass Animals | Introspective | 96 | 8A | 216 |
-| 22 | Like That | Memphis Bleek | Confident | 98 | 10A | 240 |
-| 23 | Money Ain't A Thang | JAŸ-Z, Jermaine Dupri | Confident | 100 | 11A | 242 |
-| 24 | Trouble’s Coming | Royal Blood | Intense | 112 | 12A | 228 |
-| 25 | HIT ME HARDER | 3OH!3 | Eccentric | 123 | 3A | 226 |
-| 26 | Snap Out Of It | Arctic Monkeys | Eccentric | 130 | 4A | 224 |
-| 27 | Words As Weapons | Seether | Intense | 110 | 4A | 210 |
-| 28 | Piece of Me | Britney Spears | Confident | 115 | 1B | 219 |
-| 29 | Purple Hat | SOFI TUKKER | Eccentric | 94 | 11B | 217 |
-| 30 | Come Baby Come | K7 | Confident | 106 | 10B | 211 |
-| 31 | Life's a Dream | Modest Mouse | Introspective | 109 | 11B | 162 |
-| 32 | Basic Instinct | The Acid | Introspective | 118 | 9B | 154 |
-| 33 | Everybody Supports Women | SOFIA ISELLA | Feminist | 110 | 8B | 130 |
-| 34 | Stem the Flow | Paris Paloma | Feminist | 129 | 11B | 166 |
-| 35 | Get Happy | Matt Maeson | Introspective | 168 | 11B | 164 |
-| 36 | LABOUR - the cacophony | Paris Paloma | Feminist | 168 | 10A | 161 |
-| 37 | Gunpowder &amp; Lead | Miranda Lambert | Feminist | 188 | 8B | 159 |
-| 38 | The Emptiness Machine | Linkin Park | Intense | 184 | 9B | 215 |
-| 39 | Running In Circles | Dead Poet Society | Intense | 142 | 5B | 210 |
-| 40 | Come Around | M.I.A., Timbaland | Eccentric | 120 | 4B | 255 |
-| 41 | MAD GAAL | BEAM | Confident | 100 | 4A | 240 |
-| 42 | Ugly Boy | Die Antwoord | Eccentric | 102 | 3A | 210 |
-| 43 | Vampire Bat | Glass Animals | Eccentric | 90 | 4A | 221 |
-| 44 | Cold Math (settling up) | The Cowboys | Eccentric | 75 | 4A | 156 |
-| 45 | King | Florence + The Machine | Feminist | 106 | 11A | 127 |
-| 46 | Embrace | WYATT | Introspective | 80 | 12A | 85 |
-| 47 | Backseat | Balu Brigada | Eccentric | 126 | 3B | 138 |
-| 48 | WHAAT | cleopatrick | Intense | 180 | 3B | 187 |
-| 49 | Crash Out | Tinashe | Confident | 204 | 3B | 161 |
-| 50 | Baby By Me | 50 Cent, Ne-Yo | Confident | 190 | 5A | 180 |
+| # | Song | Artist | BPM | Camelot | Mood | Profile |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | Better If Worse (with Matt Maeson) | HAFFWAY, Matt Maeson | 124 | 11A | 183 | Introspective |
+| 2 | Never Have I Ever | Rainbow Kitten Surprise | 130 | 12A | 195 | Introspective |
+| 3 | No Room in Frame | Death Cab for Cutie | 125 | 12B | 180 | Introspective |
+| 4 | .intoodeep. | Dead Poet Society | 125 | 4B | 177 | Intense |
+| 5 | Dirty Love | Mt. Joy | 125 | 4A | 187 | Introspective |
+| 6 | For I Am Death | The Pretty Reckless | 139 | 4A | 188 | Intense |
+| 7 | COMË N GO | Yeat | 145 | 8A | 179 | Confident |
+| 8 | BURNER PHONE | cleopatrick | 136 | 9A | 181 | Intense |
+| 9 | Landfill | Daughter | 126 | 10A | 149 | Feminist |
+| 10 | I Really Want You to Hate Me | MEG MYERS | 124 | 6A | 156 | Feminist |
+| 11 | Like a Boy | Ciara | 132 | 5A | 185 | Feminist |
+| 12 | exes | Tate McRae | 137 | 4A | 200 | Confident |
+| 13 | The Way She Looks | Two Feet | 135 | 11A | 212 | Introspective |
+| 14 | Hollywood Swinging | Kool &amp; The Gang | 111 | 11A | 201 | Confident |
+| 15 | Messy | Lola Young | 111 | 11B | 200 | Feminist |
+| 16 | Not a Mistake | NOMARKMORE | 120 | 3B | 196 | Intense |
+| 17 | Your Chaos | NOMARKMORE | 124 | 2B | 184 | Intense |
+| 18 | Weirdo | K.Flay | 94 | 2B | 177 | Eccentric |
+| 19 | Starburster | Fontaines D.C. | 98 | 6B | 173 | Eccentric |
+| 20 | When I'm Small | Phantogram | 92 | 6B | 183 | Feminist |
+| 21 | Youth | Glass Animals | 96 | 8A | 216 | Introspective |
+| 22 | Like That | Memphis Bleek | 98 | 10A | 240 | Confident |
+| 23 | Money Ain't A Thang | JAŸ-Z, Jermaine Dupri | 100 | 11A | 242 | Confident |
+| 24 | Trouble’s Coming | Royal Blood | 112 | 12A | 228 | Intense |
+| 25 | HIT ME HARDER | 3OH!3 | 123 | 3A | 226 | Eccentric |
+| 26 | Snap Out Of It | Arctic Monkeys | 130 | 4A | 224 | Eccentric |
+| 27 | Words As Weapons | Seether | 110 | 4A | 210 | Intense |
+| 28 | Piece of Me | Britney Spears | 115 | 1B | 219 | Confident |
+| 29 | Purple Hat | SOFI TUKKER | 94 | 11B | 217 | Eccentric |
+| 30 | Come Baby Come | K7 | 106 | 10B | 211 | Confident |
+| 31 | Life's a Dream | Modest Mouse | 109 | 11B | 162 | Introspective |
+| 32 | Basic Instinct | The Acid | 118 | 9B | 154 | Introspective |
+| 33 | Everybody Supports Women | SOFIA ISELLA | 110 | 8B | 130 | Feminist |
+| 34 | Stem the Flow | Paris Paloma | 129 | 11B | 166 | Feminist |
+| 35 | Get Happy | Matt Maeson | 168 | 11B | 164 | Introspective |
+| 36 | LABOUR - the cacophony | Paris Paloma | 168 | 10A | 161 | Feminist |
+| 37 | Gunpowder &amp; Lead | Miranda Lambert | 188 | 8B | 159 | Feminist |
+| 38 | The Emptiness Machine | Linkin Park | 184 | 9B | 215 | Intense |
+| 39 | Running In Circles | Dead Poet Society | 142 | 5B | 210 | Intense |
+| 40 | Come Around | M.I.A., Timbaland | 120 | 4B | 255 | Eccentric |
+| 41 | MAD GAAL | BEAM | 100 | 4A | 240 | Confident |
+| 42 | Ugly Boy | Die Antwoord | 102 | 3A | 210 | Eccentric |
+| 43 | Vampire Bat | Glass Animals | 90 | 4A | 221 | Eccentric |
+| 44 | Cold Math (settling up) | The Cowboys | 75 | 4A | 156 | Eccentric |
+| 45 | King | Florence + The Machine | 106 | 11A | 127 | Feminist |
+| 46 | Embrace | WYATT | 80 | 12A | 85 | Introspective |
+| 47 | Backseat | Balu Brigada | 126 | 3B | 138 | Eccentric |
+| 48 | WHAAT | cleopatrick | 180 | 3B | 187 | Intense |
+| 49 | Crash Out | Tinashe | 204 | 3B | 161 | Confident |
+| 50 | Baby By Me | 50 Cent, Ne-Yo | 190 | 5A | 180 | Confident |
 
-### 1.2 Set up the research agent
+### 1.3 Set up the research agent
 
 Configure the LLM, search provider, structured response schemas, caching and run-level cost logging. Research each of the 50 songs independently before showing the model its assigned profile, to reduce label-driven rationalization.
 
@@ -170,7 +172,7 @@ Research may include:
 
 Keep documented facts, model interpretations and missing information distinct. Record sources and uncertainty. A text-only model's interpretation is not a measured audio feature or evidence that it listened to the recording.
 
-### 1.3 Induce profile descriptions
+### 1.4 Induce profile descriptions
 
 For each playlist, synthesize its ten individual song analyses. Identify recurring qualities, internal variation, possible distinguishing features and promising directions for discovery. Then synthesize across all 50 songs to identify preferences shared across profiles.
 
