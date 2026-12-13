@@ -5,13 +5,14 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/lib/theme";
+import ProfileWorkspacePage from "@/pages/ProfileWorkspacePage";
 import PlaylistsPage from "@/pages/PlaylistsPage";
-import { ProfilePreflight } from "@/components/ProfilePreflight";
 import NotFound from "@/pages/not-found";
 
 function AppRouter() {
   return (
     <Switch>
+      <Route path="/"><ProfileWorkspacePage /></Route>
       <Route path="/visualize"><PlaylistsPage stage="visualize" /></Route>
       <Route path="/visualize/:id"><PlaylistsPage stage="visualize" /></Route>
       <Route path="/organize"><PlaylistsPage /></Route>
@@ -31,7 +32,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router hook={useHashLocation}>
-            <ProfilePreflight><AppRouter /></ProfilePreflight>
+            <AppRouter />
           </Router>
         </TooltipProvider>
       </ThemeProvider>

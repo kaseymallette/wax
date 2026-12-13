@@ -1,3 +1,4 @@
+import { registerWorkspaceRoutes } from "./workspaceRoutes";
 import type { Express } from "express";
 import type { Server } from "node:http";
 import fs from "node:fs";
@@ -13,13 +14,14 @@ import { registerFirstSongMixRoutes } from "./firstSongMixRoutes";
 const running = new Set<string>();
 const failures = new Map<string, string>();
 export async function registerRoutes(server: Server, app: Express): Promise<Server> {
+  registerWorkspaceRoutes(app);
   registerFirstSongMixRoutes(app);
   app.get("/api/profiles/preflight", (_req, res) => res.json(loadPreflight()));
   app.get("/api/spotify/account", async (_req, res) => {
     try { const account = await createSpotifyPublisher().account(); res.json({ id: account.id, name: account.display_name || account.id }); }
     catch (error) { res.status(422).json({ error: (error as Error).message }); }
   });
-  app.get("/api/runtime", (_req, res) => res.json({ mode: "v2-playlists" }));
+  app.get("/api/runtime", (_req, res) => res.json({ mode: "v3-profiles" }));
   app.use("/api/playlists", (req, res, next) => {
     const report = loadPreflight();
     if (!report.valid) return res.status(422).json({ error: "Please fix the collection sources before building playlists.", report });
