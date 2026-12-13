@@ -45,6 +45,118 @@ These are the listener's initial five choices, not mandatory categories for othe
 
 Capture a versioned, human-confirmed snapshot of titles, artists and profile assignments. Some playlists have changed during planning; confirm their final contents rather than relying on an earlier tracklist. Keep reference selections separate from recommendations. Use human-supplied reference data and independently licensed metadata for AI analysis; review Spotify's developer terms before any ingestion of Spotify-derived content into a model.
 
+#### Wax Weekly - Kasey - Profile Mix
+
+[Listen on Spotify](https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a) · [Playlist CSV](users/kasey/playlists/profile-mix.csv)
+
+<a href="https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a"><img src="images/wax_weekly_kasey_profile_mix.png" alt="Wax Weekly - Kasey - Profile Mix cover art, featuring five profile records around a central WAX record" width="420"></a>
+
+All 50 reference songs, in playlist order. **Mood = Energy + Dance + Valence** (raw sum, 0–300); the sequencing algorithm standardizes this value internally.
+
+##### How the profile mix is sequenced
+
+The mix uses [`sequenceTracksNearestNeighbors`](server/dailyPlaylists.ts), which reuses the local app’s normalization and greedy nearest-neighbor ordering. All 50 reference songs form one candidate pool; the five profiles remain in the data but do not divide the listening order into separate groups.
+
+**Nearest neighbors.** Start with the requested opening song, “Better If Worse.” Score every unused song against the current song, append the lowest-scoring candidate, remove it from the pool, and repeat until all 50 songs appear once. Equal scores are resolved by Spotify track ID for a repeatable result. Each choice considers the next transition; the algorithm does not search all possible complete playlist orders.
+
+**Mood score.** The existing code calculates `Mood = Energy + Dance + Valence`, giving each component equal weight. With the supplied 0–100 features, the raw score ranges from 0 to 300. For “Better If Worse,” `81 + 54 + 48 = 183`, which is the value shown in the table. This is a composite sequencing feature, not a rating of happiness or an inferred emotional interpretation of the song.
+
+Before scoring transitions, BPM and Mood are each standardized across the entire 50-song pool:
+
+```text
+BPM_z  = (BPM − mean BPM) / BPM standard deviation
+Mood_z = (Mood − mean Mood) / Mood standard deviation
+
+transition cost = √(ΔBPM_z² + ΔMood_z² + (0.5 × key penalty)²)
+```
+
+The code uses population standard deviations. If a feature is constant, its divisor becomes 1 and its differences remain zero. Standardization lets BPM and Mood contribute on comparable scales. The Camelot weight of `0.5` is an adjustable scale factor, not a claim that key accounts for 50% of the total score.
+
+**Camelot distance.** [`camelot.ts`](server/camelot.ts) parses codes such as `8A` and measures the shortest circular distance between their numbers. The ring wraps from 12 to 1. During ordinary transitions, switching between A and B adds one step:
+
+```text
+number distance = min(|number₁ − number₂|, 12 − |number₁ − number₂|)
+ordinary key penalty = number distance + (1 if A/B changes, otherwise 0)
+```
+
+For example, `8A → 8A` costs 0 key steps; `8A → 9A`, `8A → 8B`, and `12A → 1A` each cost 1. This initially favored nearby keys throughout the mix.
+
+**Designing the jumps.** Listening preference introduced a different idea: a move such as `8A → 11A` can be welcome after a few similar transitions. The selected mix therefore uses a soft **“similar → similar → different”** pattern. The code keeps a count of consecutive transitions whose ordinary Camelot distance is 0 or 1. After two such transitions, it changes the key penalty for the next selection:
+
+```text
+contrast key penalty = min(|number distance − 3|, |number distance − 4|)
+```
+
+Three- and four-position jumps now have zero key penalty, in either direction. A/B changes add no penalty during this contrast step, so both `8A → 11A` and `8A → 11B` are eligible. BPM and Mood still contribute to the total cost and can outweigh the preference for a jump.
+
+The count follows the transitions actually selected. A similar transition extends the streak; any transition with ordinary key distance above 1 resets it. If another similar song wins while contrast is preferred, the next selection continues to favor contrast. This creates a flexible rhythm rather than requiring a jump at every third transition. The opening keys illustrate it: `11A → 12A → 12B → 4B → 4A → 4A → 8A`.
+
+The chosen configuration is:
+
+```ts
+sequenceTracksNearestNeighbors(tracks, "3TP8KZt9tJGyeBRVyDysp9", {
+  camelotWeight: 0.5,
+  harmonicPattern: "similar-similar-different",
+});
+```
+
+The pattern is an explicit listening preference, not a learned model. Ordinary nearest neighbors remains the function’s default when the pattern option is omitted. Setting `camelotWeight: 0` restores BPM/Mood-only ordering. Missing or nonnumeric BPM, Energy, Dance, or Valence stops sequencing; a missing or invalid Camelot code disables key scoring and the pattern for the whole input pool. All 50 reference songs currently have valid keys. The sequence behavior is covered in [the nearest-neighbor tests](server/dailyPlaylists.test.ts) and [the Camelot tests](server/camelot.test.ts).
+
+##### Profile mix tracklist
+
+| # | Song | Artist | Profile | BPM | Camelot | Mood |
+| ---: | --- | --- | --- | ---: | --- | ---: |
+| 1 | Better If Worse (with Matt Maeson) | HAFFWAY, Matt Maeson | Introspective | 124 | 11A | 183 |
+| 2 | Never Have I Ever | Rainbow Kitten Surprise | Introspective | 130 | 12A | 195 |
+| 3 | No Room in Frame | Death Cab for Cutie | Introspective | 125 | 12B | 180 |
+| 4 | .intoodeep. | Dead Poet Society | Intense | 125 | 4B | 177 |
+| 5 | Dirty Love | Mt. Joy | Introspective | 125 | 4A | 187 |
+| 6 | For I Am Death | The Pretty Reckless | Intense | 139 | 4A | 188 |
+| 7 | COMË N GO | Yeat | Confident | 145 | 8A | 179 |
+| 8 | BURNER PHONE | cleopatrick | Intense | 136 | 9A | 181 |
+| 9 | Landfill | Daughter | Feminist | 126 | 10A | 149 |
+| 10 | I Really Want You to Hate Me | MEG MYERS | Feminist | 124 | 6A | 156 |
+| 11 | Like a Boy | Ciara | Feminist | 132 | 5A | 185 |
+| 12 | exes | Tate McRae | Confident | 137 | 4A | 200 |
+| 13 | The Way She Looks | Two Feet | Introspective | 135 | 11A | 212 |
+| 14 | Hollywood Swinging | Kool &amp; The Gang | Confident | 111 | 11A | 201 |
+| 15 | Messy | Lola Young | Feminist | 111 | 11B | 200 |
+| 16 | Not a Mistake | NOMARKMORE | Intense | 120 | 3B | 196 |
+| 17 | Your Chaos | NOMARKMORE | Intense | 124 | 2B | 184 |
+| 18 | Weirdo | K.Flay | Eccentric | 94 | 2B | 177 |
+| 19 | Starburster | Fontaines D.C. | Eccentric | 98 | 6B | 173 |
+| 20 | When I'm Small | Phantogram | Feminist | 92 | 6B | 183 |
+| 21 | Youth | Glass Animals | Introspective | 96 | 8A | 216 |
+| 22 | Like That | Memphis Bleek | Confident | 98 | 10A | 240 |
+| 23 | Money Ain't A Thang | JAŸ-Z, Jermaine Dupri | Confident | 100 | 11A | 242 |
+| 24 | Trouble’s Coming | Royal Blood | Intense | 112 | 12A | 228 |
+| 25 | HIT ME HARDER | 3OH!3 | Eccentric | 123 | 3A | 226 |
+| 26 | Snap Out Of It | Arctic Monkeys | Eccentric | 130 | 4A | 224 |
+| 27 | Words As Weapons | Seether | Intense | 110 | 4A | 210 |
+| 28 | Piece of Me | Britney Spears | Confident | 115 | 1B | 219 |
+| 29 | Purple Hat | SOFI TUKKER | Eccentric | 94 | 11B | 217 |
+| 30 | Come Baby Come | K7 | Confident | 106 | 10B | 211 |
+| 31 | Life's a Dream | Modest Mouse | Introspective | 109 | 11B | 162 |
+| 32 | Basic Instinct | The Acid | Introspective | 118 | 9B | 154 |
+| 33 | Everybody Supports Women | SOFIA ISELLA | Feminist | 110 | 8B | 130 |
+| 34 | Stem the Flow | Paris Paloma | Feminist | 129 | 11B | 166 |
+| 35 | Get Happy | Matt Maeson | Introspective | 168 | 11B | 164 |
+| 36 | LABOUR - the cacophony | Paris Paloma | Feminist | 168 | 10A | 161 |
+| 37 | Gunpowder &amp; Lead | Miranda Lambert | Feminist | 188 | 8B | 159 |
+| 38 | The Emptiness Machine | Linkin Park | Intense | 184 | 9B | 215 |
+| 39 | Running In Circles | Dead Poet Society | Intense | 142 | 5B | 210 |
+| 40 | Come Around | M.I.A., Timbaland | Eccentric | 120 | 4B | 255 |
+| 41 | MAD GAAL | BEAM | Confident | 100 | 4A | 240 |
+| 42 | Ugly Boy | Die Antwoord | Eccentric | 102 | 3A | 210 |
+| 43 | Vampire Bat | Glass Animals | Eccentric | 90 | 4A | 221 |
+| 44 | Cold Math (settling up) | The Cowboys | Eccentric | 75 | 4A | 156 |
+| 45 | King | Florence + The Machine | Feminist | 106 | 11A | 127 |
+| 46 | Embrace | WYATT | Introspective | 80 | 12A | 85 |
+| 47 | Backseat | Balu Brigada | Eccentric | 126 | 3B | 138 |
+| 48 | WHAAT | cleopatrick | Intense | 180 | 3B | 187 |
+| 49 | Crash Out | Tinashe | Confident | 204 | 3B | 161 |
+| 50 | Baby By Me | 50 Cent, Ne-Yo | Confident | 190 | 5A | 180 |
+
 ### 1.2 Set up the research agent
 
 Configure the LLM, search provider, structured response schemas, caching and run-level cost logging. Research each of the 50 songs independently before showing the model its assigned profile, to reduce label-driven rationalization.
@@ -108,9 +220,7 @@ Start with an inexpensive greedy nearest-neighbor sequence over the 50 selected 
 
 Start with BPM and Camelot, and experiment with weights and starting track later. Missing data must not be treated as zero or invented by the LLM. Verify a lawful, affordable source of audio features before implementation; use a simple deterministic fallback if coverage is inadequate. Sequencing is a secondary experiment, not a prerequisite for discovery.
 
-The [50-song profile mix](users/kasey/playlists/profile-mix.csv) combines all five reference profiles, starting with “Better If Worse.” It uses standardized BPM and Mood (Energy + Dance + Valence), plus Camelot wheel distance weighted at `0.5`. The selected ordering adds a soft “similar → similar → different” preference: after two consecutive transitions with Camelot distance at most one, it favors a three- or four-number jump in either direction, allowing either A or B. During that contrast step, the key penalty is distance from the preferred jump sizes instead of distance from the current key. BPM and mood still contribute, so the pattern can be overridden. Any transition outside the similar range resets the streak.
-
-The reusable nearest-neighbor function enables this preference with `harmonicPattern: "similar-similar-different"`; ordinary nearest neighbors remains its default. Setting `camelotWeight` to `0` restores BPM/mood-only ordering. If any key is missing or invalid, the entire input pool falls back to BPM/mood-only ordering. All 50 reference tracks currently have valid Camelot codes. Without a requested opener, the starting track is chosen nearest the BPM/mood center.
+The current [50-song profile mix](users/kasey/playlists/profile-mix.csv) is the reference-song sequencing experiment, starting with “Better If Worse.” Its implemented BPM/Mood scoring and listener-directed Camelot jumps are described in [How the profile mix is sequenced](#how-the-profile-mix-is-sequenced). This reference mix is separate from the future weekly discovery selections.
 
 ### 2.5 Control recurring costs
 
