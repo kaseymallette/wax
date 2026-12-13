@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "songs": [
     {
+      "trackId": "09ttHg3ZNVgDlYBZa1ZBw0",
+      "title": "Starburster",
+      "interpretation": "“Starburster” turns panic into restless appetite, with desires for intimacy, disruption and fleeting pleasure making relief hard to distinguish from recklessness. The forceful hip-hop drums and urgent vocal delivery give those impulses momentum, while sharp inhalations expose the bodily distress beneath the swagger. A calmer passage of strings and piano briefly interrupts that urgency without making its competing desires disappear.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:49:02.842Z",
+      "inputFingerprint": "b44164a02bf97ba6f7205e04815f7b0e4ab406fa7536391c01d9c0a93228f7bd"
+    },
+    {
+      "trackId": "0babKgXwpYCxbmgTc2Ikrh",
+      "title": "The Way She Looks",
+      "interpretation": "Romantic awe becomes unsettling as the narrator struggles to separate an idealized connection from a shared reality. Seeing himself in the aurora links attraction to self-recognition, suggesting that losing this connection could also disturb his sense of who he is. Repeated appeals for recognition turn wonder into dependence, leaving open whether the relationship was mutual, imagined, or remembered differently by each person.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:54:34.170Z",
+      "inputFingerprint": "4e16fad8ec3ec29c541debd96962e22298b1a6a45f015e375705edc3755c5f8c"
+    },
+    {
+      "trackId": "140FZc81yT89NfXsooPWWW",
+      "title": "Weirdo",
+      "interpretation": "“Weirdo” rejects the idea that difference needs correcting and questions whether judging others conceals a fear of being different oneself. The deadpan delivery and sparse arrangement make that challenge sound matter-of-fact rather than defensive. Humorous background muttering and recurring indie-rock hooks make self-acceptance playful without softening the refusal to conform.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:43:49.634Z",
+      "inputFingerprint": "b26494615ef00d6e3c16a83160fedea1f68347015aef1843c05f8c85233e6641"
+    },
+    {
       "trackId": "1nUC2uuKUl49tDwQ1m4A1J",
       "title": "BURNER PHONE",
       "interpretation": "BURNER PHONE turns withdrawal into a display of control, treating unreliable friendships as liabilities and pairing isolation with the status of an expensive ride. Disgust and exhilaration coexist, making the narrator’s independence feel unstable rather than secure. Foregrounded guitar and drums, rough distortion, and dynamic vocals give that retreat an outward force, making disconnection sound restless rather than peaceful.",
@@ -11,6 +44,17 @@
       "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:14:04.396Z",
       "inputFingerprint": "a704c64ca7a0140e2ae6ec002f58ac050d49a6e8cf9f55dd1036c77c2e4a488c"
+    },
+    {
+      "trackId": "1U3BASc885MPCYOzYwOIpO",
+      "interpretation": "The song pits a need for love against resistance to another person’s power, with underground imagery suggesting both refuge and entrapment. Light vocal gestures above thumping drums and a threatening low riff make that uncertainty feel physically tense. The expanding arrangement gives the narrator’s refusal greater force without settling whether connection offers safety or further danger.",
+      "title": "When I'm Small",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:55:21.603Z",
+      "inputFingerprint": "7c0fde2aa3cb341341367cab47931cc1be79a226e3ee31e2911370611f105b41"
     },
     {
       "trackId": "2mNGL7mZILSqZHxGboJaO9",
@@ -35,6 +79,17 @@
       "inputFingerprint": "f6a95a971b1633ec353816b524d86802acc2714926ef769841eeba9c66aa65b1"
     },
     {
+      "trackId": "358bOvBiZCS9fRzNYosw6c",
+      "title": "Like a Boy",
+      "interpretation": "The role reversal places ordinary masculine mannerisms beside dishonesty and infidelity, questioning which behaviors men are allowed to normalize. Imagining a hurt male partner exposes unequal expectations rather than simply celebrating revenge. Dramatic synthesized strings give the confrontation weight, while the hard hip-hop beat and anthemic chorus turn a private relationship argument into a broader demand for accountability.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:37:50.234Z",
+      "inputFingerprint": "ed4336732cb1cbcbe4c03675b6b0fbd6ef6cb36f944a855dd86382f9e4828397"
+    },
+    {
       "trackId": "3nc02XsLe3UGX2v6CNyjfa",
       "title": "For I Am Death",
       "interpretation": "Mortality becomes a force to confront rather than quietly mourn, with Death’s commanding persona turning vulnerability into defiance. Momsen’s gritty, rhythmically pointed delivery locks into the biting guitar riff and coordinated drum hits, giving that imagined control a physical force even as the subject remains inescapable. Her fuller, higher-reaching choruses make the confrontation feel like a release of pressure rather than a resolution of the fear beneath it.",
@@ -44,6 +99,28 @@
       "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
       "completedAt": "2026-12-13T04:42:15.265Z",
       "inputFingerprint": "59a6876b0f688b866ee981fc52ab1595241d3e89895bee24d0857e0d762ff0b5"
+    },
+    {
+      "trackId": "3PKZ7pt4KqRMkoxptyJKCU",
+      "title": "Not a Mistake",
+      "interpretation": "Survival becomes a reason to affirm personal worth after feeling unseen and struggling against oneself. The insistence that suffering mattered reads as an effort to claim meaning, not proof that the pain was necessary. Admitting to missing instability rather than a person complicates that self-acceptance: recognizing a harmful pattern does not erase its appeal.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:23:28.378Z",
+      "inputFingerprint": "a36418000b6d4a92928dc0b30e3c437413637c1f29b96762c1b28ed945d08f4e"
+    },
+    {
+      "trackId": "3SKH53SPQbEnZR4cJPVaz2",
+      "title": "Messy",
+      "interpretation": "Contradictory judgments make acceptance impossible, turning relationship frustration into a demand for the right to exist without constant correction. Young’s conversational, almost offhand delivery makes that demand sound exhausted as well as defiant, preserving the hurt beneath her refusal to please. The shifting live-band groove and stronger guitar edges in the choruses give her resistance momentum without making self-acceptance sound settled.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:01:58.913Z",
+      "inputFingerprint": "97aea4889f4733414fd6fc6874413472c28c34ead7df8f8a826ba8ad7479e74e"
     },
     {
       "trackId": "3TP8KZt9tJGyeBRVyDysp9",
@@ -57,6 +134,17 @@
       "inputFingerprint": "4fbca26363b2d61e453c82ad15c271641b4c5f0a87162cf0d4002f7f41e45727"
     },
     {
+      "trackId": "4E63weMCaNZuGPEFMnuEi8",
+      "title": "exes",
+      "interpretation": "Romantic unpredictability becomes both a boast and an admission of limited commitment, with emotional inaccessibility presented as part of the attraction. Breathy vocals and synthesizer bursts make that self-criticism sound teasing rather than remorseful, without entirely erasing her acknowledgment of caring. The recurring melody and chord pattern reinforce the contradiction: she celebrates constant change while seeming caught in the same relationship habits.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:50:34.169Z",
+      "inputFingerprint": "9d5ee1ee3e0f94ff2276f1b1fb7326643c7978c04d97d144760936c892a16b17"
+    },
+    {
       "trackId": "54jvLVojOWiQRubRfKmZ2k",
       "title": ".intoodeep.",
       "interpretation": "Choosing music over conventional adulthood feels both necessary and costly here, especially when friends’ stability makes an unfashionable ambition look like arrested development. The drug comparison frames that commitment as pleasure mixed with dependence, not simply a mistake to escape. Swaggering riffs, heavy bass and tom-driven momentum give the attachment a physical appeal without settling the narrator’s doubts.",
@@ -66,6 +154,17 @@
       "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:24:13.020Z",
       "inputFingerprint": "8623f69201bfe597360f43cc75dd564d9dc27eb1ac2c0c1eeb31cc508647c644"
+    },
+    {
+      "trackId": "5N7Cdi5Te9E3rejjuyRwll",
+      "title": "Your Chaos",
+      "interpretation": "The narrator stays in a damaging relationship partly because calm feels too temporary to trust. By accepting the consequences of another person's behavior, they blur the difference between choosing devotion and feeling unable to leave. The unresolved attachment makes recognizing the harm insufficient: they understand the relationship's cost but still participate in their own confinement.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T06:40:31.435Z",
+      "inputFingerprint": "319b931a4d22b1b2fa337b094f888b04feaf9851d29d9c3d87c4ad97adf4da6a"
     },
     {
       "trackId": "6bON0csSf7G4LDsUrBwQ54",
@@ -80,14 +179,25 @@
     },
     {
       "trackId": "6I6L4DSGbDojHfkwHX1lRv",
-      "interpretation": "The narrator invites rejection by casting herself as unfit for respectable femininity, linking lovability to expectations of marriage, motherhood, and self-control. That judgment sounds both internalized and defiant, as though refusing those roles also means forfeiting affection. Sparse accompaniment exposes the vocal anguish, while the tense, soaring ending intensifies the conflict rather than resolving it.",
       "title": "I Really Want You to Hate Me",
+      "interpretation": "The narrator invites rejection by casting herself as unfit for respectable femininity, linking lovability to expectations of marriage, motherhood, and self-control. That judgment sounds both internalized and defiant, as though refusing those roles also means forfeiting affection. Sparse accompaniment exposes the vocal anguish, while the tense, soaring ending intensifies the conflict rather than resolving it.",
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
       "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:27:05.006Z",
       "inputFingerprint": "933e246adc54636778e598e1ab958752c8050eb164041d0c75c4a725c52d278a"
+    },
+    {
+      "trackId": "6igsoAR6Co9u7Rq3U7mlOD",
+      "title": "Hollywood Swinging",
+      "interpretation": "Show-business ambition becomes a shared celebration rather than a private claim to fame. The repeated vocal calls invite a response, making excitement about reaching Hollywood feel open to everyone. Layered chants, punchy horns and a buoyant funk groove turn that invitation into collective movement, keeping the dream of success playful and social.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:57:29.345Z",
+      "inputFingerprint": "4eba278a61ffaba3372f82a07e034166214fb98ab92c1d58ff043cd6447417aa"
     },
     {
       "trackId": "7DkTneByAopqOjXFG6XlZK",

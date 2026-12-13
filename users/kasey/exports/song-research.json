@@ -2,6 +2,329 @@
   "schemaVersion": 1,
   "songs": [
     {
+      "trackId": "09ttHg3ZNVgDlYBZa1ZBw0",
+      "title": "Starburster",
+      "artists": "Fontaines D.C.",
+      "album": "Romance",
+      "profileId": "eccentric",
+      "recordingKey": "9b3cb1d76ba7f2cd495b6e3ce9de0461b5ceea37c74b2bbe0909b962aef5fd83",
+      "analysis": {
+        "summary": "“Starburster” turns panic into propulsion: a heavy, hip-hop-influenced drum groove, an uneasy Mellotron keyboard texture and Grian Chatten’s urgent delivery make distress feel physical. Its sharp inhalations connect directly to the panic attack that inspired it, while a late passage of strings and piano offers a contrasting pocket of calm. This research concerns the original studio recording on Romance. ([pitchfork.com](https://pitchfork.com/reviews/albums/fontaines-dc-romance/?utm_source=openai))",
+        "facts": [
+          {
+            "text": "James Ford produced Romance, including “Starburster.” Rolling Stone reports that the band recorded the album with him at a French château after writing and preproduction sessions. ([ca.rollingstone.com](https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/))",
+            "sourceUrls": [
+              "https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/"
+            ]
+          },
+          {
+            "text": "The song was inspired by a panic attack Chatten experienced at London’s St Pancras railway station; his conspicuous intakes of breath are integral to its portrayal of that experience. ([cumulusmedia.com](https://www.cumulusmedia.com/2024/07/08/cumulus-media-your-music-plus-audio-feature-lights-up-fontaines-d-c-single-starburster-on-cumulus-alternative-stations-across-the-u-s/?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.cumulusmedia.com/2024/07/08/cumulus-media-your-music-plus-audio-feature-lights-up-fontaines-d-c-single-starburster-on-cumulus-alternative-stations-across-the-u-s/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Chatten told PAPER that writing the lyrics was an attempt to feel better: he wanted to turn turmoil into something witty, funny or provocative, loosening the immobility and inertia accompanying it. This makes the song an act of working through distress, rather than merely reporting it. ([papermag.com](https://www.papermag.com/fontaines-dc-romance?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.papermag.com/fontaines-dc-romance"
+            ]
+          },
+          {
+            "text": "Rolling Stone describes the verses as a stream of consciousness filled with worries. Pitchfork reads the song as a desperate search for certainty and an unfiltered encounter with truth. These are published interpretations, not a definitive explanation of every image. ([ca.rollingstone.com](https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/))",
+            "sourceUrls": [
+              "https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/",
+              "https://pitchfork.com/reviews/albums/fontaines-dc-romance/"
+            ]
+          },
+          {
+            "text": "Cumulus’s announcement for its artist-story radio feature characterizes the song as presenting self-destruction as fantasy, linking its relentless verbal momentum with a desire for escape. ([cumulusmedia.com](https://www.cumulusmedia.com/2024/07/08/cumulus-media-your-music-plus-audio-feature-lights-up-fontaines-d-c-single-starburster-on-cumulus-alternative-stations-across-the-u-s/?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.cumulusmedia.com/2024/07/08/cumulus-media-your-music-plus-audio-feature-lights-up-fontaines-d-c-single-starburster-on-cumulus-alternative-stations-across-the-u-s/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Pulse and weight: Pitchfork describes crunchy boom-bap beats—a hip-hop-style emphasis on forceful, repeating drum hits. Rolling Stone likewise emphasizes the drums’ continuous propulsion. For movement, these descriptions suggest a grounded, weight-bearing groove beneath the restless words rather than a light, floating accompaniment. ([pitchfork.com](https://pitchfork.com/reviews/albums/fontaines-dc-romance/?utm_source=openai))",
+            "sourceUrls": [
+              "https://pitchfork.com/reviews/albums/fontaines-dc-romance/",
+              "https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/"
+            ]
+          },
+          {
+            "text": "Opening texture: Atwood identifies a windy Mellotron sound before the overdriven drums enter; Pitchfork calls that keyboard texture wheezing. The useful distinction is its breathy, slightly strained character, rather than a clean piano-like attack. ([atwoodmagazine.com](https://atwoodmagazine.com/starburster-fontaines-dc-song-review/))",
+            "sourceUrls": [
+              "https://atwoodmagazine.com/starburster-fontaines-dc-song-review/",
+              "https://pitchfork.com/reviews/albums/fontaines-dc-romance/"
+            ]
+          },
+          {
+            "text": "Vocal attack and phrasing: Atwood emphasizes the verses’ intensity over conventional melody and describes the vocal sound as washed out. Against that blurred texture, the sharp inhalations stand out as exposed physical gestures; NME singles out both those inhales and the piercing drum beats. ([atwoodmagazine.com](https://atwoodmagazine.com/starburster-fontaines-dc-song-review/))",
+            "sourceUrls": [
+              "https://atwoodmagazine.com/starburster-fontaines-dc-song-review/",
+              "https://www.nme.com/features/music-features/fontaines-d-c-starbust-track-review-xl-romance-3618968"
+            ]
+          },
+          {
+            "text": "Guitar and layered texture: Atwood highlights tremolo-treated electric guitar—a wavering or pulsing effect. PAPER separately describes bright keyboard details, booming drums and a thick guitar part, supporting a picture of contrasting textures rather than a straightforward guitar-led rock arrangement. ([atwoodmagazine.com](https://atwoodmagazine.com/starburster-fontaines-dc-song-review/))",
+            "sourceUrls": [
+              "https://atwoodmagazine.com/starburster-fontaines-dc-song-review/",
+              "https://www.papermag.com/fontaines-dc-romance"
+            ]
+          },
+          {
+            "text": "Dynamic contrast: Atwood describes a late clearing of serenity supported by lush strings and cascading upright piano. Le Monde independently identifies a graceful violin passage as the bridge. This provides an evidence-supported point of suspension and release against the song’s more insistent sections. ([atwoodmagazine.com](https://atwoodmagazine.com/starburster-fontaines-dc-song-review/))",
+            "sourceUrls": [
+              "https://atwoodmagazine.com/starburster-fontaines-dc-song-review/",
+              "https://www.lemonde.fr/culture/article/2024/08/23/le-groupe-fontaines-d-c-et-sa-romance-moderne_6291888_3246.html"
+            ]
+          }
+        ],
+        "interpretation": "A movement-oriented reading is that the song stages a conflict between forward motion and interrupted breathing: the drums keep pushing while the voice exposes bodily vulnerability. The quieter orchestral passage can therefore feel like briefly finding space inside the pressure, rather than simply resolving it. This is an interpretation of the documented arrangement and songwriting context, not a claim of firsthand listening. ([ca.rollingstone.com](https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/))",
+        "uncertainties": [
+          "The retrieved sources do not establish the precise bass pattern, kick-drum/bass relationship, offbeat accents, vocal register, harmony layout or exact ending behavior. No beat placements or timestamps are asserted.",
+          "Some reporting loosely locates the panic attack on the Tube; Cumulus specifies St Pancras railway station. The location is therefore stated at station level rather than assigned to a particular train or platform.",
+          "A separate “Starburster / In Heaven” version surfaced in research. Its slowed-down arrangement and growling piano descriptions have not been transferred to this original recording."
+        ],
+        "sources": [
+          {
+            "title": "PAPER — Fontaines D.C. Talk Romance",
+            "url": "https://www.papermag.com/fontaines-dc-romance"
+          },
+          {
+            "title": "Cumulus Media — Your Music Plus features Starburster",
+            "url": "https://www.cumulusmedia.com/2024/07/08/cumulus-media-your-music-plus-audio-feature-lights-up-fontaines-d-c-single-starburster-on-cumulus-alternative-stations-across-the-u-s/"
+          },
+          {
+            "title": "Rolling Stone — Fontaines D.C. Set a Panic Attack to Disco-Rock on Starburster",
+            "url": "https://ca.rollingstone.com/music/fontaines-d-c-set-a-panic-attack-to-disco-rock-on-starburster/"
+          },
+          {
+            "title": "Pitchfork — Romance Album Review",
+            "url": "https://pitchfork.com/reviews/albums/fontaines-dc-romance/"
+          },
+          {
+            "title": "Atwood Magazine — Starburster: Delicate & Indestructible",
+            "url": "https://atwoodmagazine.com/starburster-fontaines-dc-song-review/"
+          },
+          {
+            "title": "NME — Starburster track review",
+            "url": "https://www.nme.com/features/music-features/fontaines-d-c-starbust-track-review-xl-romance-3618968"
+          },
+          {
+            "title": "Le Monde — Le groupe Fontaines D.C. et sa romance moderne",
+            "url": "https://www.lemonde.fr/culture/article/2024/08/23/le-groupe-fontaines-d-c-et-sa-romance-moderne_6291888_3246.html"
+          },
+          {
+            "title": "Dork — The romance of Fontaines D.C.: Songwriting has never felt like a job",
+            "url": "https://rc4o.readdork.com/features/fontaines-d-c-interview-july25"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T06:38:22.885Z"
+    },
+    {
+      "trackId": "0babKgXwpYCxbmgTc2Ikrh",
+      "title": "The Way She Looks",
+      "artists": "Two Feet",
+      "album": "The Way She Looks",
+      "profileId": "introspective",
+      "recordingKey": "8da409b1290cbf7622c75489bd82b8dd2a58adb86d87d0bbceaa4e8355c4ebb1",
+      "analysis": {
+        "summary": "“The Way She Looks” is Two Feet’s March 13, 2026 single on 477 Records, with production credited to Zachary Dess and Geoffrey Hufford. Available lyrical commentary reads it as romantic longing suspended between memory and fantasy, but no artist-confirmed explanation was retrieved. Searches established the recording’s credits and contemporary interview context, not a reliable account of its specific groove or arrangement. ([music.apple.com](https://music.apple.com/us/album/the-way-she-looks-single/1877982466?utm_source=openai))",
+        "facts": [
+          {
+            "text": "The official distributor-provided YouTube listing credits Zachary Dess and Geoffrey Hufford as producers.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=sCr3yWgyuGg"
+            ]
+          },
+          {
+            "text": "Apple Music identifies the release as a one-song Two Feet single released March 13, 2026 through 477 Records, without a featured artist or alternate-version qualifier.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/the-way-she-looks-single/1877982466"
+            ]
+          },
+          {
+            "text": "Contemporary creative context, not a confirmed song origin: in a March 23, 2026 WFPK interview, Dess discussed how sobriety helped him trust his instincts rather than industry expectations. The accompanying article embeds this single but does not explain its songwriting.",
+            "sourceUrls": [
+              "https://www.lpm.org/music/2026-03-23/two-feet-the-second-i-got-sober-everything-started-moving-in-an-upward-direction-again"
+            ]
+          },
+          {
+            "text": "The March 17, 2026 Spout Podcast episode description identifies a discussion of the next EP and “The Way She Looks” beginning at 26:06. The retrieved description does not supply the substance of that discussion.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=29D44jDKJ-w"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Scalpel’s third-party reading emphasizes uncertainty about whether a romantic connection was real or imagined. It interprets the recurring dream question as unresolved doubt rather than reassurance; this is published interpretation, not an artist-confirmed meaning.",
+            "sourceUrls": [
+              "https://scalpel.fm/songs/two-feet/the-way-she-looks"
+            ]
+          },
+          {
+            "text": "The same commentary identifies a tension between mutual emotional support and escape into an idealized relationship: the narrator imagines sustaining each other while remaining inside a shared fantasy.",
+            "sourceUrls": [
+              "https://scalpel.fm/songs/two-feet/the-way-she-looks"
+            ]
+          }
+        ],
+        "musicalQualities": [],
+        "interpretation": "A cautious thematic reading is longing without emotional certainty: wanting the imagined relationship to last while doubting its reality. That interpretation follows the available third-party commentary, not a verified statement from Dess, and should not be treated as evidence of an autobiographical event. No sonic interpretation is offered without recording-specific evidence. ([scalpel.fm](https://scalpel.fm/songs/two-feet/the-way-she-looks?utm_source=openai))",
+        "uncertainties": [
+          "No substantive recording-specific review or production interview was retrieved. Instrumentation, kick-and-bass interaction, rhythmic accents, vocal delivery, layering, effects, dynamics and section-by-section changes remain unverified; musicalQualities is therefore empty.",
+          "General artist biographies describe Two Feet’s usual sound, but those descriptions cannot establish this single’s arrangement and were not transferred to it.",
+          "The Spout interview description points to a song-specific discussion, but no transcript was accessible. It cannot substantiate a songwriting story or production details.",
+          "The thematic findings rely on a third-party interpretation whose lyric transcription was not independently corroborated. Another retrieved lyric result differs in the opening wording, so no exact lyrics are reproduced.",
+          "Research found reliable release and production credits plus contemporary creative context, but insufficient evidence for the detailed, movement-oriented sound description requested."
+        ],
+        "sources": [
+          {
+            "title": "The Way She Looks — official distributor-provided recording and credits",
+            "url": "https://www.youtube.com/watch?v=sCr3yWgyuGg"
+          },
+          {
+            "title": "The Way She Looks - Single — Apple Music",
+            "url": "https://music.apple.com/us/album/the-way-she-looks-single/1877982466"
+          },
+          {
+            "title": "Two Feet: “The second I got sober, everything started moving in an upward direction again.” — Louisville Public Media",
+            "url": "https://www.lpm.org/music/2026-03-23/two-feet-the-second-i-got-sober-everything-started-moving-in-an-upward-direction-again"
+          },
+          {
+            "title": "Inside the Mind of Two Feet: Sobriety, Songwriting & Upcoming EPs — Spout Podcast",
+            "url": "https://www.youtube.com/watch?v=29D44jDKJ-w"
+          },
+          {
+            "title": "The Way She Looks by Two Feet — Meaning & Lyrics Explained — Scalpel",
+            "url": "https://scalpel.fm/songs/two-feet/the-way-she-looks"
+          },
+          {
+            "title": "The Way She Looks lyrics — Tone",
+            "url": "https://tone.tr/en/song/the-way-she-looks"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T05:52:47.566Z"
+    },
+    {
+      "trackId": "140FZc81yT89NfXsooPWWW",
+      "title": "Weirdo",
+      "artists": "K.Flay",
+      "album": "Inside Voices / Outside Voices",
+      "profileId": "eccentric",
+      "recordingKey": "99eedcec27cd244df2e6ad37db5051774c8880abe73130888226db2ae90c9e09",
+      "analysis": {
+        "summary": "“Weirdo” turns outsider identity into self-acceptance rather than a plea to fit in. K.Flay’s stated intention was to reach people who feel excluded and challenge the insecurities behind other people’s judgments. Recording-specific reviews describe a sparse arrangement, deadpan vocals, humorous background muttering and recurring indie-rock hooks—not an evidence-backed basis for claiming a particular dance beat. ([nerdsandbeyond.com](https://www.nerdsandbeyond.com/2021/11/18/k-flay-releases-new-single-weirdo-out-now/?utm_source=openai))",
+        "facts": [
+          {
+            "text": "The supplied album recording belongs to the Outside Voices material collected on Inside Voices / Outside Voices. The official February 4, 2022 announcement describes the album as combining the two 2021 EPs with two additional tracks and lists “Weirdo” as track 10. ([shorefire.com](https://shorefire.com/releases/entry/k.flay-drops-deluxe-inside-voices-outside-voices-lp))",
+            "sourceUrls": [
+              "https://shorefire.com/releases/entry/k.flay-drops-deluxe-inside-voices-outside-voices-lp"
+            ]
+          },
+          {
+            "text": "BMG’s recording credits name Kristine Flaherty, Frederik Thaae, Tom Peyton and Ryan Spraker as writers. They credit K.Flay with guitar, Spraker with production, guitar and bass, Peyton with drums, and Thaae with percussion. These establish instrumental participation, not which part dominates the mix. ([youtube.com](https://www.youtube.com/watch?v=5r1ewUHXc6o&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=5r1ewUHXc6o"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Artist intention: reporting K.Flay’s release-day Instagram commentary, Nerds and Beyond explains that the song addresses feeling excluded or uncertain about identity. She also asks listeners to consider whether judging someone else’s difference reveals their own insecurities or unacknowledged similarities. ([nerdsandbeyond.com](https://www.nerdsandbeyond.com/2021/11/18/k-flay-releases-new-single-weirdo-out-now/?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.nerdsandbeyond.com/2021/11/18/k-flay-releases-new-single-weirdo-out-now/"
+            ]
+          },
+          {
+            "text": "The official EP statement explicitly identifies identity as “Weirdo”’s subject. K.Flay frames the larger project as openly sharing shame and vulnerability, while Outside Voices adds reflection about her own complicity and capacity to change. That is project-level context, not a documented account of this song’s writing session. ([shorefire.com](https://shorefire.com/releases/entry/k.flay-releases-long-awaited-epoutside-voices))",
+            "sourceUrls": [
+              "https://shorefire.com/releases/entry/k.flay-releases-long-awaited-epoutside-voices"
+            ]
+          },
+          {
+            "text": "The lyric moves from being judged for appearance and behavior to embracing difference, then questions whether the judge can define normality consistently. Childhood awkwardness and conversational asides keep its defiance humorous and personal. ([readdork.com](https://readdork.com/lyrics/k-flay-weirdo-2022?utm_source=openai))",
+            "sourceUrls": [
+              "https://readdork.com/lyrics/k-flay-weirdo-2022"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Vocal attitude and space: Bring the Noise UK specifically describes “Weirdo” as minimalist with deadpan delivery—plainly, a relatively uncluttered setting and a deliberately matter-of-fact vocal attitude rather than overtly theatrical delivery. Its Billie Eilish/Halsey comparison is the reviewer’s reference point, not a claim about shared production personnel. ([bringthenoiseuk.com](https://www.bringthenoiseuk.com/202111/reviews/music-reviews/ep-review-k-flay-outside-voices))",
+            "sourceUrls": [
+              "https://www.bringthenoiseuk.com/202111/reviews/music-reviews/ep-review-k-flay-outside-voices"
+            ]
+          },
+          {
+            "text": "Secondary vocal texture: The Line of Best Fit highlights humorous background mumbles. These provide a quieter, conversational layer alongside the main vocal, giving the listener small characterful details to notice beyond the central hook. ([thelineofbestfit.com](https://www.thelineofbestfit.com/reviews/albums/k-flay-outside-voices-ep))",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/reviews/albums/k-flay-outside-voices-ep"
+            ]
+          },
+          {
+            "text": "Repetition and shape: The Line of Best Fit describes a disjointed presentation with recurring indie-rock hooks. For a movement-minded listener, the supported listening cue is the return of recognizable phrases against that fragmented character; the review does not establish exact accents, syncopation or beat placements. ([thelineofbestfit.com](https://www.thelineofbestfit.com/reviews/albums/k-flay-outside-voices-ep))",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/reviews/albums/k-flay-outside-voices-ep"
+            ]
+          }
+        ],
+        "interpretation": "My reading is that the song’s confidence comes from refusing the premise of the insult: difference does not need correcting. The documented deadpan delivery and comic background asides suggest defiance expressed through personality and wit rather than solemn uplift. This is an interpretation of the published descriptions and stated intention, not a claim to have listened to the audio. ([nerdsandbeyond.com](https://www.nerdsandbeyond.com/2021/11/18/k-flay-releases-new-single-weirdo-out-now/?utm_source=openai))",
+        "uncertainties": [
+          "No retrieved source explains the song’s initial writing session or a specific autobiographical event that prompted it.",
+          "The substantive sonic reviews describe the original Outside Voices studio release, subsequently collected on the supplied album; they do not identify a distinct album rearrangement.",
+          "Sources establish guitar, bass, drums and percussion credits but not their exact tones, the kick–bass relationship, groove pattern, downbeat emphasis, electronic motifs, reverb treatment or opening-to-ending dynamic development.",
+          "Live-performance descriptions were not used to infer this studio recording’s arrangement."
+        ],
+        "sources": [
+          {
+            "title": "K.Flay Drops Deluxe ‘Inside Voices / Outside Voices’ LP — Shore Fire Media",
+            "url": "https://shorefire.com/releases/entry/k.flay-drops-deluxe-inside-voices-outside-voices-lp"
+          },
+          {
+            "title": "Weirdo — official artist channel, BMG-supplied credits",
+            "url": "https://www.youtube.com/watch?v=5r1ewUHXc6o"
+          },
+          {
+            "title": "K.Flay Releases New Single “Weirdo” Out Now! — Nerds and Beyond",
+            "url": "https://www.nerdsandbeyond.com/2021/11/18/k-flay-releases-new-single-weirdo-out-now/"
+          },
+          {
+            "title": "K.Flay Releases Long-Awaited EP ‘Outside Voices’ — Shore Fire Media",
+            "url": "https://shorefire.com/releases/entry/k.flay-releases-long-awaited-epoutside-voices"
+          },
+          {
+            "title": "Weirdo Lyrics — Dork",
+            "url": "https://readdork.com/lyrics/k-flay-weirdo-2022"
+          },
+          {
+            "title": "EP Review: K.Flay – Outside Voices — Bring the Noise UK",
+            "url": "https://www.bringthenoiseuk.com/202111/reviews/music-reviews/ep-review-k-flay-outside-voices"
+          },
+          {
+            "title": "K.Flay remains a relatable voice on fiery EP Outside Voices — The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/reviews/albums/k-flay-outside-voices-ep"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T06:37:34.353Z"
+    },
+    {
       "trackId": "1nUC2uuKUl49tDwQ1m4A1J",
       "title": "BURNER PHONE",
       "artists": "cleopatrick",
@@ -103,6 +426,123 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T03:08:41.074Z"
+    },
+    {
+      "trackId": "1U3BASc885MPCYOzYwOIpO",
+      "title": "When I'm Small",
+      "artists": "Phantogram",
+      "album": "Eyelid Movies",
+      "profileId": "feminist",
+      "recordingKey": "d13da9343d50ea9f9a9073373197f4c66acc857f01c1bcaa1a9231baaa899c4b",
+      "analysis": {
+        "summary": "“When I’m Small” pairs a weighty, slightly rattling groove with a spare melody and an increasingly expansive arrangement. Contemporary reviews emphasize its physical drive and gradual movement toward an anthem-like scale—useful listening cues for a dancer: grounded momentum underneath, with growing emotional reach above it. Its lyrical imagery is deliberately ambiguous rather than a straightforward narrative. ([pitchfork.com](https://pitchfork.com/reviews/albums/13954-eyelid-movies/?utm_source=openai))",
+        "facts": [
+          {
+            "text": "Josh Carter recalled that “When I’m Small” was the second song Phantogram wrote, and that they wrote it in approximately half an hour.",
+            "sourceUrls": [
+              "https://vanyaland.com/2025/02/10/617-qa-phantogram-on-van-halen-trash-martinis-and-their-favorite-duos/"
+            ]
+          },
+          {
+            "text": "The distributor-provided album recording credits Josh Carter as producer and lists Sarah Barthel, Josh Carter and James Yancey as composers and lyricists. Those credits alone do not explain Yancey’s contribution.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=lmfThm_pxcY"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Carter described Lucy as fictional, inspired by rats in their recording barn; he emphasized that the imagery has multiple, nonliteral meanings.",
+            "sourceUrls": [
+              "https://www.yahoo.com/news/star-apps-phantogram-005924135.html"
+            ]
+          },
+          {
+            "text": "NYS Music interprets the song as the perspective of a woman in an abusive relationship, emphasizing its dark, ominous emotional setting. This is a published interpretation, not a definitive explanation established by the artist interviews retrieved.",
+            "sourceUrls": [
+              "https://nysmusic.com/2020/11/04/phantogram-plays-when-im-small-for-live-from-my-den/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Groove and impact: Pitchfork singles out the track’s rattling, thunking rhythmic character and compares its funkiness to Beck’s Odelay. In movement terms, that description suggests a textured, weight-bearing groove rather than a smooth, frictionless pulse.",
+            "sourceUrls": [
+              "https://pitchfork.com/reviews/albums/13954-eyelid-movies/"
+            ]
+          },
+          {
+            "text": "Bass and melodic space: Other Music specifically identifies simple, driving bass set against a spare melody. This is a useful distinction: the lower part supplies momentum while the melodic material leaves room around it, rather than filling every available space.",
+            "sourceUrls": [
+              "https://othermusic.com/2010may17digitalupdate.html"
+            ]
+          },
+          {
+            "text": "Vocal character: Pitchfork compares the performance to Martina Topley-Bird. More concretely, the contemporary music blog 32ft/second describes hooting, chirping vocals above thumping drums and a threatening low riff—a contrast between lighter vocal gestures and heavier accompaniment.",
+            "sourceUrls": [
+              "https://pitchfork.com/reviews/albums/13954-eyelid-movies/",
+              "https://32ftpersecond.blogspot.com/2009/10/"
+            ]
+          },
+          {
+            "text": "Texture: Under the Radar characterizes the song through an 8-bit electronic aesthetic—an association with grainy, early-video-game-like digital sound. This is the reviewer’s sonic description, not documentation of a particular synthesizer or production device.",
+            "sourceUrls": [
+              "https://www.undertheradarmag.com/reviews/eyelid_movies/"
+            ]
+          },
+          {
+            "text": "Dynamics and development: Under the Radar hears the recording becoming more ambitious and nearly anthem-like as it progresses. That supports a broad sense of accumulation and release, but not a detailed claim about exactly which layers enter at particular moments.",
+            "sourceUrls": [
+              "https://www.undertheradarmag.com/reviews/eyelid_movies/"
+            ]
+          }
+        ],
+        "interpretation": "A dancer-oriented interpretation is grounded unease: let the bass-and-drum weight suggest firm, economical movement, while the lighter vocal gestures suggest suspension above it. The reported expansion offers a reason to increase movement size without necessarily increasing speed. This is an aesthetic reading of the published descriptions, not an artist-stated intention or a claim of direct audio analysis. ([othermusic.com](https://othermusic.com/2010may17digitalupdate.html?utm_source=openai))",
+        "uncertainties": [
+          "The retrieved recording-specific evidence does not establish the exact kick-and-bass relationship, offbeat placements, guitar effects, keyboard figures, vocal harmonies, stereo placement or ending.",
+          "The strongest contemporary reviews describe the original Eyelid Movies recording. The NYS Music article centers on a separate 2020 Live From My Den performance; its live arrangement has not been transferred to this recording.",
+          "The abusive-relationship interpretation is secondary commentary. Carter’s explanation establishes ambiguity rather than one exclusive storyline.",
+          "No direct listening or audio measurements were performed."
+        ],
+        "sources": [
+          {
+            "title": "Vanyaland: 617 Q&A with Phantogram",
+            "url": "https://vanyaland.com/2025/02/10/617-qa-phantogram-on-van-halen-trash-martinis-and-their-favorite-duos/"
+          },
+          {
+            "title": "When I’m Small — distributor-provided recording and credits",
+            "url": "https://www.youtube.com/watch?v=lmfThm_pxcY"
+          },
+          {
+            "title": "Star Apps: Phantogram",
+            "url": "https://www.yahoo.com/news/star-apps-phantogram-005924135.html"
+          },
+          {
+            "title": "Pitchfork: Eyelid Movies review",
+            "url": "https://pitchfork.com/reviews/albums/13954-eyelid-movies/"
+          },
+          {
+            "title": "Under the Radar: Eyelid Movies review",
+            "url": "https://www.undertheradarmag.com/reviews/eyelid_movies/"
+          },
+          {
+            "title": "Other Music: May 17, 2010 Digital Update",
+            "url": "https://othermusic.com/2010may17digitalupdate.html"
+          },
+          {
+            "title": "32ft/second: When I’m Small, October 29, 2009",
+            "url": "https://32ftpersecond.blogspot.com/2009/10/"
+          },
+          {
+            "title": "NYS Music: Phantogram Plays When I’m Small for Live From My Den",
+            "url": "https://nysmusic.com/2020/11/04/phantogram-plays-when-im-small-for-live-from-my-den/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T06:39:02.482Z"
     },
     {
       "trackId": "2mNGL7mZILSqZHxGboJaO9",
@@ -349,6 +789,114 @@
       "completedAt": "2026-12-13T02:30:38.360Z"
     },
     {
+      "trackId": "358bOvBiZCS9fRzNYosw6c",
+      "title": "Like a Boy",
+      "artists": "Ciara",
+      "album": "The Evolution",
+      "profileId": "feminist",
+      "recordingKey": "7a5a045b15e0e514a2eabda1a6b4c979a77436c85c910d5637fb19d9c6fd00db",
+      "analysis": {
+        "summary": "Ciara’s “Like a Boy,” from The Evolution, turns relationship double standards into a forceful role-reversal challenge. Its documented sonic signature is the contrast between orchestral-style strings and hard hip-hop backing: a dramatic frame for a song Pitchfork described as a stadium anthem. Contemporary coverage also highlights the string-led opening and dance-oriented beat. ([podcastrex.com](https://podcastrex.com/shows/love-lately-with-loren-lorosa/love-lessons-and-leveling-up-with-ciara/transcript))",
+        "facts": [
+          {
+            "text": "The label-supplied recording credits identify Calvo Da Gr8 as producer, Ciara and The Clutch as co-producers, Jason Schweitzer as engineer, and Phil Tan as mixing engineer.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=3nnoDCGQQEk"
+            ]
+          },
+          {
+            "text": "The same credits name C.P. Harris, C. Kenon, Ezekiel Lewis, B. Muhammad, C. Nelson and J. Que as the song’s writers.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=3nnoDCGQQEk"
+            ]
+          },
+          {
+            "text": "In a 2022 interview with MNEK, Kelly Rowland said the writers and producers later told her that the song had originally been written for her during one of her sessions. This is Rowland’s retrospective account, rather than evidence of a released Rowland version.",
+            "sourceUrls": [
+              "https://madamenoire.com/1309012/kelly-rowland-ciaras-song-like-a-boy/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Ciara explains that the central question is whether a man would tolerate the same hurtful relationship behavior from a woman that he expects her to accept from him. The role reversal exposes unequal rules rather than simply celebrating retaliation.",
+            "sourceUrls": [
+              "https://podcastrex.com/shows/love-lately-with-loren-lorosa/love-lessons-and-leveling-up-with-ciara/transcript"
+            ]
+          },
+          {
+            "text": "Ciara says the song came from a real emotional place that she believed other women would recognize. She also connects its title to her tomboy identity and to women’s ability to command and succeed like men, while distinguishing that empowering association from the song’s primary relationship argument.",
+            "sourceUrls": [
+              "https://podcastrex.com/shows/love-lately-with-loren-lorosa/love-lessons-and-leveling-up-with-ciara/transcript"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "A contemporary Female First single preview describes an opening of classical-style strings followed by an uptempo, funky beat. For a movement-oriented listener, the documented contrast is between an initially dramatic string texture and the stronger rhythmic drive that follows.",
+            "sourceUrls": [
+              "https://www.femalefirst.co.uk/music/rnbmusic/single/Ciara-2630.html"
+            ]
+          },
+          {
+            "text": "Wikipedia’s composition summary describes synthesized orchestral strings against hard-pounding hip-hop backing. This supports a useful texture distinction—sweeping, orchestral color over a weightier beat—but does not establish a live string ensemble or identify individual percussion and bass parts.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Like_a_Boy"
+            ]
+          },
+          {
+            "text": "Female First highlights the chorus and compares its vocals to Timbaland’s style. That is a published stylistic comparison, not a Timbaland performance or production credit; the article does not explain the exact vocal layering or processing.",
+            "sourceUrls": [
+              "https://www.femalefirst.co.uk/music/rnbmusic/single/Ciara-2630.html"
+            ]
+          },
+          {
+            "text": "Pitchfork characterizes this recording as a stadium anthem, emphasizing its large-scale, rallying presentation rather than an intimate ballad atmosphere.",
+            "sourceUrls": [
+              "https://pitchfork.com/reviews/albums/9759-the-evolution/"
+            ]
+          }
+        ],
+        "interpretation": "Taken together, Ciara’s explanation and the published arrangement descriptions suggest confrontation made theatrical: the strings lend gravity, while the beat gives the argument forward momentum. A dancer might explore that contrast as poised, expansive movement against firmer rhythmic attack. This is an aesthetic interpretation of the documented features, not a claim based on direct audio listening. ([podcastrex.com](https://podcastrex.com/shows/love-lately-with-loren-lorosa/love-lessons-and-leveling-up-with-ciara/transcript))",
+        "uncertainties": [
+          "The retrieved coverage concerns the original song and standard studio release, not a live, acoustic, stripped or remix arrangement. No alternate-version arrangement has been imported.",
+          "The synthesized-string description comes from a secondary encyclopedia summary; the retrieved label credits do not establish the string sound’s source. No specific classical sample is confirmed here.",
+          "Sources do not adequately document kick-and-bass interaction, exact offbeat accents, vocal register or harmonies, reverb, distortion, or detailed verse-to-chorus and ending changes. Those features remain undescribed rather than inferred.",
+          "The Female First article is promotional in tone, so its enthusiastic descriptions should not be treated as independent production analysis."
+        ],
+        "sources": [
+          {
+            "title": "Like a Boy — label-supplied recording and credits",
+            "url": "https://www.youtube.com/watch?v=3nnoDCGQQEk"
+          },
+          {
+            "title": "Love Lessons and Leveling Up with Ciara — interview transcript",
+            "url": "https://podcastrex.com/shows/love-lately-with-loren-lorosa/love-lessons-and-leveling-up-with-ciara/transcript"
+          },
+          {
+            "title": "Ciara: The Evolution — Pitchfork review",
+            "url": "https://pitchfork.com/reviews/albums/9759-the-evolution/"
+          },
+          {
+            "title": "Ciara New Single Like A Boy — Female First",
+            "url": "https://www.femalefirst.co.uk/music/rnbmusic/single/Ciara-2630.html"
+          },
+          {
+            "title": "Kelly Rowland Says Ciara’s Song ‘Like A Boy’ Was Actually Written For Her — MadameNoire",
+            "url": "https://madamenoire.com/1309012/kelly-rowland-ciaras-song-like-a-boy/"
+          },
+          {
+            "title": "Like a Boy — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Like_a_Boy"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T05:32:18.702Z"
+    },
+    {
       "trackId": "3nc02XsLe3UGX2v6CNyjfa",
       "title": "For I Am Death",
       "artists": "The Pretty Reckless",
@@ -461,6 +1009,185 @@
       "completedAt": "2026-12-13T03:03:19.575Z"
     },
     {
+      "trackId": "3PKZ7pt4KqRMkoxptyJKCU",
+      "title": "Not a Mistake",
+      "artists": "NOMARKMORE",
+      "album": "Little Suns",
+      "profileId": "intense",
+      "recordingKey": "cd14fd1d47341ddebe7113fdb42bc8e68ddb42d64e097a650d0007fa5d989c3d",
+      "analysis": {
+        "summary": "“Not a Mistake” is listed as the third track on NOMARKMORE’s Little Suns, running 3:07. A same-title single credits Mark Sakharov as lyricist, composer and producer. Research located release credits and useful first-person songwriting background, but no substantive track-specific interview, lyric text or arrangement review; its meaning and movement qualities therefore remain undocumented here.",
+        "facts": [
+          {
+            "text": "Amazon Music lists “Not a Mistake” as track 3 on Little Suns, with a duration of 3:07. The album is dated September 18, 2026.",
+            "sourceUrls": [
+              "https://music.amazon.com/albums/B0HDG9VC4X"
+            ]
+          },
+          {
+            "text": "Qobuz lists a same-title, 3:07 single released July 24, 2026 through NOMARKMORE Music. Its credits name Mark Sakharov as lyricist, composer, producer and vocal accompaniment. These are single-release credits; the retrieved album listing does not independently establish identical credits or mastering.",
+            "sourceUrls": [
+              "https://www.qobuz.com/us-en/album/not-a-mistake-nomarkmore/c5jl3ffi2b2hp",
+              "https://music.amazon.com/albums/B0HDG9VC4X"
+            ]
+          },
+          {
+            "text": "In his first-person SoundBetter profile, Mark Sakharov identifies himself as NOMARKMORE. He describes a general writing process of repeatedly hearing a beat or demo, identifying the narrator and situation, and developing rhymes afterward. This provides artist-level context, not a documented account of writing “Not a Mistake.”",
+            "sourceUrls": [
+              "https://www.soundbetter.com/profiles/746345-mark-sakharov"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [],
+        "musicalQualities": [],
+        "interpretation": "There is not enough track-specific evidence to offer a grounded emotional reading. The title alone cannot establish whether the song concerns self-acceptance, a relationship, regret or another subject.",
+        "uncertainties": [
+          "No retrieved source supplied the song’s lyrics or explained its specific songwriting story, narrator or emotional context.",
+          "Dedicated sound and production searches found no substantive description of this recording’s pulse, drum-and-bass relationship, rhythmic accents, instrumental textures, vocal delivery, production space or section-by-section dynamics. No audio listening is claimed.",
+          "The July single and September album listings share a title, artist and 3:07 duration, but those details alone do not prove they use an identical recording or master.",
+          "The single’s credit for vocal accompaniment does not establish the number of singers, audible harmonies or vocal layering.",
+          "The artist’s broader genre descriptions and commentary about other songs were not treated as evidence of this track’s instrumentation or arrangement."
+        ],
+        "sources": [
+          {
+            "title": "Amazon Music — Little Suns by NOMARKMORE",
+            "url": "https://music.amazon.com/albums/B0HDG9VC4X"
+          },
+          {
+            "title": "Qobuz — Not a Mistake by NOMARKMORE",
+            "url": "https://www.qobuz.com/us-en/album/not-a-mistake-nomarkmore/c5jl3ffi2b2hp"
+          },
+          {
+            "title": "SoundBetter — Mark Sakharov: profile and interview",
+            "url": "https://www.soundbetter.com/profiles/746345-mark-sakharov"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T06:03:07.674Z"
+    },
+    {
+      "trackId": "3SKH53SPQbEnZR4cJPVaz2",
+      "title": "Messy",
+      "artists": "Lola Young",
+      "album": "Messy",
+      "profileId": "feminist",
+      "recordingKey": "bf1aec12f023fdf6989044e9907b947564011038652f86cad8cb8b50461bfe93",
+      "analysis": {
+        "summary": "“Messy” turns the frustration of never meeting someone else’s expectations into a defense of being imperfect. Young describes it as both personal relationship writing and a reflection of her own self-image. The original studio recording pairs conversational vocals with a live-band foundation whose changing drum, bass and guitar details keep the groove moving rather than mechanically repeating. ([atwoodmagazine.com](https://atwoodmagazine.com/lymw-lola-young-this-wasnt-meant-for-you-anyway-album-interview-music-feature/))",
+        "facts": [
+          {
+            "text": "The supplied recording matches the original solo studio single: Universal’s official upload identifies Lola Young’s “Messy,” released May 30, 2024, under the single title Messy. It is also included on This Wasn’t Meant for You Anyway.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=mhTiOYFF0wg",
+              "https://atwoodmagazine.com/lymw-lola-young-this-wasnt-meant-for-you-anyway-album-interview-music-feature/"
+            ]
+          },
+          {
+            "text": "The official recording credits list Lola Young and Conor Dickinson as songwriters; Solomonophonic, manuka., Monsune and Carter Lang as producers; Nathan Phillips as mixing engineer; and Dale Becker as mastering engineer. These are published credits, not an assessment of any subsequent credit dispute. ([youtube.com](https://www.youtube.com/watch?v=mhTiOYFF0wg&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=mhTiOYFF0wg"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Young told Atwood that the song concerns the struggle between fitting someone else’s expectations and remaining herself. She identifies embracing imperfections and finding strength in her identity as central to its meaning. ([atwoodmagazine.com](https://atwoodmagazine.com/lymw-lola-young-this-wasnt-meant-for-you-anyway-album-interview-music-feature/))",
+            "sourceUrls": [
+              "https://atwoodmagazine.com/lymw-lola-young-this-wasnt-meant-for-you-anyway-album-interview-music-feature/"
+            ]
+          },
+          {
+            "text": "Its inspiration is broader than one romantic partner. In comments to Jimmy Fallon reported by Capital, Young connected it to close family, her feelings about herself, ADHD and difficult men. This supports overlapping relationship and self-image readings rather than a single narrowly defined subject.",
+            "sourceUrls": [
+              "https://www.capitalfm.com/news/music/lola-young-messy-lyrics-meaning/"
+            ]
+          },
+          {
+            "text": "Young told NME that she wrote from an intensely personal, difficult period and that hearing the song could bring those feelings back. She understood its wider connection as the experience of feeling perpetually insufficient for another person. ([nme.com](https://www.nme.com/news/music/lola-young-interview-messy-lyrics-meaning-songwriter-advice-album-3864600?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.nme.com/news/music/lola-young-interview-messy-lyrics-meaning-songwriter-advice-album-3864600"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Dork describes the vocal delivery as conversational and almost offhand, with enough space in the production for the frustration to register. The useful distinction is speech-like, lived-in exasperation rather than constant theatrical emphasis. ([readdork.com](https://readdork.com/track/lola-young-messy-2024))",
+            "sourceUrls": [
+              "https://readdork.com/track/lola-young-messy-2024"
+            ]
+          },
+          {
+            "text": "The Mix Review identifies live drums, bass and guitar as the arrangement’s moving foundation. For a dancer, its key observation is continual small changes: the first chorus gains kick-drum activity, while the second gains faster tambourine subdivisions—more little pulses between the main beats. ([themixreview.org](https://themixreview.org/reviews/messy/))",
+            "sourceUrls": [
+              "https://themixreview.org/reviews/messy/"
+            ]
+          },
+          {
+            "text": "The same review hears bass flourishes and longer-held notes leading into sections. Guitar answers gaps in the second verse, lets notes ring longer toward verse endings and appears to add distortion for stronger chorus edges.",
+            "sourceUrls": [
+              "https://themixreview.org/reviews/messy/"
+            ]
+          },
+          {
+            "text": "Keyboard color helps distinguish sections: The Mix Review describes a soft, brass-like sustained sound in the verses and a glassy, wavering synthesizer layer that opens out the choruses and becomes especially exposed in the outro.",
+            "sourceUrls": [
+              "https://themixreview.org/reviews/messy/"
+            ]
+          },
+          {
+            "text": "The Mix Review also notes spacious, effects-treated guitar additions, extra layering in later choruses and a guitar solo. Its account suggests development through accumulating color and changing performance details, not simply repeating an identical backing.",
+            "sourceUrls": [
+              "https://themixreview.org/reviews/messy/"
+            ]
+          }
+        ],
+        "interpretation": "An evidence-based reading is that the track lets vulnerability carry a strut: the words resist impossible demands, while the changing band performance provides forward motion. For movement, a useful approach is to distinguish the dependable underlying pulse from the smaller drum, bass and guitar gestures that create lift and emphasis. This is an interpretation of the published descriptions, not a claim of direct listening.",
+        "uncertainties": [
+          "No audio was auditioned; sound descriptions above are attributed to published accounts.",
+          "The detailed arrangement review concerns the approximately 4:44 original studio recording, not a stripped, acoustic, live or shortened radio version.",
+          "The retrieved evidence does not establish exact vocal register, harmony layering, vocal reverb treatment, or precise kick-and-bass alignment. No claims about those details are made.",
+          "The Mix with the Masters artist page confirms a production breakdown with Young, Jared Solomon and manuka, but the breakdown itself was not retrieved; its unavailable contents are not used as evidence."
+        ],
+        "sources": [
+          {
+            "title": "Universal Music Group: Messy — official audio and credits",
+            "url": "https://www.youtube.com/watch?v=mhTiOYFF0wg"
+          },
+          {
+            "title": "Atwood Magazine: Lola Young interview",
+            "url": "https://atwoodmagazine.com/lymw-lola-young-this-wasnt-meant-for-you-anyway-album-interview-music-feature/"
+          },
+          {
+            "title": "Capital: Lola Young explains the meaning behind Messy",
+            "url": "https://www.capitalfm.com/news/music/lola-young-messy-lyrics-meaning/"
+          },
+          {
+            "title": "NME: Lola Young on the impact and inspiration of Messy",
+            "url": "https://www.nme.com/news/music/lola-young-interview-messy-lyrics-meaning-songwriter-advice-album-3864600"
+          },
+          {
+            "title": "The Mix Review: Messy",
+            "url": "https://themixreview.org/reviews/messy/"
+          },
+          {
+            "title": "Dork: Messy track profile",
+            "url": "https://readdork.com/track/lola-young-messy-2024"
+          },
+          {
+            "title": "Mix with the Masters: Lola Young",
+            "url": "https://mixwiththemasters.com/masters/lola-young"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T05:58:57.093Z"
+    },
+    {
       "trackId": "3TP8KZt9tJGyeBRVyDysp9",
       "title": "Better If Worse (with Matt Maeson)",
       "artists": "HAFFWAY,Matt Maeson",
@@ -562,6 +1289,134 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T02:27:40.842Z"
+    },
+    {
+      "trackId": "4E63weMCaNZuGPEFMnuEi8",
+      "title": "exes",
+      "artists": "Tate McRae",
+      "album": "THINK LATER",
+      "profileId": "confident",
+      "recordingKey": "9f73ad1c086228a38b8e5262d53b8a1b3dbe18abbf452dc659e4e3bdf0d2a4d5",
+      "analysis": {
+        "summary": "“exes” pairs a playful, unapologetic breakup stance with McRae’s admission that her own relationship habits can be destructive. Written at the end of the THINK LATER sessions, it helped complete the album’s pop identity. The recording’s documented musical signatures are bursts of synthesizer, breathy vocals, a recurring melodic and chord pattern, and a bridge with quicker rhythmic phrasing. Its dance appeal rests more on repetition and attitude than on large arrangement changes. ([sonymusic.ca](https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes))",
+        "facts": [
+          {
+            "text": "McRae wrote the song with Ryan Tedder and Tyler Spry; Tedder and Spry produced it.",
+            "sourceUrls": [
+              "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes",
+              "https://themusicalhype.com/tate-mcrae-exes-song-review/"
+            ]
+          },
+          {
+            "text": "McRae says she and Tedder wrote “exes” in approximately 30 minutes on the last day of the album-making process.",
+            "sourceUrls": [
+              "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes"
+            ]
+          },
+          {
+            "text": "In her Dork interview, McRae described “exes” as the final song she wrote for THINK LATER and the missing piece that made her feel she had fully expressed her pop side.",
+            "sourceUrls": [
+              "https://readdork.com/features/tate-mcrae-the-cut-cover-december-2023"
+            ]
+          },
+          {
+            "text": "The original single appeared on November 17, 2023, before the December 8 album release supplied in the recording identity. The retrieved descriptions concern the original solo studio song, rather than a live, stripped or remix arrangement.",
+            "sourceUrls": [
+              "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes",
+              "https://www.thecrimson.com/article/2023/11/21/exes-tate-mcrae-single-review-fun-but-forgettable/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "McRae explicitly identifies the subject as her flaws in relationships, including self-deprecation and self-sabotage. That makes the song more self-implicating than a straightforward attack on former partners.",
+            "sourceUrls": [
+              "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes"
+            ]
+          },
+          {
+            "text": "The Musical Hype reads the verses as admissions of pride, uncertainty about what she wants, and a tendency to destroy relationships before they develop.",
+            "sourceUrls": [
+              "https://themusicalhype.com/tate-mcrae-exes-song-review/"
+            ]
+          },
+          {
+            "text": "The Harvard Crimson characterizes the chorus as playful and unapologetic, while noting occasional admissions of wrongdoing. Its critic considers the repeated dismissals emotionally shallow—a critical judgment, not McRae’s stated intention.",
+            "sourceUrls": [
+              "https://www.thecrimson.com/article/2023/11/21/exes-tate-mcrae-single-review-fun-but-forgettable/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Electronic texture: Sony’s recording-specific description identifies synthesizer bursts throughout, with McRae’s vocal delivery providing propulsion. Listen conceptually for recurring electronic accents supporting the voice, rather than assuming a guitar- or piano-led arrangement.",
+            "sourceUrls": [
+              "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes"
+            ]
+          },
+          {
+            "text": "Vocal character: Intersect specifically describes the vocals on “exes” as breathy, giving the performance a sultry quality alongside its lively energy. The source does not establish detailed harmony layers or a particular vocal register.",
+            "sourceUrls": [
+              "https://www.intersectmagazine.com/post/tate-mcrae-think-later-album-review"
+            ]
+          },
+          {
+            "text": "Repetition and movement: The Harvard Crimson hears a melody repeatedly alternating around two pitches over one recurring four-chord progression. For a dancer, that suggests a strongly recognizable returning pattern rather than frequent harmonic changes; the reviewer finds this excessively cyclical.",
+            "sourceUrls": [
+              "https://www.thecrimson.com/article/2023/11/21/exes-tate-mcrae-single-review-fun-but-forgettable/"
+            ]
+          },
+          {
+            "text": "Section contrast: According to The Harvard Crimson, the introduction returns as the post-chorus and the ending revisits the chorus. The bridge introduces quicker note patterns against the steadier pattern elsewhere—an increase in rhythmic activity, not a documented tempo change.",
+            "sourceUrls": [
+              "https://www.thecrimson.com/article/2023/11/21/exes-tate-mcrae-single-review-fun-but-forgettable/"
+            ]
+          },
+          {
+            "text": "Stylistic comparison: East Side Vibes hears an early-to-mid-2000s character, comparing the production with Timbaland’s work for Justin Timberlake and Nelly Furtado. It highlights the synth-led melody and energetic beat. This is a reviewer's sonic comparison, not a production credit or confirmed influence.",
+            "sourceUrls": [
+              "https://eastsidevibess.blog/2023/12/12/tate-mcrae-think-later-review/"
+            ]
+          }
+        ],
+        "interpretation": "A useful reading is confidence used as a shield: the narrator turns awareness of her own messy behavior into a teasing, outwardly unbothered performance. For movement, the documented repeating patterns suggest sustained attitude and recurring gestures, while the bridge’s quicker phrasing offers a contrasting burst of articulation. This is an interpretive movement suggestion, not a claim based on direct audio listening. ([sonymusic.ca](https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes))",
+        "uncertainties": [
+          "The retrieved sources do not establish the exact kick-drum/bass relationship, downbeat accents, offbeat percussion patterns or bass timbre.",
+          "Detailed vocal layering, reverb, stereo placement, distortion and changes in production density are not documented well enough to describe confidently.",
+          "The section-by-section rhythmic account comes from The Harvard Crimson’s review of the original single; it has not been independently checked against audio or a score.",
+          "No direct audio listening was performed. Musical descriptions above are attributed published observations, not firsthand listening claims."
+        ],
+        "sources": [
+          {
+            "title": "Sony Music Canada — Tate McRae Releases “exes”",
+            "url": "https://www.sonymusic.ca/press_release/tate-mcrae-releases-exes"
+          },
+          {
+            "title": "Dork — Tate McRae is a star: “I feel like I finally cracked the code”",
+            "url": "https://readdork.com/features/tate-mcrae-the-cut-cover-december-2023"
+          },
+          {
+            "title": "The Harvard Crimson — ‘exes’ Review: Tate McRae’s Latest Single is Fun But Forgettable",
+            "url": "https://www.thecrimson.com/article/2023/11/21/exes-tate-mcrae-single-review-fun-but-forgettable/"
+          },
+          {
+            "title": "The Musical Hype — Tate McRae, exes | Song Review",
+            "url": "https://themusicalhype.com/tate-mcrae-exes-song-review/"
+          },
+          {
+            "title": "Intersect — In Review: Tate McRae’s THINK LATER",
+            "url": "https://www.intersectmagazine.com/post/tate-mcrae-think-later-album-review"
+          },
+          {
+            "title": "East Side Vibes — Tate McRae – THINK LATER Review",
+            "url": "https://eastsidevibess.blog/2023/12/12/tate-mcrae-think-later-review/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T05:39:37.245Z"
     },
     {
       "trackId": "54jvLVojOWiQRubRfKmZ2k",
@@ -694,6 +1549,98 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T02:54:12.721Z"
+    },
+    {
+      "trackId": "5N7Cdi5Te9E3rejjuyRwll",
+      "title": "Your Chaos",
+      "artists": "NOMARKMORE",
+      "album": "Exhibition Number Zero",
+      "profileId": "intense",
+      "recordingKey": "f4c7ca3fd62ef29fe48a6e946cb01f6c8c4538fdc3752b861dcc04325222d675",
+      "analysis": {
+        "summary": "“Your Chaos” is a NOMARKMORE recording from Exhibition Number Zero, credited to songwriter and producer Mark Sakharov. Its published lyrics suggest a relationship in which devotion becomes emotional captivity: the narrator absorbs another person’s instability while losing the ability to leave. Reliable credits are available, but searches found no substantive recording-specific review or production interview establishing its instrumental textures or groove. ([music.apple.com](https://music.apple.com/us/song/1853125151?utm_source=openai))",
+        "facts": [
+          {
+            "text": "The recording appears as track four on Exhibition Number Zero, released December 1, 2025 through NOMARKMORE Music. Qobuz lists a duration of 3:45. ([qobuz.com](https://www.qobuz.com/us-en/album/exhibition-number-zero-nomarkmore/fzk21ucdlo2gc?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.qobuz.com/us-en/album/exhibition-number-zero-nomarkmore/fzk21ucdlo2gc"
+            ]
+          },
+          {
+            "text": "Apple Music credits Mark Sakharov as songwriter, producer and harmony vocalist; Qobuz independently lists him as composer, lyricist, producer and vocal accompanist. These are credits, not a complete account of how the recording was made. ([music.apple.com](https://music.apple.com/us/song/1853125151?utm_source=openai))",
+            "sourceUrls": [
+              "https://music.apple.com/us/song/1853125151",
+              "https://www.qobuz.com/us-en/album/exhibition-number-zero-nomarkmore/fzk21ucdlo2gc"
+            ]
+          },
+          {
+            "text": "In his self-authored SoundBetter profile, Sakharov identifies himself as NOMARKMORE and describes a writing process centered on the narrator, setting and concealed feelings before rhyme. This supplies general songwriting context, not a documented origin story for “Your Chaos.” ([soundbetter.com](https://www.soundbetter.com/profiles/746345-mark-sakharov))",
+            "sourceUrls": [
+              "https://www.soundbetter.com/profiles/746345-mark-sakharov"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The published transcription repeatedly connects love with confinement, shared damage and emotional numbing. This supports a reading of destructive attachment rather than uncomplicated romantic loyalty. The reading is textual interpretation, not an artist-confirmed explanation. ([lyricdown.com](https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721"
+            ]
+          },
+          {
+            "text": "Domestic images—an empty room, broken glass, television noise and reassuring messages the narrator distrusts—place the distress in everyday surroundings. Later passages emphasize fear of peace and an inability to detach, leaving the relationship unresolved rather than moving toward recovery. ([lyricdown.com](https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Harmony vocals are explicitly credited to Mark Sakharov. That establishes a credited vocal role, but the available documentation does not explain where harmonies enter, how densely they are layered, or whether they create contrast with the lead voice. ([music.apple.com](https://music.apple.com/us/song/1853125151?utm_source=openai))",
+            "sourceUrls": [
+              "https://music.apple.com/us/song/1853125151"
+            ]
+          }
+        ],
+        "interpretation": "My reading of the published lyric transcription is that the emotional center is the narrator’s dependence on being needed: endurance begins to replace a separate identity. For movement, that suggests an interpretive contrast between reaching toward someone and withdrawing into oneself—not a claim about the recording’s actual rhythmic accents. This interpretation remains provisional because the full lyrics were available only through a third-party transcription. ([lyricdown.com](https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721?utm_source=openai))",
+        "uncertainties": [
+          "No song-specific artist explanation or songwriting interview was found; Sakharov’s SoundBetter interview discusses his general approach and other work.",
+          "Dedicated sound and production searches did not establish instrumentation, kick-drum/bass interaction, offbeat accents, vocal rasp or register, reverb, distortion, or arrangement changes. No audio listening is claimed.",
+          "The full lyric transcription came from LyricDown and could not be independently verified against an artist-published lyric sheet; the opening excerpt in Apple Music agrees with its opening.",
+          "Automated analysis pages disagree about tempo and key. Their measurements and mood labels were not treated as dependable descriptions of the recording.",
+          "Retrieved release pages identify the album recording without a live, acoustic, stripped, remix or featured-artist qualifier; they do not provide a detailed version history."
+        ],
+        "sources": [
+          {
+            "title": "Apple Music — Your Chaos: credits and lyric excerpt",
+            "url": "https://music.apple.com/us/song/1853125151"
+          },
+          {
+            "title": "Qobuz — Exhibition Number Zero: track listing and credits",
+            "url": "https://www.qobuz.com/us-en/album/exhibition-number-zero-nomarkmore/fzk21ucdlo2gc"
+          },
+          {
+            "title": "SoundBetter — Mark Sakharov: artist profile and interview",
+            "url": "https://www.soundbetter.com/profiles/746345-mark-sakharov"
+          },
+          {
+            "title": "LyricDown — Your Chaos: third-party lyric transcription",
+            "url": "https://www.lyricdown.com/lrc/nomarkmore-your-chaos-30830721"
+          },
+          {
+            "title": "SongData — Your Chaos: automated analysis",
+            "url": "https://songdata.io/track/5N7Cdi5Te9E3rejjuyRwll/Your-Chaos-by-NOMARKMORE"
+          },
+          {
+            "title": "Trackify — Your Chaos: conflicting automated analysis",
+            "url": "https://trackify.am/track/5N7Cdi5Te9E3rejjuyRwll/tempo"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T06:36:55.882Z"
     },
     {
       "trackId": "6bON0csSf7G4LDsUrBwQ54",
@@ -897,6 +1844,131 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T03:18:43.362Z"
+    },
+    {
+      "trackId": "6igsoAR6Co9u7Rq3U7mlOD",
+      "title": "Hollywood Swinging",
+      "artists": "Kool & The Gang",
+      "album": "Wild And Peaceful",
+      "profileId": "confident",
+      "recordingKey": "611bb7191c6cb6bd0250804330108dc76dbe3c66a71d794a4cdf30dfeb5aa213",
+      "analysis": {
+        "summary": "“Hollywood Swinging,” from Kool & The Gang’s Wild And Peaceful, turns the excitement of reaching Hollywood into communal funk. Artist interviews connect it to the band’s first California experiences and a burst of collective songwriting under record-label pressure. Published reviews emphasize a buoyant, slightly brisker-than-midtempo feel, whistles, chanted vocals, layered voices, guitar and punchy horns—not merely a solo singer over accompaniment. ([maximumfun.org](https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-robert-kool-bell-of-kool-the-gang/))",
+        "facts": [
+          {
+            "text": "Keyboardist Ricky Westfield, also known as Ricky West, sings lead. The original recording was produced by Kool & The Gang; song credits name the seven core members as writers. ([allmusic.com](https://www.allmusic.com/song/hollywood-swinging-mt0016903342?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.allmusic.com/song/hollywood-swinging-mt0016903342"
+            ]
+          },
+          {
+            "text": "Robert Bell recalls the band rejecting a proposed outside producer, then jamming in a New York studio from morning until midnight and creating “Funky Stuff,” “Jungle Boogie” and “Hollywood Swinging.” This is his retrospective account of the songs’ creation, not proof that every finished master was completed that day. ([maximumfun.org](https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-robert-kool-bell-of-kool-the-gang/))",
+            "sourceUrls": [
+              "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-robert-kool-bell-of-kool-the-gang/"
+            ]
+          },
+          {
+            "text": "The song became the group’s first number-one R&B single and reached number six on the US pop chart in 1974, following its appearance on the 1973 album. ([allmusic.com](https://www.allmusic.com/song/hollywood-swinging-mt0016903342?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.allmusic.com/song/hollywood-swinging-mt0016903342"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Robert Bell directly connects the song to driving from New Jersey to Los Angeles, seeing the Hollywood signs and feeling the excitement of finally arriving. Hollywood is therefore an actual destination remembered by the band, not just an abstract symbol of glamour.",
+            "sourceUrls": [
+              "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-robert-kool-bell-of-kool-the-gang/"
+            ]
+          },
+          {
+            "text": "Ronald Bell’s songwriting interview credits Ricky Westfield with writing the song’s narrative lyrics. Robert Bell’s broader account stresses collective creation; these describe different contributions rather than necessarily conflicting authorship claims.",
+            "sourceUrls": [
+              "https://www.songwriteruniverse.com/ronald-bell-kool-gang-2016/",
+              "https://www.kmuw.org/music/2024-06-06/celebrate-good-times-kool-the-gang-ready-to-groove-in-wichita"
+            ]
+          },
+          {
+            "text": "In the Recording Academy interview, Bell describes a story about heading to California to become successful and connects the Hollywood idea with New York radio personality Frankie Crocker’s elongated Hollywood catchphrase. This adds aspiration and show-business ambition to the travel memory.",
+            "sourceUrls": [
+              "https://www.grammy.com/news/living-legends-kool-and-the-gang-george-brown-robert-bell-interview-videos-new-album/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Pulse and energy: Andrew Hamilton’s AllMusic album review describes this specific track as slightly faster than midtempo, with whistles and a festive atmosphere. For a dancer, that suggests buoyant forward motion rather than either a slow sway or a frantic sprint; that movement description is an interpretation of the review, not a measured tempo. ([allmusic.com](https://www.allmusic.com/album/wild-and-peaceful-mw0000181827))",
+            "sourceUrls": [
+              "https://www.allmusic.com/album/wild-and-peaceful-mw0000181827"
+            ]
+          },
+          {
+            "text": "Voices and groove: The Vinyl District discusses “Hollywood Swinging” and “Jungle Boogie” together in terms of chanted vocals, forceful horn arrangements and elastic-feeling grooves. It singles out “Hollywood Swinging” as subtler, with numerous layered voices and sounds. These descriptions point toward collective rhythmic energy rather than a single uninterrupted lead-vocal spotlight. ([thevinyldistrict.com](https://www.thevinyldistrict.com/storefront/graded-on-a-curve-kool-and-the-gang-wild-and-peaceful-2/))",
+            "sourceUrls": [
+              "https://www.thevinyldistrict.com/storefront/graded-on-a-curve-kool-and-the-gang-wild-and-peaceful-2/"
+            ]
+          },
+          {
+            "text": "Instrumental color: The Vinyl District specifically highlights the song’s guitar and horns. Track-level credits on Apple Music additionally list Robert Bell on bass, George Brown on drums and percussion, Ricky Westfield on electric piano, Claydes Smith on guitar, saxophones, trumpet and congas. Credits establish the instrumental palette, but not exactly when or how prominently each instrument plays.",
+            "sourceUrls": [
+              "https://www.thevinyldistrict.com/storefront/graded-on-a-curve-kool-and-the-gang-wild-and-peaceful-2/",
+              "https://music.apple.com/us/song/1579926162"
+            ]
+          },
+          {
+            "text": "Discovery distinction: The Vinyl District hears this recording as anticipating the band’s later move toward disco while retaining intricate vocal and instrumental layering. That makes the combination of accessible dance momentum and busy ensemble detail a more useful comparison point than genre alone.",
+            "sourceUrls": [
+              "https://www.thevinyldistrict.com/storefront/graded-on-a-curve-kool-and-the-gang-wild-and-peaceful-2/"
+            ]
+          }
+        ],
+        "interpretation": "The song can be understood as arrival made physical: ambition becomes a shared party rather than a private confession. Combining Bell’s travel-and-success account with reviewers’ descriptions of chants, whistles and layered ensemble playing, its emotional center seems to be collective confidence—excitement that invites everyone nearby to participate. This is an interpretation of the documented context and criticism, not a claim of direct audio listening.",
+        "uncertainties": [
+          "The retrieved sources do not establish the exact kick-drum/bass relationship, offbeat placements, repeating keyboard figure, vocal register or rasp, reverb treatment, or opening-to-ending arrangement changes. No beat placements, timestamps or audio measurements are inferred.",
+          "Studio accounts differ: Robert Bell’s interview names a Soho studio transcribed as Bag East for the creation session, while AllMusic identifies Mediasound for recording. The evidence does not resolve whether these refer to separate stages.",
+          "Apple Music’s detailed instrumental credits come from a compilation presentation of the song, not the supplied album page. They are supporting personnel evidence, not a definitive map of every audible part in this album master.",
+          "A retrieved 1974 concert review describes a trumpet solo during a live “Hollywood Swinging.” That live arrangement has not been transferred to the studio recording.",
+          "No audio was directly auditioned; sonic descriptions above are attributed to published reviews and credits."
+        ],
+        "sources": [
+          {
+            "title": "Bullseye: Robert “Kool” Bell — interview transcript",
+            "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-robert-kool-bell-of-kool-the-gang/"
+          },
+          {
+            "title": "Ronald Bell interview: Writing Kool & The Gang’s classic songs",
+            "url": "https://www.songwriteruniverse.com/ronald-bell-kool-gang-2016/"
+          },
+          {
+            "title": "Living Legends: Kool & The Gang — Recording Academy interview",
+            "url": "https://www.grammy.com/news/living-legends-kool-and-the-gang-george-brown-robert-bell-interview-videos-new-album/"
+          },
+          {
+            "title": "Celebrate Good Times: Kool & The Gang ready to groove in Wichita — KMUW",
+            "url": "https://www.kmuw.org/music/2024-06-06/celebrate-good-times-kool-the-gang-ready-to-groove-in-wichita"
+          },
+          {
+            "title": "Hollywood Swinging — Ed Hogan, AllMusic",
+            "url": "https://www.allmusic.com/song/hollywood-swinging-mt0016903342"
+          },
+          {
+            "title": "Wild and Peaceful — Andrew Hamilton, AllMusic",
+            "url": "https://www.allmusic.com/album/wild-and-peaceful-mw0000181827"
+          },
+          {
+            "title": "Graded on a Curve: Kool and the Gang, Wild and Peaceful — The Vinyl District",
+            "url": "https://www.thevinyldistrict.com/storefront/graded-on-a-curve-kool-and-the-gang-wild-and-peaceful-2/"
+          },
+          {
+            "title": "Hollywood Swinging — Apple Music track credits",
+            "url": "https://music.apple.com/us/song/1579926162"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T05:56:29.135Z"
     },
     {
       "trackId": "7DkTneByAopqOjXFG6XlZK",
