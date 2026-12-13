@@ -1,0 +1,1159 @@
+{
+  "schemaVersion": 1,
+  "songs": [
+    {
+      "trackId": "1nUC2uuKUl49tDwQ1m4A1J",
+      "title": "BURNER PHONE",
+      "artists": "cleopatrick",
+      "album": "SCRAP",
+      "profileId": "intense",
+      "recordingKey": "6e6b9bed0c58d1c5defd5ec0e74a110c5e0277086d7266dfcf833cc813b7aea4",
+      "analysis": {
+        "summary": "“BURNER PHONE” is a guitar-and-drums-forward song whose energetic surface contrasts with lyrics about avoiding contact. Radio Q describes prominent, dynamic vocals, while VISIONS places it among SCRAP’s fuzz- and noise-soaked tracks that reconnect with the heavier energy of BUMMER. The strongest evidence supports a gritty, physically forceful sound, but not a detailed beat-by-beat arrangement map. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+        "facts": [
+          {
+            "text": "The artist’s Bandcamp lists “BURNER PHONE” as SCRAP’s second track, following the separately indexed “intro,” with a duration of 3:21. The release is dated December 5, 2025. ([cleopatrick.bandcamp.com](https://cleopatrick.bandcamp.com/album/scrap?utm_source=openai))",
+            "sourceUrls": [
+              "https://cleopatrick.bandcamp.com/album/scrap"
+            ]
+          },
+          {
+            "text": "Published track credits identify Luke Gruntz on guitar and vocals and Ian Fraser on drums, with both credited as writers. ([readdork.com](https://readdork.com/album/cleopatrick-scrap?utm_source=openai))",
+            "sourceUrls": [
+              "https://readdork.com/album/cleopatrick-scrap"
+            ]
+          },
+          {
+            "text": "The official artist-channel upload credits ZIG PRODUCTION HOUSE as producer and documents an earlier single release on October 24, 2025, preceding its inclusion on SCRAP. ([youtube.com](https://www.youtube.com/watch?v=Sa8ksfOzPIE&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=Sa8ksfOzPIE"
+            ]
+          },
+          {
+            "text": "For broader context, Radio Q reports that SCRAP brings together new material, older ideas and recordings from different stages of the band’s history. This does not establish when “BURNER PHONE” itself was written or recorded. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+            "sourceUrls": [
+              "https://www.radioq.de/adw/cleopatrick-scrap/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Radio Q highlights lyrics about deliberately avoiding calls and being home alone with a switched-off phone. These support a theme of withdrawal and making oneself unavailable, rather than establishing a literal crime-related narrative from the title. The reviewer frames the song as expressing everyday turmoil through an energetic performance. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+            "sourceUrls": [
+              "https://www.radioq.de/adw/cleopatrick-scrap/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Radio Q specifically describes guitar and drums as foregrounded in this recording. For a movement-oriented listener, those are the best-supported elements to follow for its physical drive; the review does not establish the precise kick pattern or its relationship to the low end. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+            "sourceUrls": [
+              "https://www.radioq.de/adw/cleopatrick-scrap/"
+            ]
+          },
+          {
+            "text": "VISIONS groups “BURNER PHONE,” “GUTS” and “NOW ZERO” together as returning to BUMMER’s fuzz- and noise-drenched energy. In plain language, the useful texture distinction is rough, buzzy distortion rather than a clean, polished rock surface. This is a published listening description, not an independently verified account of the effects equipment. ([visions.de](https://www.visions.de/review/cleopatrick-scrap-mixtape/))",
+            "sourceUrls": [
+              "https://www.visions.de/review/cleopatrick-scrap-mixtape/"
+            ]
+          },
+          {
+            "text": "Radio Q describes the vocal as present and dynamic: a noticeable, active part of the performance rather than merely background atmosphere. The source does not specify register, rasp, breathiness, harmonies or vocal doubling. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+            "sourceUrls": [
+              "https://www.radioq.de/adw/cleopatrick-scrap/"
+            ]
+          }
+        ],
+        "interpretation": "A cautious reading is that the song turns social retreat into outward force: the narrator avoids connection while the documented guitar-and-drum energy pushes forward. That contrast suggests restless withdrawal rather than peaceful solitude. This is an interpretation of the reported lyrics and sound, not a confirmed statement of the writers’ intent. ([radioq.de](https://www.radioq.de/adw/cleopatrick-scrap/))",
+        "uncertainties": [
+          "No retrieved artist interview explained this song’s specific writing origin, autobiographical circumstances or intended meaning.",
+          "Sources do not establish the studio recording’s kick-and-bass relationship, syncopation, exact rhythmic accents, vocal layering, reverb, or opening-to-ending changes. No direct audio listening was performed.",
+          "A Toronto concert review describes aggressive riffs, deep bass and forceful drumming during a live performance. Those details were not transferred to the SCRAP studio recording.",
+          "SCRAP-wide descriptions of piano sketches, samples, glitches and interludes do not establish that those sounds occur within “BURNER PHONE.”",
+          "The earlier single and SCRAP track have matching reported durations, but the retrieved sources do not explicitly confirm identical mixes or masters."
+        ],
+        "sources": [
+          {
+            "title": "cleopatrick — SCRAP, official Bandcamp",
+            "url": "https://cleopatrick.bandcamp.com/album/scrap"
+          },
+          {
+            "title": "Radio Q — cleopatrick: SCRAP, Leah Schorsch",
+            "url": "https://www.radioq.de/adw/cleopatrick-scrap/"
+          },
+          {
+            "title": "VISIONS — Cleopatrick: Scrap (Mixtape), Julia Grasmik",
+            "url": "https://www.visions.de/review/cleopatrick-scrap-mixtape/"
+          },
+          {
+            "title": "Dork — SCRAP album profile and track credits",
+            "url": "https://readdork.com/album/cleopatrick-scrap"
+          },
+          {
+            "title": "BURNER PHONE — official artist-channel upload and production credit",
+            "url": "https://www.youtube.com/watch?v=Sa8ksfOzPIE"
+          },
+          {
+            "title": "ADDICTED Magazine — Cleopatrick returns to Toronto at HISTORY",
+            "url": "https://www.weraddicted.com/cleopatrick-returns-to-toronto-at-history/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:08:41.074Z"
+    },
+    {
+      "trackId": "2mNGL7mZILSqZHxGboJaO9",
+      "title": "COMË N GO",
+      "artists": "Yeat",
+      "album": "DANGEROUS SUMMER",
+      "profileId": "confident",
+      "recordingKey": "3eb2c1feb5434103e9357e42e6dd75c2c04734d11f2aa2b9cc84672f4d04864b",
+      "analysis": {
+        "summary": "“COMË N GO” pairs Yeat’s melodic, repetitive delivery with spacious synth production and a bouncing groove. Its clearest songwriting story is unusually concrete: Yeat recorded over Sapjer’s drumless instrumental while imagining the percussion, then BNYX added the drums. Yeat also devised the choir part by singing it first. The lyrics emphasize urgent desire, luxury and status rather than a developed narrative. ([uk.complex.com](https://uk.complex.com/music/a/eric-skelton/yeat-pray-love?utm_source=openai))",
+        "facts": [
+          {
+            "text": "The official recording credits name BNYX and Sapjer as producers and programmers, with Yeat as the sole credited rap vocalist. Songwriting is credited to Noah Smith, Benjamin Saint Fort and Jasper Levering.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=z0hJswr1v0M"
+            ]
+          },
+          {
+            "text": "Yeat told Complex that Sapjer sent him an instrumental without drums. He recorded his performance while imagining the drum part, then brought in BNYX, whose additions matched what he had envisioned.",
+            "sourceUrls": [
+              "https://uk.complex.com/music/a/eric-skelton/yeat-pray-love"
+            ]
+          },
+          {
+            "text": "In the same interview, Yeat said he first sang the choir idea himself before it was added to the recording. He described DANGEROUS SUMMER as a quickly assembled snapshot of his creative direction and new material to perform at shows.",
+            "sourceUrls": [
+              "https://uk.complex.com/music/a/eric-skelton/yeat-pray-love"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The song mixes demands for immediate attention and sexual availability with boasts about money, diamonds, exclusivity and access to an enviable lifestyle. Dork characterizes its relationship dynamic as transactional; Legends Will Never Die similarly highlights the demand for gratitude for the lifestyle he provides.",
+            "sourceUrls": [
+              "https://readdork.com/track/yeat-come-n-go",
+              "https://legendswillneverdie.com/2025/08/01/yeat-dangerous-summer-review/"
+            ]
+          },
+          {
+            "text": "Repeated commands and directional language make the chorus function as a chant. Dork emphasizes repetition and swagger over narrative development, while Ratings Game Music finds the chorus melody compelling despite judging the lyrics insubstantial.",
+            "sourceUrls": [
+              "https://readdork.com/track/yeat-come-n-go",
+              "https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/"
+            ]
+          },
+          {
+            "text": "The published lyric transcription ends with images of diamonds becoming a weight and someone wanting distance. Read as text, that introduces a brief tension between the attraction of luxury and the wish to step away; this is an interpretation, not an artist-confirmed explanation.",
+            "sourceUrls": [
+              "https://readdork.com/track/yeat-come-n-go"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Synthesizers are a documented foreground texture. Ratings Game Music describes them as lush and the production as expansive and spacey; Legends Will Never Die calls the synths quirky. Together, these descriptions suggest an enveloping electronic setting with distinctive synthetic colors rather than a bare accompaniment.",
+            "sourceUrls": [
+              "https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/",
+              "https://legendswillneverdie.com/2025/08/01/yeat-dangerous-summer-review/"
+            ]
+          },
+          {
+            "text": "For movement, the strongest published description is the combination of bounce and atmosphere: Ratings Game Music hears a smooth-moving groove beneath the broad synth setting. That supports thinking of the track as buoyant rather than relentlessly abrasive, but does not establish particular kick, bass or offbeat patterns.",
+            "sourceUrls": [
+              "https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/"
+            ]
+          },
+          {
+            "text": "The vocal hook is a major musical anchor. Ratings Game Music praises its hypnotic melody and Yeat’s effortless flow; Dork describes his delivery as clipped and rhythmically precise, with the voice functioning as another texture in the mix. These accounts highlight both the singable hook and the short, rhythm-focused phrases.",
+            "sourceUrls": [
+              "https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/",
+              "https://readdork.com/track/yeat-come-n-go"
+            ]
+          },
+          {
+            "text": "A choir part is confirmed by Yeat’s own account of the session. This establishes a choral layer alongside the programmed production, although the interview does not specify its exact placement, personnel or whether it was sampled, synthesized or newly recorded.",
+            "sourceUrls": [
+              "https://uk.complex.com/music/a/eric-skelton/yeat-pray-love"
+            ]
+          },
+          {
+            "text": "The drums were added after Yeat recorded his vocal, rather than serving as the finished backing he initially performed against. This production sequence is useful context for the relationship between his phrasing and the eventual groove; it does not mean the released track begins without drums.",
+            "sourceUrls": [
+              "https://uk.complex.com/music/a/eric-skelton/yeat-pray-love"
+            ]
+          }
+        ],
+        "interpretation": "A useful dancer-oriented reading is buoyancy inside a large, floating space: the groove supplies momentum while the synth atmosphere gives the vocal room to glide, and the repeated hook offers a recurring movement cue. Emotionally, the song projects swagger and immediate appetite, with a possible flicker of unease in its closing imagery. This synthesis draws on the cited descriptions and lyric transcription, not direct audio listening. ([ratingsgamemusic.com](https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/))",
+        "uncertainties": [
+          "No retrieved artist statement explains a specific real-life relationship or incident behind the lyrics.",
+          "The retrieved sources concern the original DANGEROUS SUMMER studio recording; no alternate-version arrangement was used.",
+          "The evidence does not establish the kick-and-bass relationship, exact drum pattern, syncopation, vocal register, harmony voicings, or specific reverb and distortion treatments.",
+          "No sufficiently detailed source maps the opening, verse-to-chorus transitions, builds or ending in sound. The published lyric sections establish textual organization, not audible arrangement changes.",
+          "The choir’s production method and exact placement remain unspecified. The drumless instrumental belongs to the creation story and should not be mistaken for a description of the released introduction."
+        ],
+        "sources": [
+          {
+            "title": "Yeat — COMË N GO: official audio and recording credits",
+            "url": "https://www.youtube.com/watch?v=z0hJswr1v0M"
+          },
+          {
+            "title": "Complex — YEAT PRAY LOVE, interview by Eric Skelton",
+            "url": "https://uk.complex.com/music/a/eric-skelton/yeat-pray-love"
+          },
+          {
+            "title": "Ratings Game Music — Yeat: DANGEROUS SUMMER (Album Review)",
+            "url": "https://ratingsgamemusic.com/2025/08/01/yeat-dangerous-summer-album-review/"
+          },
+          {
+            "title": "Legends Will Never Die — Yeat: Dangerous Summer review",
+            "url": "https://legendswillneverdie.com/2025/08/01/yeat-dangerous-summer-review/"
+          },
+          {
+            "title": "Dork — Yeat: COMË N GO track profile and lyrics",
+            "url": "https://readdork.com/track/yeat-come-n-go"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:04:48.045Z"
+    },
+    {
+      "trackId": "2Ojr742JINM4QEOk7vQGEh",
+      "title": "Never Have I Ever",
+      "artists": "Rainbow Kitten Surprise",
+      "album": "Never Have I Ever",
+      "profileId": "introspective",
+      "recordingKey": "490417832ff51b9698e2f0c0a22d6e7731f85b28710bbeef264a3c2f3e60f8d9",
+      "analysis": {
+        "summary": "“Never Have I Ever” pairs romantic uncertainty with a deliberately fun, movement-oriented presentation. Reviews describe a pulsing kick drum, plucked and twangy guitar, crisp hi-hat, bass supporting intimate vocals, and a gradual lift toward an energetic chorus. Ela Melo’s stated intention was simple: “We just wanted to do something fun!” These descriptions concern the studio single, not a live or acoustic arrangement. ([loudwomen.org](https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/))",
+        "facts": [
+          {
+            "text": "The recording was produced by Jay Joyce, recorded by Jason Hall, mixed by Hall and Joyce, and mastered by Adam Grover, according to Atlantic’s supplied recording credits. ([youtube.com](https://www.youtube.com/watch?v=10IV5JVBjg8&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=10IV5JVBjg8"
+            ]
+          },
+          {
+            "text": "The credited writers are Ela Melo, Madeleine Bouton, Ethan Goodpaster, Andrew Long, Jess Haney and Darrick Keller. ([youtube.com](https://www.youtube.com/watch?v=10IV5JVBjg8&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=10IV5JVBjg8"
+            ]
+          },
+          {
+            "text": "TotalNtertainment reports that the song was recorded during the same sessions as bones. ABC Audio identifies it as the band’s second new single of 2026, following “Sixteen.” ([totalntertainment.com](https://www.totalntertainment.com/music/rainbow-kitten-surprise-share-never-have-i-ever/))",
+            "sourceUrls": [
+              "https://www.totalntertainment.com/music/rainbow-kitten-surprise-share-never-have-i-ever/",
+              "https://digital.abcaudio.com/news/listen-new-rainbow-kitten-surprise-song-never-have-i-ever"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The official lyrics juxtapose jealousy and attempts to seem undemanding with a more direct admission of unprecedented love. Repeated appeals for the other person to stay make emotional vulnerability central to the song. This is a reading of the published text, not a confirmed autobiographical account. ([rksband.com](https://www.rksband.com/))",
+            "sourceUrls": [
+              "https://www.rksband.com/"
+            ]
+          },
+          {
+            "text": "The title’s party-game premise becomes a way to confess feelings. References to feet and the beat place dancing alongside the romantic disclosure, while references to therapy and keeping options open suggest self-conscious attempts at emotional control. ([rksband.com](https://www.rksband.com/))",
+            "sourceUrls": [
+              "https://www.rksband.com/"
+            ]
+          },
+          {
+            "text": "Quiet Down’s Olivia Leon interprets the relationship as hot-and-cold, emphasizing its back-and-forth pull. This is the reviewer’s interpretation rather than an explanation attributed to the band. ([quietdownmag.com](https://www.quietdownmag.com/news/never-have-i-ever-rks))",
+            "sourceUrls": [
+              "https://www.quietdownmag.com/news/never-have-i-ever-rks"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Opening texture: LOUD WOMEN describes plucked guitar and crisp hi-hat—the short, bright cymbal ticks—with bass providing a framework beneath Melo’s intimate vocals. This establishes distinct small attacks over a low supporting part, rather than an opening described as a broad wash of sound. ([loudwomen.org](https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/))",
+            "sourceUrls": [
+              "https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/"
+            ]
+          },
+          {
+            "text": "Pulse and drive: Quiet Down identifies a pulsating kick drum, the low drum thump that gives movement weight. LOUD WOMEN also emphasizes densely packed rhythms. Neither source specifies the exact kick pattern or how individual bass notes lock to it. ([quietdownmag.com](https://www.quietdownmag.com/news/never-have-i-ever-rks))",
+            "sourceUrls": [
+              "https://www.quietdownmag.com/news/never-have-i-ever-rks",
+              "https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/"
+            ]
+          },
+          {
+            "text": "Guitar and voice: Quiet Down hears a twangy guitar tone and vocals combining rawness with polish; LOUD WOMEN calls the vocal delivery intimate. These descriptions suggest a useful contrast between the guitar’s pointed character and the voice’s close emotional presence, without establishing specific distortion or vocal effects. ([quietdownmag.com](https://www.quietdownmag.com/news/never-have-i-ever-rks))",
+            "sourceUrls": [
+              "https://www.quietdownmag.com/news/never-have-i-ever-rks",
+              "https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/"
+            ]
+          },
+          {
+            "text": "Dynamics: TotalNtertainment describes the pulsating beat gradually building toward a more kinetic chorus—a supported cue for increasing movement energy, though the article does not detail which instruments enter or grow louder. ([totalntertainment.com](https://www.totalntertainment.com/music/rainbow-kitten-surprise-share-never-have-i-ever/))",
+            "sourceUrls": [
+              "https://www.totalntertainment.com/music/rainbow-kitten-surprise-share-never-have-i-ever/"
+            ]
+          },
+          {
+            "text": "The recording credits establish electric guitars by Bozzy Keller and Ethan Goodpaster, keyboards by Drew Long, drums by Jess Haney, bass by Maddie Bouton, and lead vocals by Ela Melo. Keller, Long and Bouton receive background-vocal credits; the credits do not establish the harmonies’ placement or texture. ([youtube.com](https://www.youtube.com/watch?v=10IV5JVBjg8&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=10IV5JVBjg8"
+            ]
+          }
+        ],
+        "interpretation": "A plausible reading is that playfulness protects the confession: the narrator can admit something frightening through a game and an invitation to move. For a dancer, the documented contrast between a grounded pulse, intimate delivery and a more energetic chorus offers an expressive tension between restraint and release. This is an interpretation of the cited lyrics and published descriptions, not a claim of direct listening. ([rksband.com](https://www.rksband.com/))",
+        "uncertainties": [
+          "No detailed songwriting interview was found; the retrieved artist commentary explains the intention to have fun, not the song’s personal origins.",
+          "Sources do not establish tempo, meter, exact downbeat or offbeat accents, bass–kick synchronization, vocal register, keyboard timbre, reverb, stereo placement or ending behavior.",
+          "A September 2026 concert review describes dancing and drum fills during a live performance. Those details were not transferred to this studio recording.",
+          "The official website lists additional miscellaneous keyboard and background-vocal roles beyond the distributor credits; their audible contribution cannot be determined from these pages."
+        ],
+        "sources": [
+          {
+            "title": "Atlantic-provided studio recording and credits — YouTube",
+            "url": "https://www.youtube.com/watch?v=10IV5JVBjg8"
+          },
+          {
+            "title": "Rainbow Kitten Surprise official website — lyrics and personnel",
+            "url": "https://www.rksband.com/"
+          },
+          {
+            "title": "Listen to new Rainbow Kitten Surprise song, 'Never Have I Ever' — ABC Audio",
+            "url": "https://digital.abcaudio.com/news/listen-new-rainbow-kitten-surprise-song-never-have-i-ever"
+          },
+          {
+            "title": "Rainbow Kitten Surprise release new siren-call single ‘Never Have I Ever’ — LOUD WOMEN",
+            "url": "https://loudwomen.org/2026/06/01/rainbow-kitten-surprise-release-new-siren-call-single-never-have-i-ever/"
+          },
+          {
+            "title": "Rainbow Kitten Surprise Releases Vibrant New Single “Never Have I Ever” — Quiet Down",
+            "url": "https://www.quietdownmag.com/news/never-have-i-ever-rks"
+          },
+          {
+            "title": "Rainbow Kitten Surprise share ‘Never Have I Ever’ — TotalNtertainment",
+            "url": "https://www.totalntertainment.com/music/rainbow-kitten-surprise-share-never-have-i-ever/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T02:30:38.360Z"
+    },
+    {
+      "trackId": "3nc02XsLe3UGX2v6CNyjfa",
+      "title": "For I Am Death",
+      "artists": "The Pretty Reckless",
+      "album": "Dear God",
+      "profileId": "intense",
+      "recordingKey": "e3defb29fd4578f3c9aeb36697b6630c60131fbc72514e75f244789e36d54047",
+      "analysis": {
+        "summary": "“For I Am Death” turns mortality into a character: Taylor Momsen says she personified Death as a way of confronting something imposed on everyone. Reviews describe a forceful, riff-led hard-rock recording, with guitar, bass and drums supplying physical weight beneath her vigorous vocals. The emotional contrast is less quiet mourning than vulnerability pushed outward with defiance. ([clevescene.com](https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/))",
+        "facts": [
+          {
+            "text": "The supplied June 26, 2026 date corresponds to the Dear God album release; the song had already appeared as a single on August 22, 2025. These are different release contexts, not evidence of a different performance. ([youtube.com](https://www.youtube.com/watch?v=ok34GoM6HQw&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=ok34GoM6HQw",
+              "https://www.audacy.com/national/music/join-us-for-an-audacy-check-in-with-the-pretty-reckless"
+            ]
+          },
+          {
+            "text": "The album recording’s official artist-channel metadata credits Taylor Momsen and Ben Phillips as songwriters and producers, Jonathan Wyman as producer, recording engineer and mixer, and Adam Ayan as mastering engineer. ([youtube.com](https://www.youtube.com/watch?v=ok34GoM6HQw&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=ok34GoM6HQw"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "In her Cleveland Scene interview, Momsen explains the central idea as personifying Death to cope with mortality’s inevitability. This supports an existential reading rather than treating the title simply as a threat or horror image. ([clevescene.com](https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/))",
+            "sourceUrls": [
+              "https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/"
+            ]
+          },
+          {
+            "text": "Momsen deliberately leaves the song’s meaning open. In Audacy’s release-day interview, she distinguishes the circumstances of writing from what a finished song means, explaining that listeners’ experiences can change its significance. ([audacy.com](https://www.audacy.com/national/music/join-us-for-an-audacy-check-in-with-the-pretty-reckless))",
+            "sourceUrls": [
+              "https://www.audacy.com/national/music/join-us-for-an-audacy-check-in-with-the-pretty-reckless"
+            ]
+          },
+          {
+            "text": "For broader album context, Momsen describes Dear God as developing into a private, confession-like address to God—or whatever a listener understands that presence to be. That is album-level context, not proof that this individual song expresses a specific religious belief. ([clevescene.com](https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/))",
+            "sourceUrls": [
+              "https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Opening texture and weight: Staccatofy describes a dry, biting guitar figure, followed by bass matching the riff and drums striking the downbeat. In movement terms, the instruments reinforce one another’s impact rather than floating independently. ([staccatofy.com](https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/))",
+            "sourceUrls": [
+              "https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/"
+            ]
+          },
+          {
+            "text": "Groove and accents: Staccatofy hears forward motion created by shifting drum accents and coordinated stops and hits. Those interruptions provide brief pockets of suspension before the band lands together again. ([staccatofy.com](https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/))",
+            "sourceUrls": [
+              "https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/"
+            ]
+          },
+          {
+            "text": "Vocal attack: Staccatofy describes Momsen answering the guitar figure with focused, gritty phrasing, adding rasp and growl, then climbing higher in the chorus without losing vocal fullness. This suggests a voice functioning as part of the rhythmic attack, not merely hovering above it. ([staccatofy.com](https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/))",
+            "sourceUrls": [
+              "https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/"
+            ]
+          },
+          {
+            "text": "Dynamic shape: Pure M’s single review describes an explosive guitar-bass-drums entrance, a slight easing into the first verse, and vigorous singing and instrumentation through the choruses. The verse therefore retains energy rather than becoming a complete breakdown. ([puremzine.com](https://puremzine.com/the-pretty-reckless-for-i-am-death-single-review/?utm_source=openai))",
+            "sourceUrls": [
+              "https://puremzine.com/the-pretty-reckless-for-i-am-death-single-review/"
+            ]
+          },
+          {
+            "text": "Space and contrast: Staccatofy reports an acoustic-guitar layer in the bridge, then wider guitars and a longer reverberant trail in the final chorus. Its account suggests a temporary clearing followed by a more expansive return. ([staccatofy.com](https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/))",
+            "sourceUrls": [
+              "https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/"
+            ]
+          }
+        ],
+        "interpretation": "A useful interpretive frame is confrontation rather than surrender: giving Death a speaking identity makes an overwhelming abstraction something that can be faced. Paired with the reviews’ descriptions of heavy shared accents and forceful singing, that can suggest bracing, resisting and releasing pressure. This is an aesthetic interpretation of the documented concept and published descriptions, not a claim of direct listening. ([clevescene.com](https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/))",
+        "uncertainties": [
+          "The sonic findings are attributed published listening descriptions; I did not independently audition the recording.",
+          "The detailed bridge instrumentation, vocal-register changes and final-chorus spatial effects come from Staccatofy’s 2025 single review and were not independently corroborated.",
+          "The retrieved material connects the single with Dear God but does not establish whether the album uses an identical master.",
+          "Some video pages combine “For I Am Death” with “Life Evermore Pt.2.” No introductory material from that combined presentation has been assumed to belong to the standalone album track.",
+          "The sources do not securely establish exact tempo, meter, kick-and-bass subdivisions, backing-vocal layering or the standalone track’s ending behavior."
+        ],
+        "sources": [
+          {
+            "title": "Cleveland Scene — Taylor Momsen interview",
+            "url": "https://www.clevescene.com/music/music-news/taylor-momsen-of-the-pretty-reckless-says-latest-album-is-no-bullshit-no-frills/"
+          },
+          {
+            "title": "Audacy — Taylor Momsen on For I Am Death",
+            "url": "https://www.audacy.com/national/music/join-us-for-an-audacy-check-in-with-the-pretty-reckless"
+          },
+          {
+            "title": "Official artist channel — For I Am Death, Dear God recording credits",
+            "url": "https://www.youtube.com/watch?v=ok34GoM6HQw"
+          },
+          {
+            "title": "Staccatofy — For I Am Death review",
+            "url": "https://staccatofy.com/rock/the-pretty-reckless-for-i-am-death-review/"
+          },
+          {
+            "title": "Pure M — For I Am Death single review",
+            "url": "https://puremzine.com/the-pretty-reckless-for-i-am-death-single-review/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:03:19.575Z"
+    },
+    {
+      "trackId": "3TP8KZt9tJGyeBRVyDysp9",
+      "title": "Better If Worse (with Matt Maeson)",
+      "artists": "HAFFWAY,Matt Maeson",
+      "album": "Better If Worse (with Matt Maeson)",
+      "profileId": "introspective",
+      "recordingKey": "0b1883aa0529b7ab3d0f3897cbf12138e170197c247a2d2fa0b67ca0e7ba8507",
+      "analysis": {
+        "summary": "“Better If Worse (with Matt Maeson)” revisits HAFFWAY’s earlier solo song with Maeson as a guest vocalist. Its central idea is the uncomfortable limbo of a situation that hurts but never becomes bad enough to force change—a premise HAFFWAY connected to religion and mental health. Artist commentary documents why this collaboration happened; published descriptions of its actual arrangement are much less detailed. ([frontview-magazine.be](https://frontview-magazine.be/en/article/haffway-releases-new-version-of-better-if-worse-featuring-matt-maeson?category=music&utm_source=openai))",
+        "facts": [
+          {
+            "text": "The June 5, 2026 single is the Matt Maeson collaboration, distinct from the original solo recording and the separately listed stripped version. The original song also appears on HAFFWAY’s 2025 album Wither.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/better-if-worse-with-matt-maeson-single/6773368770",
+              "https://frontview-magazine.be/en/article/haffway-releases-new-version-of-better-if-worse-featuring-matt-maeson?category=music"
+            ]
+          },
+          {
+            "text": "HAFFWAY is Sam Westhoff. He and Maeson met at a concert and later wrote “Stubborn As Religion” for Maeson’s album. Both artists describe an ongoing friendship and mutual appreciation preceding this feature.",
+            "sourceUrls": [
+              "https://frontview-magazine.be/en/article/haffway-releases-new-version-of-better-if-worse-featuring-matt-maeson?category=music"
+            ]
+          },
+          {
+            "text": "HAFFWAY said he kept imagining Maeson’s voice on “Better If Worse” and considered their collaboration the song’s best version. Maeson said he already admired the song when invited to participate.",
+            "sourceUrls": [
+              "https://frontview-magazine.be/en/article/haffway-releases-new-version-of-better-if-worse-featuring-matt-maeson?category=music"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "In a 2025 interview about the original song, HAFFWAY traced its premise to repeated conversations with friends and family who were unhappy but not uncomfortable enough to change. He then applied that observation to his own life. This is songwriting context for the underlying composition, not an interview about the later Maeson recording.",
+            "sourceUrls": [
+              "https://www.galaxy-mag.com/blog/interview-haffway-2025"
+            ]
+          },
+          {
+            "text": "HAFFWAY specifically connected the song to religion, mental health, and the possibility that a temporary worsening could create a starting point for growth. His explanation frames the title as a paradox about escaping stagnation rather than simply wanting suffering.",
+            "sourceUrls": [
+              "https://www.galaxy-mag.com/blog/interview-haffway-2025"
+            ]
+          },
+          {
+            "text": "Writing specifically about the collaboration, Red Dirt Rhythm interprets it through vulnerability and self-reflection, describing the two artists as bringing different perspectives to a shared emotional problem. That is the publication’s reading, rather than a documented account of the narrator’s identity.",
+            "sourceUrls": [
+              "https://reddirtrhythm.com/2026/06/08/haffway-revisits-better-if-worse-with-new-matt-maeson-collaboration/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Rotate Magazine describes Maeson’s added vocals as increasing the recording’s vulnerability and intensity, and characterizes the joint performance as intimate yet expansive. This supports an emotionally exposed vocal presentation, but the article does not specify register, rasp, breathiness, harmony placement, or which singer takes particular sections.",
+            "sourceUrls": [
+              "https://rotatemagazine.com/haffway-x-matt-maeson-rework-better-if-worse/"
+            ]
+          },
+          {
+            "text": "Red Dirt Rhythm hears the collaboration as a conversation rather than a guest appearance added for its own sake, emphasizing how the singers’ perspectives complement one another. This is a useful description of vocal interplay, not evidence of literal alternating lines or a particular harmony arrangement.",
+            "sourceUrls": [
+              "https://reddirtrhythm.com/2026/06/08/haffway-revisits-better-if-worse-with-new-matt-maeson-collaboration/"
+            ]
+          }
+        ],
+        "interpretation": "Read through HAFFWAY’s explanation, the emotional tension is between endurance and action: remaining functional can become a reason to postpone necessary change. A possible reading of the two-voice version is that this private impasse becomes shared recognition rather than solitary confession. That interpretation draws on the songwriting interview and published descriptions of the collaboration, not independent audio listening. ([galaxy-mag.com](https://www.galaxy-mag.com/blog/interview-haffway-2025?utm_source=openai))",
+        "uncertainties": [
+          "The retrieved coverage establishes the collaboration’s origins and broad vocal character, but not its prominent instruments, bass-and-kick relationship, percussion pattern, offbeat accents, electronic motifs, or keyboard and guitar textures. Those dancer-relevant details remain unverified.",
+          "No sufficiently detailed source established this version’s opening texture, verse-to-chorus changes, builds, ending, reverb, distortion, or production density. The published description of an expansive performance should not be treated as proof of a specific arrangement.",
+          "A separate official 2025 live performance credits drums, guitar, and guest vocals by Sam MacPherson. Those personnel and instruments cannot be transferred to the 2026 Matt Maeson studio collaboration.",
+          "The original-song interview explains the composition’s premise but does not establish whether lyrics or backing production changed for the Maeson version. No independent audio listening or measurements were performed."
+        ],
+        "sources": [
+          {
+            "title": "Galaxy Magazine — Interview: Better If Worse With HAFFWAY",
+            "url": "https://www.galaxy-mag.com/blog/interview-haffway-2025"
+          },
+          {
+            "title": "FrontView Magazine — HAFFWAY releases new version of Better If Worse featuring Matt Maeson",
+            "url": "https://frontview-magazine.be/en/article/haffway-releases-new-version-of-better-if-worse-featuring-matt-maeson?category=music"
+          },
+          {
+            "title": "Rotate Magazine — HAFFWAY x Matt Maeson Rework “Better If Worse”",
+            "url": "https://rotatemagazine.com/haffway-x-matt-maeson-rework-better-if-worse/"
+          },
+          {
+            "title": "Red Dirt Rhythm — Haffway Revisits “Better If Worse” with New Matt Maeson Collaboration",
+            "url": "https://reddirtrhythm.com/2026/06/08/haffway-revisits-better-if-worse-with-new-matt-maeson-collaboration/"
+          },
+          {
+            "title": "Apple Music — Better If Worse (with Matt Maeson) - Single",
+            "url": "https://music.apple.com/us/album/better-if-worse-with-matt-maeson-single/6773368770"
+          },
+          {
+            "title": "HAFFWAY Official Artist Channel — Better If Worse Live",
+            "url": "https://www.youtube.com/watch?v=MrjLJ6l2gu8"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T02:27:40.842Z"
+    },
+    {
+      "trackId": "54jvLVojOWiQRubRfKmZ2k",
+      "title": ".intoodeep.",
+      "artists": "Dead Poet Society",
+      "album": "-!- (Deluxe)",
+      "profileId": "intense",
+      "recordingKey": "3ac1cc8d6a5fe2554cac65e70eb17deabe47f08c7e4d0005c081170ef2925cd6",
+      "analysis": {
+        "summary": "“.intoodeep.” turns the insecurity of pursuing music while friends settle into conventional adult lives into forceful, swaggering alternative rock. Jack Underkofler traced it to a hometown visit and a conversation beside a friend’s backyard firepit. Reviews emphasize bold guitar riffs, a powerful bass-and-drums foundation and a standout vocal performance: outward momentum carrying inward doubt. This research concerns the studio recording, not the separate Denver live version on the deluxe album. ([untoldency.de](https://untoldency.de/dead-poet-society-im-interview-let-the-art-dictate-the-art/))",
+        "facts": [
+          {
+            "text": "The deluxe album lists the studio track at 3:39 and separately includes “.intoodeep. (Live in Denver)” at 4:22. These are distinct recordings, not interchangeable arrangement references.",
+            "sourceUrls": [
+              "https://www.qobuz.com/us-en/album/dead-poet-society/omkkmwwvisj0a"
+            ]
+          },
+          {
+            "text": "Songwriting credits name all four members: Jack Underkofler, Jack Collins, Dylan Brenner and Willard Goodroad. Recording credits identify Underkofler on lead vocals, Brenner on bass and Goodroad on drums.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=JPzt9cy4nsA"
+            ]
+          },
+          {
+            "text": "The song originally introduced the band's Spinefarm/Universal partnership in September 2020, before its appearance on the supplied deluxe release.",
+            "sourceUrls": [
+              "https://www.spinefarmrecords.com/172/news/dead-poet-society-release-brand-new-single-intoodeep"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Underkofler said the song grew from visiting a close friend who had bought a house. Sitting around a backyard firepit, he compared friends’ houses, careers and marriages with his own feeling of remaining in the same circumstances and mindset as at eighteen.",
+            "sourceUrls": [
+              "https://untoldency.de/dead-poet-society-im-interview-let-the-art-dictate-the-art/"
+            ]
+          },
+          {
+            "text": "The central conflict is not simply wanting to escape a difficult life: Underkofler said he loves his lifestyle and finds it addictive despite its struggles. That commentary supports reading the chorus’s drug imagery as a metaphor for attachment to pursuing music, rather than evidence of literal heroin use.",
+            "sourceUrls": [
+              "https://untoldency.de/dead-poet-society-im-interview-let-the-art-dictate-the-art/",
+              "https://www.youtube.com/watch?v=AYaSqNVWWBs"
+            ]
+          },
+          {
+            "text": "The lyrics connect financial precarity, nostalgia, perceived judgment and alcohol-fuelled confidence. Their narrator moves between feeling left behind, defending an unfashionable musical ambition and insisting that change is coming.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=AYaSqNVWWBs"
+            ]
+          },
+          {
+            "text": "In X-RAY Magazine, the band said Underkofler wrote most of this song’s lyrics and described lyric writing as therapeutic. This provides direct context for its unusually exposed self-questioning.",
+            "sourceUrls": [
+              "https://www.x-raymagazine.com/music/dead-poet-society-in-too-deep-interview"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "OriginalRock describes this particular track through bold riffs and confident swagger, explicitly noting its head-nodding, foot-tapping effect. For movement, the supported distinction is a weighty, assertive groove—not merely heaviness without bounce.",
+            "sourceUrls": [
+              "https://originalrock.net/2021/03/05/album-review-dead-poet-society/"
+            ]
+          },
+          {
+            "text": "Maximum Volume Music identifies drums, bass and guitar riffs as the track’s combined driving force. Goldmine adds a more specific description: bass lines with a visceral, stomach-dropping impact and tom-heavy drumming—emphasizing the rounder drum sounds—with close attention to changes in intensity.",
+            "sourceUrls": [
+              "https://maximumvolumemusic.com/review-dead-poet-society-futureofwar-2021/",
+              "https://www.goldminemag.com/reviews/dead-poet-society-work-through-inner-demons-with-the-album"
+            ]
+          },
+          {
+            "text": "Punktastic singles out “.intoodeep.” as a notable Underkofler vocal performance. Its surrounding album discussion emphasizes his easy movement into and out of falsetto, the lighter, high-register vocal sound. This supports vocal agility as a discovery cue, but does not establish exactly where those register changes occur in this song.",
+            "sourceUrls": [
+              "https://www.punktastic.com/album-reviews/dead-poet-society/"
+            ]
+          }
+        ],
+        "interpretation": "A useful emotional reading is defiance without resolution: the narrator recognizes the cost of his choices but remains attached to them. Set beside reviewers’ descriptions of swagger and physical rhythmic force, that tension suggests movement that can project confidence while retaining strain underneath. This is an interpretation of the documented lyrical context and published sound descriptions, not a claim of firsthand listening. ([untoldency.de](https://untoldency.de/dead-poet-society-im-interview-let-the-art-dictate-the-art/))",
+        "uncertainties": [
+          "The retrieved reviews describe the original studio track on -!-, not a separately documented deluxe remaster. The deluxe listing distinguishes that studio track from the Denver live performance.",
+          "Sources do not establish exact kick-and-bass alignment, downbeat accents, offbeat patterns, tempo, meter or timestamped structural changes.",
+          "No sufficiently specific evidence was found for this recording’s opening and ending, vocal harmonies or layering, reverb, electronic motifs, keyboard parts, or precise guitar effects. General descriptions of the band’s fretless guitars should not be treated as a track-specific account of those textures.",
+          "Goldmine’s relevant description was available in the retrieved search extract, but the full page could not be opened."
+        ],
+        "sources": [
+          {
+            "title": "Untoldency — Dead Poet Society interview: Let the art dictate the art",
+            "url": "https://untoldency.de/dead-poet-society-im-interview-let-the-art-dictate-the-art/"
+          },
+          {
+            "title": "Dead Poet Society — .intoodeep. official video and artist-supplied lyrics",
+            "url": "https://www.youtube.com/watch?v=AYaSqNVWWBs"
+          },
+          {
+            "title": "Dead Poet Society — .intoodeep. label-delivered recording credits",
+            "url": "https://www.youtube.com/watch?v=JPzt9cy4nsA"
+          },
+          {
+            "title": "X-RAY Magazine — Dead Poet Society interview",
+            "url": "https://www.x-raymagazine.com/music/dead-poet-society-in-too-deep-interview"
+          },
+          {
+            "title": "OriginalRock — Album Review: Dead Poet Society -!-",
+            "url": "https://originalrock.net/2021/03/05/album-review-dead-poet-society/"
+          },
+          {
+            "title": "Maximum Volume Music — Review: Dead Poet Society -!-",
+            "url": "https://maximumvolumemusic.com/review-dead-poet-society-futureofwar-2021/"
+          },
+          {
+            "title": "Goldmine — Dead Poet Society work through inner demons with -!-",
+            "url": "https://www.goldminemag.com/reviews/dead-poet-society-work-through-inner-demons-with-the-album"
+          },
+          {
+            "title": "Punktastic — Dead Poet Society -!- review",
+            "url": "https://www.punktastic.com/album-reviews/dead-poet-society/"
+          },
+          {
+            "title": "Qobuz — -!- (Deluxe) track listing",
+            "url": "https://www.qobuz.com/us-en/album/dead-poet-society/omkkmwwvisj0a"
+          },
+          {
+            "title": "Spinefarm Records — Dead Poet Society release .intoodeep.",
+            "url": "https://www.spinefarmrecords.com/172/news/dead-poet-society-release-brand-new-single-intoodeep"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T02:54:12.721Z"
+    },
+    {
+      "trackId": "6bON0csSf7G4LDsUrBwQ54",
+      "title": "Dirty Love",
+      "artists": "Mt. Joy",
+      "album": "Mt. Joy",
+      "profileId": "introspective",
+      "recordingKey": "cc5dec9f2c4bbfb5a85aae2101cd2e77430ebf9504b7c1e8624b1b0ba5ee5860",
+      "analysis": {
+        "summary": "“Dirty Love,” from Mt. Joy’s self-titled debut, pairs a repeating, plucked-sounding foundation with restrained accompaniment and emotionally pleading vocals. Its distinctive rhythmic detail is documented by producer Jon Gilbert: the studio recording was built around layered drum loops rather than the largely live-band approach used elsewhere on the album. Contemporary criticism hears desperation and self-destructive attraction beneath its gentle surface. ([imposemagazine.com](https://imposemagazine.com/bytes/new-music/the-mt-joy-self-titled-album-review?utm_source=openai))",
+        "facts": [
+          {
+            "text": "Producer, engineer and mixer Jon Gilbert identifies “Dirty Love” as an exception to the debut album’s usual recording method: it was constructed from the ground up in the studio instead of being based on a live ensemble performance. ([vintageking.com](https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert))",
+            "sourceUrls": [
+              "https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert"
+            ]
+          },
+          {
+            "text": "Gilbert says the album sessions took place intermittently between January and November 2017 in his small home-studio space, with recording fitted between the band’s tours. This is album-level context, not a precise session date for this song. ([vintageking.com](https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert))",
+            "sourceUrls": [
+              "https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "BlackPlastic interprets the song as a portrait of desperate, damaging attachment: a relationship in which attraction becomes entangled with hurting oneself. This is a published critical reading, not a confirmed autobiographical account from the songwriter. ([blackplastic.co.uk](https://www.blackplastic.co.uk/alternative-electronic-music-b/2018/2/17/stream-dirty-love-mt-joy))",
+            "sourceUrls": [
+              "https://www.blackplastic.co.uk/alternative-electronic-music-b/2018/2/17/stream-dirty-love-mt-joy"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "The rhythmic foundation combines several drummer-played loops. Gilbert mixed and matched those passages, then added further recorded loops to create what he describes as a polyrhythmic pattern—interlocking rhythmic layers rather than just one repeated drum figure. For movement, those overlapping cycles are the most clearly documented feature to follow. ([vintageking.com](https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert))",
+            "sourceUrls": [
+              "https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert"
+            ]
+          },
+          {
+            "text": "IMPOSE describes a plucky, looping backbone and compares its character to Andrew Bird. That supports listening for a recurring figure with distinct, picked-sounding attacks; the review does not establish which instrument produces it. ([imposemagazine.com](https://imposemagazine.com/bytes/new-music/the-mt-joy-self-titled-album-review?utm_source=openai))",
+            "sourceUrls": [
+              "https://imposemagazine.com/bytes/new-music/the-mt-joy-self-titled-album-review"
+            ]
+          },
+          {
+            "text": "BlackPlastic contrasts gently strummed accompaniment with ominous bass and emphasizes the arrangement’s restraint. Its account suggests a useful texture distinction: light activity above a darker low end, with space preserved around the vocal rather than a densely crowded sound. ([blackplastic.co.uk](https://www.blackplastic.co.uk/alternative-electronic-music-b/2018/2/17/stream-dirty-love-mt-joy))",
+            "sourceUrls": [
+              "https://www.blackplastic.co.uk/alternative-electronic-music-b/2018/2/17/stream-dirty-love-mt-joy"
+            ]
+          },
+          {
+            "text": "Gilbert says the band rapidly added successive layers after establishing the drum pattern. This documents the construction process, but does not establish that those layers enter progressively during playback. ([vintageking.com](https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert))",
+            "sourceUrls": [
+              "https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert"
+            ]
+          }
+        ],
+        "interpretation": "A useful movement-oriented reading is tension held inside gentleness: repeating figures offer continuity while the darker bass and exposed, pleading vocal suggest emotional unease. This is an inference from the published descriptions, not a claim based on direct listening. ([imposemagazine.com](https://imposemagazine.com/bytes/new-music/the-mt-joy-self-titled-album-review?utm_source=openai))",
+        "uncertainties": [
+          "No retrieved songwriter interview explains the specific event, relationship or original writing circumstances behind “Dirty Love.”",
+          "The sources do not securely identify the instrument behind the plucked figure, the exact kick-and-bass relationship, beat placements, or section-by-section changes.",
+          "Recording-specific evidence for vocal register, harmonies, breathiness, rasp and effects is limited. Gilbert’s detailed vocal and guitar processing discussion concerns the album generally and cannot safely be assigned wholesale to this track.",
+          "Retrieved concert reviews describe falsetto, expansive bass drum and prominent keyboard passages in live performances; those details have not been transferred to the 2018 studio recording."
+        ],
+        "sources": [
+          {
+            "title": "Vintage King — The Making Of Mt. Joy’s Self-Titled Debut With Jon Gilbert",
+            "url": "https://vintageking.com/blogs/making-of/mt-joy-jon-gilbert"
+          },
+          {
+            "title": "BlackPlastic — Stream: Dirty Love – Mt. Joy",
+            "url": "https://www.blackplastic.co.uk/alternative-electronic-music-b/2018/2/17/stream-dirty-love-mt-joy"
+          },
+          {
+            "title": "IMPOSE — The Mt. Joy Self-Titled Album Review",
+            "url": "https://imposemagazine.com/bytes/new-music/the-mt-joy-self-titled-album-review"
+          },
+          {
+            "title": "WHRB — Review: Mt. Joy Captivates Audience At Royale",
+            "url": "https://www.whrb.org/archive/review-mt-joy-captivates-audience-royale/"
+          },
+          {
+            "title": "MP3s & NPCs — Mt. Joy performed a sold-out show at The Troubadour",
+            "url": "https://papaya-fuchsia-wd49.squarespace.com/home/review-mt-joy-perform-a-sold-out-show-at-the-troubadour"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:01:07.518Z"
+    },
+    {
+      "trackId": "6I6L4DSGbDojHfkwHX1lRv",
+      "title": "I Really Want You to Hate Me",
+      "artists": "MEG MYERS",
+      "album": "Sorry",
+      "profileId": "feminist",
+      "recordingKey": "d77131856b3cd7b9378e449c7457a09e2abb6f9348283205cc0ce2bb4967478b",
+      "analysis": {
+        "summary": "“I Really Want You to Hate Me” is one of the darkest emotional centers of MEG MYERS’s Sorry: a self-directed, anguished song she nearly excluded because repeatedly performing it would be exhausting. The strongest recording-specific evidence establishes vocals, guitar and programming; published reviews emphasize exposed emotion and a tense, soaring conclusion rather than a detailed instrumental breakdown. Sources place this album recording in 2015, not the supplied 2013 year. ([grimygoods.com](https://www.grimygoods.com/2015/11/10/an-interview-with-meg-myers-figuring-things-out-as-she-goes-along/))",
+        "facts": [
+          {
+            "text": "The recording credits name Meg Myers and Andrew Robert Rosen as writers. Doctor Rosen Rosen is credited with guitar, production, programming and recording; Robert Orton mixed it, and Greg Calbi mastered it.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=mcH3jGAJ0kA"
+            ]
+          },
+          {
+            "text": "Myers told Grimy Goods that she initially questioned including the song because it was the album’s darkest and would be emotionally exhausting to sing night after night. She retained it because she felt the album might not make sense without it.",
+            "sourceUrls": [
+              "https://www.grimygoods.com/2015/11/10/an-interview-with-meg-myers-figuring-things-out-as-she-goes-along/"
+            ]
+          },
+          {
+            "text": "There is a release-year conflict with the supplied input: contemporary coverage dates Sorry to September 18, 2015, and Atlantic’s recording credits give this track a 2015 phonogram copyright. The retrieved evidence concerns the solo studio album recording.",
+            "sourceUrls": [
+              "https://soundbitesrocks.blogspot.com/2015/10/in-review-meg-myers-sorry.html",
+              "https://www.youtube.com/watch?v=mcH3jGAJ0kA"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Self-loathing and a wish for rejection are central themes. Sputnikmusic explicitly characterizes the song as an exercise in self-loathing; Sound Bites describes its narrator attacking herself and expressing a wish for death. These are descriptions of the song’s narrative, not a diagnosis of Myers.",
+            "sourceUrls": [
+              "https://www.sputnikmusic.com/review/68619/Meg-Myers-Sorry/",
+              "https://soundbitesrocks.blogspot.com/2015/10/in-review-meg-myers-sorry.html"
+            ]
+          },
+          {
+            "text": "Myers singled this song out in Interview as especially meaningful to her, explaining her attraction to painful material. In the same interview, she described the album-writing period as draining and said that music provided an outlet for feelings she did not necessarily enact in everyday life.",
+            "sourceUrls": [
+              "https://www.interviewmagazine.com/music/meg-myers-sorry"
+            ]
+          },
+          {
+            "text": "A 2015 biography attributed to Atlantic Records, preserved on StudyLib, reports that repeatedly recording the song’s despairing words left Myers depressed, and that she wrote the more hopeful “Feather” as a counterweight. This useful artist commentary survives here through a third-party document mirror.",
+            "sourceUrls": [
+              "https://studylib.net/doc/9583647/meg-myers-sorry-bio-815"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "The track-specific credits establish Myers’s vocals alongside Doctor Rosen Rosen’s guitar and programming—electronically prepared musical parts. They do not identify the guitar as acoustic or electric, specify its tone, or explain which rhythmic sounds are programmed.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=mcH3jGAJ0kA"
+            ]
+          },
+          {
+            "text": "Sputnikmusic groups the song with the album’s slower, relatively sparsely accompanied material, where the exposed voice and lyrics carry much of the weight. For movement, this suggests looking for emotional pull and sustained phrasing rather than assuming a busy, propulsive groove; that movement implication is an interpretation of the review, not a measured tempo claim.",
+            "sourceUrls": [
+              "https://www.sputnikmusic.com/review/68619/Meg-Myers-Sorry/"
+            ]
+          },
+          {
+            "text": "Sound Bites describes the recording as stark and unsettling and its conclusion as soaring and tense. That supports an expressive arc toward heightened intensity at the end, but does not establish a particular drum entrance, instrumental build or change in loudness.",
+            "sourceUrls": [
+              "https://soundbitesrocks.blogspot.com/2015/10/in-review-meg-myers-sorry.html"
+            ]
+          }
+        ],
+        "interpretation": "A plausible reading is that the narrator tries to control rejection by demanding it first: another person’s hatred would confirm an already punishing self-image. The reported exposed accompaniment and tense ending suggest emotional suspension rather than uncomplicated release. For a dancer, a useful exploratory contrast would be withdrawal versus resistance—contained movement opening into strained expansion. This is an aesthetic interpretation of the documented themes and reviews, not a claim based on listening to the audio. ([soundbitesrocks.blogspot.com](https://soundbitesrocks.blogspot.com/2015/10/in-review-meg-myers-sorry.html))",
+        "uncertainties": [
+          "No retrieved interview explains the song’s specific originating event or identifies its addressee; general album-writing context should not be mistaken for a definitive song origin.",
+          "Recording-specific evidence does not establish the kick-drum/bass relationship, downbeat accents, syncopation, repeating electronic motifs, or precise percussion instrumentation.",
+          "The sources do not reliably detail vocal register, breathiness, rasp, harmonies, doubling, reverb, guitar distortion, or the opening-to-chorus arrangement. Album-wide descriptions of those features were not transferred to this track.",
+          "The slower, sparse characterization comes from a review discussing several album tracks together; the tense, soaring ending is described specifically for this song.",
+          "The retrieved evidence supports a 2015 album recording; it does not substantiate the supplied 2013 release year."
+        ],
+        "sources": [
+          {
+            "title": "Atlantic-provided recording credits: I Really Want You to Hate Me",
+            "url": "https://www.youtube.com/watch?v=mcH3jGAJ0kA"
+          },
+          {
+            "title": "Grimy Goods — An interview with Meg Myers: figuring things out as she goes along",
+            "url": "https://www.grimygoods.com/2015/11/10/an-interview-with-meg-myers-figuring-things-out-as-she-goes-along/"
+          },
+          {
+            "title": "Interview — Meg Myers Makes Moves",
+            "url": "https://www.interviewmagazine.com/music/meg-myers-sorry"
+          },
+          {
+            "title": "Sputnikmusic — Meg Myers: Sorry",
+            "url": "https://www.sputnikmusic.com/review/68619/Meg-Myers-Sorry/"
+          },
+          {
+            "title": "Sound Bites — IN REVIEW: Meg Myers — Sorry",
+            "url": "https://soundbitesrocks.blogspot.com/2015/10/in-review-meg-myers-sorry.html"
+          },
+          {
+            "title": "Atlantic Records 2015 artist biography, mirrored on StudyLib",
+            "url": "https://studylib.net/doc/9583647/meg-myers-sorry-bio-815"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:18:43.362Z"
+    },
+    {
+      "trackId": "7DkTneByAopqOjXFG6XlZK",
+      "title": "No Room in Frame",
+      "artists": "Death Cab for Cutie",
+      "album": "Kintsugi",
+      "profileId": "introspective",
+      "recordingKey": "6747a5fc063a3bb9e9c5e3f240af7a2973479b326e4cae381450e7ddb9fb9618",
+      "analysis": {
+        "summary": "“No Room in Frame,” the opening track on Death Cab for Cutie’s Kintsugi, pairs relationship fallout and travel imagery with a gently swinging, electronically colored arrangement. Ben Gibbard described it as a traveling song; the recording developed through numerous arrangements before the band found the right balance between emotional weight and musical lightness. Its distinctive movement comes from a rolling swing feel rather than a blunt, pounding pulse. ([warnermusic.ie](https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/))",
+        "facts": [
+          {
+            "text": "The recording credits name Benjamin Gibbard and Nicholas Harmer as songwriters. Performing credits identify Gibbard on lead vocals and guitar, Chris Walla on guitar, Harmer on bass guitar, and Jason McGerr on drums; Rich Costey is credited as producer, mixing engineer and recording engineer. ([music.apple.com](https://music.apple.com/us/song/958998204?utm_source=openai))",
+            "sourceUrls": [
+              "https://music.apple.com/us/song/958998204"
+            ]
+          },
+          {
+            "text": "Harmer said the song began as a demo of Gibbard singing with acoustic guitar and underwent many transformations. He singled it out as probably the album’s most time-consuming song to finish, with the band seeking a texture that supported the lyrics without becoming overwrought. The acoustic demo is not the finished album arrangement. ([seattlemet.com](https://www.seattlemet.com/arts-and-culture/2015/03/a-fiendish-conversation-with-death-cab-for-cuties-nick-harmer-march-2015))",
+            "sourceUrls": [
+              "https://www.seattlemet.com/arts-and-culture/2015/03/a-fiendish-conversation-with-death-cab-for-cuties-nick-harmer-march-2015"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Gibbard’s documented songwriting anecdote concerns travel and memory: he wanted to mention Coalinga, California, because the band’s van had broken down there years earlier. Passing its sign on Interstate 5 repeatedly brought that experience back to him. ([warnermusic.ie](https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/))",
+            "sourceUrls": [
+              "https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/"
+            ]
+          },
+          {
+            "text": "The song’s camera-and-frame imagery presents a relationship in which one person feels displaced by the other’s visibility. SPIN’s review interprets this as discomfort with a partner’s attraction to the spotlight; The Daily Vault emphasizes love becoming obscured by fame and the effort to recover a sense of self. These are published interpretations, not confirmation of a specific addressee. ([spinmagazine.com](https://www.spinmagazine.com/2015/04/review-death-cab-for-cutie-kintsugi/?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.spinmagazine.com/2015/04/review-death-cab-for-cutie-kintsugi/",
+              "https://www.dailyvault.com/toc.php5?review=8656"
+            ]
+          },
+          {
+            "text": "The emotional trajectory includes resignation rather than a clean victory over heartbreak. The Daily Vault highlights the narrator’s acceptance that the relationship’s failure may have been unavoidable and that new partners will not necessarily cure either person’s loneliness. ([dailyvault.com](https://www.dailyvault.com/toc.php5?review=8656&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.dailyvault.com/toc.php5?review=8656"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Opening texture: WNYC describes a spacey electronic loop before the guitars arrive. Gibbard identifies it as a deliberately damaged-sounding sequence Walla had been developing; Warner’s account says Walla constructed the ambient introduction on tape. This gives the opening an unsettled, suspended quality before the fuller song emerges. ([wnyc.org](https://wnyc.org/story/death-cab-for-cutie-kintsugi-interview/))",
+            "sourceUrls": [
+              "https://wnyc.org/story/death-cab-for-cutie-kintsugi-interview/",
+              "https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/"
+            ]
+          },
+          {
+            "text": "Groove: Gibbard explicitly describes a swing feel and says the band worked to avoid making the arrangement sound too much like Tears for Fears’ “Everybody Wants to Rule the World.” The Line of Best Fit hears galloping triplets and swinging guitars—useful cues for a rolling, lilting movement rather than an evenly squared-off march. No exact beat placement is established by these accounts. ([wnyc.org](https://wnyc.org/story/death-cab-for-cutie-kintsugi-interview/))",
+            "sourceUrls": [
+              "https://wnyc.org/story/death-cab-for-cutie-kintsugi-interview/",
+              "https://www.thelineofbestfit.com/news/latest-news/death-cab-for-cutie-share-album-opener-no-room-in-frame"
+            ]
+          },
+          {
+            "text": "Guitar and percussion texture: Music Times describes slowly dripping, watery guitar against a steady, restrained drumbeat. Stereogum separately identifies memorable guitar riffs as a central feature. Together, these descriptions suggest recognizable repeating guitar shapes with a fluid surface, rather than a thick wall of distorted chords. ([musictimes.com](https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm))",
+            "sourceUrls": [
+              "https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm",
+              "https://stereogum.com/1782614/death-cab-for-cutie-no-room-in-frame/news"
+            ]
+          },
+          {
+            "text": "Electronic color and low-end drive: SPIN’s single coverage identifies synthesizers and drum machines. Cryptic Rock describes twinkling synthesizer tones in the background and credits Harmer’s bass with helping drive the track. The evidence supports a blend of band playing and electronic texture, but does not specify the kick-drum/bass relationship. ([spinmagazine.com](https://www.spinmagazine.com/2015/02/death-cab-for-cutie-no-room-in-frame-song-stream/?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.spinmagazine.com/2015/02/death-cab-for-cutie-no-room-in-frame-song-stream/",
+              "https://crypticrock.com/death-cab-for-cutie-kintsugi-album-review/"
+            ]
+          },
+          {
+            "text": "Vocal delivery: Music Times hears soft, controlled singing and a swinging, sing-song melody; Stereogum emphasizes Gibbard’s clearly articulated melancholy. The expressive contrast is between measured vocal delivery and emotionally troubled material, not an aggressively belted performance. ([musictimes.com](https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm))",
+            "sourceUrls": [
+              "https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm",
+              "https://stereogum.com/1782614/death-cab-for-cutie-no-room-in-frame/news"
+            ]
+          },
+          {
+            "text": "Dynamics: Music Times describes a relatively small opening verse followed by a modest chorus lift in volume and emotion. SPIN calls the chorus soaring. These accounts agree on expansion into the hook, though they differ in how dramatic that expansion feels. ([musictimes.com](https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm))",
+            "sourceUrls": [
+              "https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm",
+              "https://www.spinmagazine.com/2015/02/death-cab-for-cutie-no-room-in-frame-song-stream/"
+            ]
+          }
+        ],
+        "interpretation": "A useful interpretation is forward motion without emotional escape: the traveling imagery and rolling groove keep the song moving while the narrator remains caught in the relationship’s aftermath. For a dancer, the documented contrast suggests buoyancy carrying sadness rather than sadness expressed as sheer heaviness. This is an aesthetic inference from the artist commentary and published descriptions, not a claim based on direct audio listening. ([warnermusic.ie](https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/))",
+        "uncertainties": [
+          "The retrieved artist commentary does not explicitly confirm that the song addresses Zooey Deschanel; a specific autobiographical identification should remain an interpretation.",
+          "The sources do not establish exact kick and bass interactions, offbeat accents, vocal register, harmony or doubling details, reverb settings, or a reliable account of the ending.",
+          "The musical descriptions concern the released Kintsugi studio recording. The acoustic demo described by Harmer and the separately surfaced NPR Tiny Desk performance are distinct versions; their arrangements have not been transferred to this recording.",
+          "No audio was directly auditioned. Sonic findings are attributed to interviews, credits and contemporary published listening descriptions."
+        ],
+        "sources": [
+          {
+            "title": "WNYC — Death Cab For Cutie Finds Art In Repairing Something Broken",
+            "url": "https://wnyc.org/story/death-cab-for-cutie-kintsugi-interview/"
+          },
+          {
+            "title": "Seattle Met — A Fiendish Conversation with Death Cab for Cutie’s Nick Harmer",
+            "url": "https://www.seattlemet.com/arts-and-culture/2015/03/a-fiendish-conversation-with-death-cab-for-cuties-nick-harmer-march-2015"
+          },
+          {
+            "title": "Warner Music Ireland — Death Cab for Cutie Reveal Symbolic Title of ‘Evocative’ New Album",
+            "url": "https://www.warnermusic.ie/news/2015/death-cab-cutie-reveal-symbolic-title-evocative-new-album/"
+          },
+          {
+            "title": "Apple Music — No Room In Frame: Recording Credits",
+            "url": "https://music.apple.com/us/song/958998204"
+          },
+          {
+            "title": "Music Times — No Room in Frame Review",
+            "url": "https://www.musictimes.com/articles/29452/20150223/death-cab-for-cutie-no-room-in-frame-review-kintsugi-listen.htm"
+          },
+          {
+            "title": "The Line of Best Fit — Death Cab For Cutie Share Album Opener No Room In Frame",
+            "url": "https://www.thelineofbestfit.com/news/latest-news/death-cab-for-cutie-share-album-opener-no-room-in-frame"
+          },
+          {
+            "title": "Stereogum — Death Cab For Cutie: No Room In Frame",
+            "url": "https://stereogum.com/1782614/death-cab-for-cutie-no-room-in-frame/news"
+          },
+          {
+            "title": "SPIN — Death Cab For Cutie Embrace Pop Leanings on No Room In Frame",
+            "url": "https://www.spinmagazine.com/2015/02/death-cab-for-cutie-no-room-in-frame-song-stream/"
+          },
+          {
+            "title": "SPIN — Death Cab for Cutie Navigate Chilly Waters on Kintsugi",
+            "url": "https://www.spinmagazine.com/2015/04/review-death-cab-for-cutie-kintsugi/"
+          },
+          {
+            "title": "Cryptic Rock — Kintsugi Album Review",
+            "url": "https://crypticrock.com/death-cab-for-cutie-kintsugi-album-review/"
+          },
+          {
+            "title": "The Daily Vault — Kintsugi Review",
+            "url": "https://www.dailyvault.com/toc.php5?review=8656"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T02:45:25.112Z"
+    },
+    {
+      "trackId": "7e4KdOOrZ1I4ybWpeDd3ow",
+      "title": "Landfill",
+      "artists": "Daughter",
+      "album": "His Young Heart",
+      "profileId": "feminist",
+      "recordingKey": "262a8432cbe08782611ba6f530e312e9ca9af2f4097fbb65e08bcd5108f47d2d",
+      "analysis": {
+        "summary": "“Landfill,” the opening track on Daughter’s His Young Heart EP, pairs delicate singing and spacious, restrained accompaniment with an emotionally violent conflict between attraction and hostility. Published reviews emphasize the sparse opening, the impact of Elena Tonra’s vocal entrance, and longing beneath the apparent anger. The strongest supported listening distinction is intimacy versus emotional force—not a documented, beat-driven arrangement. ([analetejournalism.wordpress.com](https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/))",
+        "facts": [
+          {
+            "text": "Daughter’s official Bandcamp identifies “Landfill” as part of the debut EP His Young Heart. It dates the original EP to April 20, 2011; the supplied January 1, 2012 date is also present on the Glassnote digital listing, so these represent different release contexts rather than necessarily different performances.",
+            "sourceUrls": [
+              "https://ohdaughter.bandcamp.com/track/landfill",
+              "https://open.spotify.com/track/7zUnbLzzq8g5IoKedMiRo9"
+            ]
+          },
+          {
+            "text": "Contemporary coverage describes His Young Heart as self-recorded and self-released, made by Elena Tonra with Igor Haefeli in a cramped North London warehouse. This is EP-level recording context, not a track-specific studio account.",
+            "sourceUrls": [
+              "https://www.godisinthetvzine.co.uk/2011/04/01/free-mp3-daughter-landfill/"
+            ]
+          },
+          {
+            "text": "Asked specifically about the emotional origins of “Candles,” “Youth,” and “Landfill,” Tonra explained that her songs reflect her feelings, thoughts, opinions, and interests, rather than functioning as literal diary entries. This cautions against treating the song as a verified account of one relationship. ([interviewmagazine.com](https://www.interviewmagazine.com/music/daughter-if-you-leave?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.interviewmagazine.com/music/daughter-if-you-leave"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The central emotional contradiction is intense desire coexisting with disgust or hostility. Stephen Thompson’s NPR introduction describes the previously released song as combining melancholy, desire, and hostility; his article separately identifies the accompanying Tiny Desk rendition as stripped-down. ([wbur.org](https://www.wbur.org/npr/236264498/daughter-tiny-desk-concert?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.wbur.org/npr/236264498/daughter-tiny-desk-concert"
+            ]
+          },
+          {
+            "text": "Ana Lete interprets Tonra’s delivery as heartfelt longing rather than straightforward anger. Suzie Conway likewise highlights the contrast between the song’s dark imagery and Tonra’s delicate voice. These are published critical readings, not artist-confirmed explanations of a specific incident. ([analetejournalism.wordpress.com](https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/))",
+            "sourceUrls": [
+              "https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/",
+              "https://www.tastemakersmag.com/articles/his-young-heart-ep-daughter"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Opening and contrast: Lete describes a relaxed, minimalist introduction, with the vocal entrance gaining force because so little precedes it. For movement, this suggests attending to the transition from instrumental space into the singer’s presence rather than assuming an immediate percussion-led push. The movement suggestion is an interpretation of the review.",
+            "sourceUrls": [
+              "https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/"
+            ]
+          },
+          {
+            "text": "Guitar texture and space: Lete describes the EP’s guitar sound as spacious, using reverb and chorus effects, and places “Landfill” within that guitar-and-vocal setting. In plain language, these effects let notes linger and give them a gently doubled or shimmering quality. The source supports an airy setting, but not a precise guitar pattern or pedal-by-pedal reconstruction.",
+            "sourceUrls": [
+              "https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/"
+            ]
+          },
+          {
+            "text": "Vocal character: Conway specifically describes the “Landfill” vocal as delicate; Lete emphasizes how clearly the voice cuts through and how its delivery makes hostile language communicate longing. The useful distinction is emotional intensity without a correspondingly aggressive vocal attack.",
+            "sourceUrls": [
+              "https://www.tastemakersmag.com/articles/his-young-heart-ep-daughter",
+              "https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/"
+            ]
+          }
+        ],
+        "interpretation": "My reading of the documented contrasts is that the song’s tension comes from restraint: the voice conveys attachment while the words push the other person away. For a dancer, a plausible expressive approach would be sustained reach interrupted by withdrawal, with weight given to vocal entrances and emotional reversals. This is an aesthetic interpretation, not a verified choreographic map or a claim based on listening to the recording. ([analetejournalism.wordpress.com](https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/))",
+        "uncertainties": [
+          "No retrieved artist interview gives a detailed, song-specific account of who or what inspired “Landfill.” Tonra’s comments address several songs collectively.",
+          "The retrieved sources do not reliably establish this recording’s kick-drum/bass relationship, syncopation, exact percussion pattern, vocal layering, or ending. No exact beat placements, tempo measurements, or structural timestamps are asserted.",
+          "Some production descriptions concern His Young Heart as a whole. They do not establish that every instrument or effect discussed elsewhere on the EP appears in “Landfill.”",
+          "The 2013 Tiny Desk performance is a separate, explicitly stripped-down rendition. Its instrumentation and performance details have not been transferred to the EP recording.",
+          "The retrieved pages do not establish whether the 2011 and 2012 digital editions use identical masters."
+        ],
+        "sources": [
+          {
+            "title": "Daughter — Landfill, official Bandcamp",
+            "url": "https://ohdaughter.bandcamp.com/track/landfill"
+          },
+          {
+            "title": "Daughter — Landfill, Spotify release listing",
+            "url": "https://open.spotify.com/track/7zUnbLzzq8g5IoKedMiRo9"
+          },
+          {
+            "title": "The Prodigious Daughter — Interview Magazine",
+            "url": "https://www.interviewmagazine.com/music/daughter-if-you-leave"
+          },
+          {
+            "title": "FREE MP3: Daughter: Landfill — God Is in the TV",
+            "url": "https://www.godisinthetvzine.co.uk/2011/04/01/free-mp3-daughter-landfill/"
+          },
+          {
+            "title": "Music of the Month Review: Daughter, His Young Heart EP — Ana Lete",
+            "url": "https://analetejournalism.wordpress.com/2013/06/18/music-of-the-month-review-daughter-his-young-heart-ep/"
+          },
+          {
+            "title": "His Young Heart EP — Tastemakers Music Magazine",
+            "url": "https://www.tastemakersmag.com/articles/his-young-heart-ep-daughter"
+          },
+          {
+            "title": "Daughter: Tiny Desk Concert — NPR via WBUR",
+            "url": "https://www.wbur.org/npr/236264498/daughter-tiny-desk-concert"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-13T03:11:29.873Z"
+    }
+  ]
+}

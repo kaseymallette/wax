@@ -36,3 +36,9 @@ users/kasey/playlists/*
 !users/kasey/images/
 users/kasey/images/*
 !users/kasey/images/profile-mix.png
+
+# Website-ready research; operational caches and run journals stay local.
+!users/kasey/exports/
+users/kasey/exports/*
+!users/kasey/exports/song-research.json
+!users/kasey/exports/summary.json

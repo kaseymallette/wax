@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "songs": [
+    {
+      "trackId": "1nUC2uuKUl49tDwQ1m4A1J",
+      "title": "BURNER PHONE",
+      "interpretation": "BURNER PHONE turns withdrawal into a display of control, treating unreliable friendships as liabilities and pairing isolation with the status of an expensive ride. Disgust and exhilaration coexist, making the narrator’s independence feel unstable rather than secure. Foregrounded guitar and drums, rough distortion, and dynamic vocals give that retreat an outward force, making disconnection sound restless rather than peaceful.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:14:04.396Z",
+      "inputFingerprint": "a704c64ca7a0140e2ae6ec002f58ac050d49a6e8cf9f55dd1036c77c2e4a488c"
+    },
+    {
+      "trackId": "2mNGL7mZILSqZHxGboJaO9",
+      "title": "COMË N GO",
+      "interpretation": "Urgent desire and luxury-fueled swagger become a buoyant, hypnotic rush, with the need for attention tangled up in status and control. Yeat’s clipped, rhythmically precise phrases and repetitive melodic hook ride a bouncing groove through spacious synths, making those demands feel effortless and magnetic rather than turning them into a straightforward plea for closeness.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
+      "completedAt": "2026-12-13T04:39:53.815Z",
+      "inputFingerprint": "a724a156575becc792f0c59b0dd94502db0560cd2f92c6a5ee6d9560b28a9c60"
+    },
+    {
+      "trackId": "2Ojr742JINM4QEOk7vQGEh",
+      "title": "Never Have I Ever",
+      "interpretation": "Romantic jealousy becomes a problem of self-control: the narrator fears that showing too much attachment will drive the other person away. Intimate vocals over plucked guitar make that caution feel personal, while the pulsing kick and increasingly energetic chorus keep the confession playful. Repeated disappointment coexists with a desire for closeness, so the danceable momentum never resolves the uncertainty.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:19:36.960Z",
+      "inputFingerprint": "f6a95a971b1633ec353816b524d86802acc2714926ef769841eeba9c66aa65b1"
+    },
+    {
+      "trackId": "3nc02XsLe3UGX2v6CNyjfa",
+      "title": "For I Am Death",
+      "interpretation": "Mortality becomes a force to confront rather than quietly mourn, with Death’s commanding persona turning vulnerability into defiance. Momsen’s gritty, rhythmically pointed delivery locks into the biting guitar riff and coordinated drum hits, giving that imagined control a physical force even as the subject remains inescapable. Her fuller, higher-reaching choruses make the confrontation feel like a release of pressure rather than a resolution of the fear beneath it.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
+      "completedAt": "2026-12-13T04:42:15.265Z",
+      "inputFingerprint": "59a6876b0f688b866ee981fc52ab1595241d3e89895bee24d0857e0d762ff0b5"
+    },
+    {
+      "trackId": "3TP8KZt9tJGyeBRVyDysp9",
+      "title": "Better If Worse (with Matt Maeson)",
+      "interpretation": "The song presents a damaging attachment sustained by genuine need, resentment, and a willingness to accept deception if it remains convincing. Wanting things to deteriorate becomes a way to imagine change when ongoing disappointment never quite forces a decision. The intimate, conversational interplay between the two voices makes this conflict feel shared, giving the wish for change the intensity of an admission.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:17:38.490Z",
+      "inputFingerprint": "4fbca26363b2d61e453c82ad15c271641b4c5f0a87162cf0d4002f7f41e45727"
+    },
+    {
+      "trackId": "54jvLVojOWiQRubRfKmZ2k",
+      "title": ".intoodeep.",
+      "interpretation": "Choosing music over conventional adulthood feels both necessary and costly here, especially when friends’ stability makes an unfashionable ambition look like arrested development. The drug comparison frames that commitment as pleasure mixed with dependence, not simply a mistake to escape. Swaggering riffs, heavy bass and tom-driven momentum give the attachment a physical appeal without settling the narrator’s doubts.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:24:13.020Z",
+      "inputFingerprint": "8623f69201bfe597360f43cc75dd564d9dc27eb1ac2c0c1eeb31cc508647c644"
+    },
+    {
+      "trackId": "6bON0csSf7G4LDsUrBwQ54",
+      "title": "Dirty Love",
+      "interpretation": "“Dirty Love” makes conflicted desire feel tender and quietly consuming, with a pleading vocal exposing the need for intimacy beneath attempts to disguise it. The recurring plucked figure and interlocking drum loops give that longing a persistent pull, while gentle accompaniment and ominous bass hold comfort and emotional danger in the same space.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
+      "completedAt": "2026-12-13T04:48:37.863Z",
+      "inputFingerprint": "5638a20b2e6b40f258cc6750a8d5d39afbae3d35b9c891b29cf4d41765b80bde"
+    },
+    {
+      "trackId": "6I6L4DSGbDojHfkwHX1lRv",
+      "interpretation": "The narrator invites rejection by casting herself as unfit for respectable femininity, linking lovability to expectations of marriage, motherhood, and self-control. That judgment sounds both internalized and defiant, as though refusing those roles also means forfeiting affection. Sparse accompaniment exposes the vocal anguish, while the tense, soaring ending intensifies the conflict rather than resolving it.",
+      "title": "I Really Want You to Hate Me",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:27:05.006Z",
+      "inputFingerprint": "933e246adc54636778e598e1ab958752c8050eb164041d0c75c4a725c52d278a"
+    },
+    {
+      "trackId": "7DkTneByAopqOjXFG6XlZK",
+      "title": "No Room in Frame",
+      "interpretation": "The song connects a breakup’s lingering pain with the feeling of becoming expendable as a partner attracts public attention. Its driving imagery makes physical distance an inadequate answer to memories that persist after separation. Soft, controlled singing and a rolling swing keep the music moving lightly, contrasting the narrator’s unresolved hurt with an ease that never quite becomes emotional release.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:15:56.571Z",
+      "inputFingerprint": "858251334d2cfc153a0a12b524186309ab8ea5ce1d1f35b58a65e28b7de1a12e"
+    },
+    {
+      "trackId": "7e4KdOOrZ1I4ybWpeDd3ow",
+      "title": "Landfill",
+      "interpretation": "“Landfill” imagines abandonment as being treated as disposable, even at the point of romantic commitment. Separation promises escape from a painful attachment, but intense attraction persists alongside disgust rather than yielding to a clean break. Delicate singing over sparse accompaniment makes the hostility sound like longing rather than a forceful rejection, leaving the emotional conflict unresolved.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "selected-lyrics-v5-plain-language",
+      "completedAt": "2026-12-13T05:11:46.505Z",
+      "inputFingerprint": "f455711265ea6ce74e9f41e5f996b74c5ff260f72d7f0df3146e6be51c99634d"
+    }
+  ]
+}

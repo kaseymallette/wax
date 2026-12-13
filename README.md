@@ -40,13 +40,19 @@ Run `npm install`, then `npm run dev` from the repository root and open [the loc
 - **Profile mix:** choose an opener, adjust Camelot weighting and contrast sequencing, generate and download the mix, and publish its saved order to the connected Spotify account. Regenerate the mix when its source songs or features change.
 - **Research:** track progress per song, research or retry individual tracks, or choose **Research remaining songs**. Completed findings persist across sessions and are skipped automatically. Once a profile’s ten analyses are saved, synthesize its description.
 
-The YAML stores profile colors, sequencing settings, Spotify playlist details, the research model, and the [cover path](users/kasey/images/profile-mix.png). Analyses and run journals stay in ignored `users/kasey/research/`; publishing receipts stay in ignored `users/kasey/state/`.
+The YAML stores profile colors, sequencing settings, Spotify playlist details, the research model, and the [cover path](users/kasey/images/profile-mix.png). Working analyses and run journals stay in ignored `users/kasey/research/`; publishing receipts stay in ignored `users/kasey/state/`.
+
+Completed song research is also saved in one Git-tracked [song research export](users/kasey/exports/song-research.json), ready for the website. It keeps the full findings and source URLs with song identity, profile ID, model, prompt version and completion date; it excludes token usage, costs, search traces, run journals and archived versions. Each successful song analysis updates the file, replacing that song's previous entry. Run `npm run research:export` to rebuild it from saved results without paid API calls. Entries are sorted by track ID for stable diffs. A fresh checkout can read these exported findings without the ignored cache; a changed recording identity or research settings requires new research. Commit the export alongside code and reference updates when ready to version it.
+
+Song dropdowns lead with the summary, lyrical themes and sound/rhythm/texture. Each primary section shows up to three findings, with the rest expandable. Background facts, interpretation, uncertainties and the complete source list sit in a secondary disclosure. Source pills link directly to the supporting pages; the export retains all underlying research.
+
+The local app has a fourth **Summary** tab. Its song list follows the Research layout, with a saved status and a View summary or Add excerpts button per song, plus an overall saved count out of 50. Paste up to 200 characters of short lyric excerpts, separated by commas (no full verses or choruses), and choose **Generate executive summary** to combine them with saved research into a 2–3 sentence song takeaway. Selected imagery, metaphors, contradictions and supported social, cultural, political or philosophical commentary materially shape the interpretation, including perspectives absent from the original research. The summary connects that reading with documented vocal delivery, rhythm, instrumentation and dynamics, preserving ambiguity without forcing an ideological reading or claiming unverified artist intent. It uses recording-specific evidence without inventing sonic details when coverage is thin. It sends no playlist labels or listener interpretation, and the prompt forbids quoting lyrics or referring to the supplied excerpts. The API explicitly uses `store: false`, and lyrics are cleared from the form on submission or when you close a song, open another song, or leave the Summary tab. Lyrics are never written to local files, request logs, journals, or browser storage by this workflow. Only the generated summary and provenance are saved in `users/kasey/exports/summary.json`; run journals contain status and estimated usage costs. Each request has a $0.25 ceiling. Existing summaries appear when you reopen the app. The output is a model interpretation; review it before publishing.
 
 To enable research, add `OPENAI_API_KEY` to the ignored root `.env` file and restart the app. The server uses [`gpt-6.1-sol`](https://developers.openai.com/api/docs/models/gpt-6.1-sol) with `medium` reasoning and OpenAI web search. Keys stay on the server. Brave Search remains planned for Phase II semantic discovery.
 
 Research starts only when requested and works within the chosen run budget. The app saves each completed analysis and pauses when it cannot reserve another request. Cost figures are estimates; [provider billing](https://developers.openai.com/api/docs/pricing) is authoritative. Song research receives no profile labels; those are introduced during profile synthesis. See [research setup](#13-set-up-the-research-agent) for request limits and caching details.
 
-Check changes with `npm run check`, `npm test`, and `npm run build`. Tests use temporary workspaces and mocked Spotify/OpenAI responses; live research still needs its first explicit run. Weekly discovery, listening-feedback screens, and website export are later stages.
+Check changes with `npm run check`, `npm test`, and `npm run build`. Tests use temporary workspaces and mocked Spotify/OpenAI responses. Live research has been tried on “Better If Worse”; its saved findings remain available for review. Weekly discovery, listening-feedback screens, and website export are later stages.
 
 ## Phase I — Reference corpus and analysis
 
@@ -131,7 +137,14 @@ sequenceTracksNearestNeighbors(tracks, "3TP8KZt9tJGyeBRVyDysp9", {
 
 The pattern is an explicit listening preference, not a learned model. Ordinary nearest neighbors remains the function’s default when the pattern option is omitted. Setting `camelotWeight: 0` restores BPM/Mood-only ordering. Missing or nonnumeric BPM, Energy, Dance, or Valence stops sequencing; a missing or invalid Camelot code disables key scoring and the pattern for the whole input pool. All 50 reference songs currently have valid keys. The sequence behavior is covered in [the nearest-neighbor tests](server/dailyPlaylists.test.ts) and [the Camelot tests](server/camelot.test.ts).
 
-#### Profile mix tracklist
+### Profile Mix tracklist
+
+Song, artist, year, BPM, Camelot, mood, and profile.
+
+[Listen to Wax Weekly - Kasey - Profile Mix on Spotify](https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6)
+
+<details>
+<summary><strong>Explore the full playlist · 50 songs</strong></summary>
 
 | # | Song | Artist | Year | BPM | Camelot | Mood | Profile |
 | ---: | --- | --- | ---: | ---: | --- | ---: | --- |
@@ -186,20 +199,31 @@ The pattern is an explicit listening preference, not a learned model. Ordinary n
 | 49 | Crash Out | Tinashe | 2026 | 204 | 3B | 161 | Confident |
 | 50 | Baby By Me | 50 Cent, Ne-Yo | 2009 | 190 | 5A | 180 | Confident |
 
+</details>
+
 ### 1.3 Set up the research agent
 
 Configure the LLM, search provider, structured response schemas, caching and run-level cost logging. Research each of the 50 songs independently before showing the model its assigned profile, to reduce label-driven rationalization.
 
 Run research from the local app after the configured reference CSVs are loaded. The app provides an explicit start action, a configurable budget, progress, resumable jobs, and reviewable results with sources. Publishing the profile mix to Spotify is optional and does not gate research. Store research results locally; export the completed findings for the website to display.
 
-Each song request allows at most two web-search tool calls and 6,000 output tokens. Before each request, the app reserves a conservative $4.40, then reconciles completed token and tool usage against the run budget. Interrupted or ambiguous requests retain their reservation in the journal. Failed analyses are not cached. Completed song analyses are cached by song identity, model, reasoning setting and prompt version; profile descriptions also depend on their ten analyses and profile identity.
+Each song request allows at most three web-search tool calls and 6,000 output tokens. Before each request, the app reserves a conservative $4.40, then reconciles completed token and tool usage against the run budget. Interrupted or ambiguous requests retain their reservation in the journal. Failed analyses are not cached. Completed song analyses are cached by recording identity, model, reasoning setting and compatible analysis version. Prompt refinements keep saved work visible; Completed songs expose findings without a rerun button; an explicit API refresh can replace a song and archive its previous findings when needed. Each result records its prompt version, suggested query plan and returned search actions; profile descriptions also depend on their ten analyses and profile identity.
 
-Research may include:
+Song prompts include title, artist, album, release date and ISRC where available to identify the correct recording. They keep the background and lyrical context while giving sound and arrangement a dedicated search focus: instruments and textures, vocal delivery and interplay, groove and percussion, production character, and changes across the song. Recording-specific descriptions need source evidence; solo, stripped, live and featured-artist versions are distinguished. Technical terms are explained in plain listening language.
 
-- Lyrical meaning and themes, using permitted sources and paraphrased findings.
-- Composition, instrumentation, rhythm, vocal delivery and production.
-- Emotional and aesthetic qualities, influences, artist commentary and relevant reviews.
-- Available factual metadata, including release dates and identifiers.
+Supplied release metadata is context, so searches do not routinely re-verify dates, album names or ISRCs. Query terms omit ISRC and separate featured-artist tags from the clean title. The prompt assigns search attention to songwriting/interview context, a dedicated sound/arrangement search, then a targeted gap or broader original-song fallback. Entity conflicts can justify verification; another version’s arrangement is never transferred without evidence.
+
+Each song analysis saves the following research, prioritizing artist interviews, official releases and substantive reviews:
+
+| Research area | What we ask for |
+| --- | --- |
+| Summary | An overview of the song |
+| Documented facts | Supported background and artist commentary |
+| Lyrics and themes | Meaning, subject matter and recurring ideas, paraphrased |
+| Sound, rhythm and texture | The pulse, downbeat, kick and bass relationship, rhythmic accents, electronic patterns, vocal delivery, guitar and piano textures, and arrangement changes where sources describe them |
+| Interpretation | Emotional and aesthetic observations, distinguished from facts |
+| Uncertainties | Missing information or unsupported conclusions |
+| Sources | Page titles and URLs supporting the findings |
 
 Keep documented facts, model interpretations and missing information distinct. Record sources and uncertainty. A text-only model's interpretation is not a measured audio feature or evidence that it listened to the recording.
 

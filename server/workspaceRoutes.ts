@@ -2,11 +2,13 @@ import type { Express, Request, Response, NextFunction } from "express";
 import { z } from "zod";
 import { ProfileWorkspace, atomicWrite } from "./profileWorkspace";
 import { SongResearch } from "./songResearch";
+import { ExecutiveSummaries } from "./executiveSummaries";
 import { createSpotifyPublisher, type SpotifyPublisher } from "./spotifyPublisher";
 
 export function registerWorkspaceRoutes(app: Express, options: { workspace?: ProfileWorkspace; publisher?: () => SpotifyPublisher; fetcher?: typeof fetch } = {}) {
   const workspace = options.workspace ?? new ProfileWorkspace();
   const research = new SongResearch(workspace, options.fetcher);
+  const summaries = new ExecutiveSummaries(workspace, research, options.fetcher);
   const publisher = options.publisher ?? (() => createSpotifyPublisher(options.fetcher));
   let publishing = false;
   const handle = (fn: (req: Request, res: Response) => unknown) => (req: Request, res: Response, next: NextFunction) => {
@@ -17,10 +19,10 @@ export function registerWorkspaceRoutes(app: Express, options: { workspace?: Pro
     if (req.method !== "GET" && origin && new URL(origin).host !== req.headers.host) return res.status(403).json({ error: "Open the local app to make changes." });
     next();
   });
-  const editable = () => { if (publishing || research.isRunning()) throw new Error("Wait for publishing or research to finish before changing reference profiles."); };
+  const editable = () => { if (publishing || research.isRunning() || summaries.active) throw new Error("Wait for publishing or research to finish before changing reference profiles."); };
   app.get("/api/workspace", handle((_req, res) => {
     const source = workspace.sources();
-    res.json({ ...source, mix: workspace.mix(), research: research.status(), publishing });
+    res.json({ ...source, mix: workspace.mix(), research: research.status(), publishing, executiveSummaries: summaries.list(), summarizing: summaries.active });
   }));
   app.get("/api/workspace/cover", handle((_req, res) => res.sendFile(workspace.file(workspace.config().profileMix.coverArtPath))));
   app.patch("/api/workspace/profiles/:id", handle((req, res) => {
@@ -33,7 +35,7 @@ export function registerWorkspaceRoutes(app: Express, options: { workspace?: Pro
     res.json({ saved: true });
   }));
   app.post("/api/workspace/mix", handle((req, res) => {
-    if (publishing) throw new Error("Wait for publishing to finish before generating another mix.");
+    if (publishing || summaries.active) throw new Error("Wait for publishing or summary generation to finish before generating another mix.");
     const input = z.object({ firstTrackId: z.string().min(1), camelotWeight: z.number().min(0).max(5), contrast: z.boolean() }).parse(req.body);
     res.json(workspace.generate(input.firstTrackId, input.camelotWeight, input.contrast));
   }));
@@ -43,6 +45,7 @@ export function registerWorkspaceRoutes(app: Express, options: { workspace?: Pro
     res.json({ id: account.id, name: account.display_name || account.id });
   }));
   app.post("/api/workspace/mix/publish", handle(async (req, res) => {
+    if (summaries.active) throw new Error("Wait for summary generation to finish before publishing.");
     if (publishing) return res.status(409).json({ error: "Publishing is already in progress." });
     const input = z.object({ revision: z.string(), accountId: z.string().min(1) }).parse(req.body);
     const mix = workspace.mix();
@@ -79,14 +82,20 @@ export function registerWorkspaceRoutes(app: Express, options: { workspace?: Pro
     } finally { publishing = false; }
   }));
   app.post("/api/workspace/research", handle((req, res) => {
-    if (publishing) throw new Error("Wait for publishing to finish before starting research.");
-    const input = z.object({ trackIds: z.array(z.string().min(1)).min(1).max(50).optional(), budgetUsd: z.number().min(0.01).max(100).default(5) }).parse(req.body);
-    res.status(202).json(research.start(50, input.budgetUsd, input.trackIds));
+    if (publishing || summaries.active) throw new Error("Wait for publishing or summary generation to finish before starting research.");
+    const input = z.object({ trackIds: z.array(z.string().min(1)).min(1).max(50).optional(), refresh: z.boolean().default(false), budgetUsd: z.number().min(0.01).max(100).default(5) }).parse(req.body);
+    res.status(202).json(research.start(50, input.budgetUsd, input.trackIds, input.refresh));
   }));
   app.post("/api/workspace/research/profiles/:id", handle(async (req, res) => {
-    if (publishing) throw new Error("Wait for publishing to finish before research.");
+    if (publishing || summaries.active) throw new Error("Wait for publishing or summary generation to finish before research.");
     const input = z.object({ budgetUsd: z.number().min(0.01).max(100).default(5) }).parse(req.body);
     res.json(await research.synthesize(String(req.params.id), input.budgetUsd));
+  }));
+  app.post("/api/workspace/research/tracks/:id/summary", handle(async (req, res) => {
+    if (publishing || research.isRunning()) throw new Error("Wait for publishing or research to finish before generating a summary.");
+    const input = z.object({ lyrics: z.string().min(1).max(200).refine(value => value.trim().length > 0) }).strict().safeParse(req.body);
+    if (!input.success) throw new Error("Enter short lyric excerpts (up to 200 characters), separated by commas.");
+    res.json(await summaries.generate(String(req.params.id), input.data.lyrics));
   }));
   app.post("/api/workspace/research/pause", handle((_req, res) => { research.stop(); res.json({ pausing: true }); }));
   return { workspace, research };

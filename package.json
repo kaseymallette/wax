@@ -9,6 +9,7 @@
     "start": "NODE_ENV=production node dist/index.cjs",
     "check": "tsc",
     "spotify:auth": "node --import tsx script/spotifyAuth.ts",
+    "research:export": "node --import tsx script/exportResearch.ts",
     "test": "node --import tsx --test server/*.test.ts"
   },
   "dependencies": {
