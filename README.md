@@ -6,6 +6,8 @@
 **Repository:** [WAX](https://github.com/kaseymallette/wax)  
 **Website:** [waxweekly.com](https://waxweekly.com/)
 
+<a href="https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a"><img src="users/kasey/images/profile-mix.png" alt="Wax Weekly - Kasey - Profile Mix cover art, featuring five profile records around a central WAX record" width="420"></a>
+
 ## Purpose
 
 WAX is a personal, noncommercial music discovery agent. Instead of organizing recommendations around fixed genres or trying to reproduce historical listening behavior, WAX begins with a small, deliberately curated collection of songs that express different aspects of the listener's identity.
@@ -14,17 +16,37 @@ The aim is to discover music the listener enjoys and has not heard before, regar
 
 The redesigned WAX will publish one Spotify playlist of 50 songs each week, with ten discoveries originating from each of five profiles. The website will preserve those five groups and an archive of every weekly pressing.
 
+The local app is the working environment: load the five reference CSVs from the paths in the user YAML, generate and review the profile mix, optionally publish it to Spotify, run song research and profile synthesis, discover candidates, and record listening feedback. It stores the source data, analyses, calculations, run history and feedback locally.
+
+The website presents finished results exported from the local app. Initially, it shows the completed profile mix and lets visitors explore each of the five reference profiles. Clicking the Feminist record, for example, opens a page about its ten reference songs, the LLM’s source-grounded findings, and the resulting profile description. Weekly discoveries and their archive can be published as those results become available. Reference configuration, research jobs, calculations and evaluation controls belong in the local app.
+
 ## Development
 
-Create a new development branch in the existing repository (suggested name: `feat/profile-discovery`) and preserve the current implementation. Do not redesign the website until the discovery pipeline has produced an initial playlist.
+Develop on `v3`, preserving the previous implementation on `v2`. Build the local app workflow first. The website can present the finished profile mix and completed reference analyses after Phase I; weekly discovery pages and archives follow the first pressing from Phase II.
 
 | Phase | Objective | Deliverable |
 | --- | --- | --- |
 | I | Understand the reference music | 50 individual analyses, five profile analyses, cross-profile synthesis |
 | II | Discover and evaluate music | First experimental pressing of 50 verified tracks, cost and evaluation records |
-| III | Present and archive discoveries | Redesigned website, Spotify integration, weekly archive and lightweight feedback |
+| III | Present and archive finished results | Profile mix, reference profile pages with research findings, and weekly discovery archives |
 
 The December run is an experiment, not a commitment to a particular weekly release date. Existing WAX components can be reused where appropriate; inspect the current repository before deciding what to replace.
+
+## Local app
+
+Run `npm install`, then `npm run dev` from the repository root and open [the local studio](http://127.0.0.1:3000). The app currently supports:
+
+- **Profiles:** automatically load the five Chosic CSVs configured in `users/kasey/config.yaml`, inspect each ten-song reference collection, and save profile names and label colors. To update reference songs, edit the files in `users/kasey/profiles/` and use **Refresh profiles**. The app also reloads the files when its window regains focus.
+- **Profile mix:** choose an opener, adjust Camelot weight and contrast sequencing, generate and download the mix, check the connected Spotify account, and publish the saved order. Changes to source songs or features require regenerating the mix before publication.
+- **Research:** see research status for every song, research or retry individual songs, work through all remaining songs, review saved findings, and synthesize a profile description after its ten analyses are saved. Song-level prompts receive identity only; the profile label is introduced at synthesis.
+
+The cover lives at [`users/kasey/images/profile-mix.png`](users/kasey/images/profile-mix.png). Its relative path, Spotify playlist name, opener, sequencing settings, profile colors and research model are configured in [the user YAML](users/kasey/config.yaml). Generated analyses and run journals stay in ignored `users/kasey/research/`; publishing receipts stay in ignored `users/kasey/state/`.
+
+Add `OPENAI_API_KEY` to the ignored root `.env` file and restart the app to enable research. The server uses the selected `gpt-6.1-sol` model with `medium` reasoning through the [OpenAI Responses API](https://developers.openai.com/api/docs/models/gpt-6.1-sol), using hosted web search for this initial reference-research workflow. The Phase II semantic discovery stream still proposes Brave Search. API keys are never included in browser responses.
+
+Research is tracked for each reference song: not researched, queued, researching, researched, needs retry, or interrupted. Completed analyses persist across sessions and are skipped automatically. **Research song** starts one song; **Research remaining songs** works through the unfinished references within the run budget. There is no fixed three-song batch to repeat. Each song request allows at most two web-search tool calls and 6,000 output tokens. The app reserves a conservative $4.40 before each request, reconciles completed token/tool usage against the run budget, and pauses if another reservation will not fit. Interrupted or ambiguous requests retain their reservation in the journal. Cost figures are estimates using the model’s published token rates and [OpenAI tool pricing](https://developers.openai.com/api/docs/pricing), not a provider billing guarantee. Failed analyses are not cached. Profile descriptions are cached against their underlying ten analyses, profile identity, model and prompt version.
+
+Validate changes with `npm run check`, `npm test`, and `npm run build`. Automated tests use temporary workspaces and mocked Spotify/OpenAI responses. Live OpenAI behavior still needs its first explicitly started song research; no paid research call was made during the initial app build. Weekly discovery, listening-feedback screens and website export remain later stages.
 
 ## Phase I — Reference corpus and analysis
 
@@ -47,15 +69,18 @@ These are the listener's initial five choices, not mandatory categories for othe
 
 Capture a versioned, human-confirmed snapshot of titles, artists and profile assignments. Some playlists have changed during planning; confirm their final contents rather than relying on an earlier tracklist. Keep reference selections separate from recommendations. Use human-supplied reference data and independently licensed metadata for AI analysis; review Spotify's developer terms before any ingestion of Spotify-derived content into a model.
 
+![Local app Profiles screen showing the five colored reference records and refresh control](images/setup-01-profiles.png)
+
 ### 1.2 Create the profile mix
 
 **Wax Weekly - Kasey - Profile Mix**
 
 [Listen on Spotify](https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a) · [Playlist CSV](users/kasey/playlists/profile-mix.csv)
 
-<a href="https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a"><img src="users/kasey/images/profile-mix.png" alt="Wax Weekly - Kasey - Profile Mix cover art, featuring five profile records around a central WAX record" width="420"></a>
 
 All 50 reference songs, in playlist order. **Mood = Energy + Dance + Valence** (raw sum, 0–300); the sequencing algorithm standardizes this value internally.
+
+![Local app Profile mix screen with cover art, opening-song selector, sequencing controls and Spotify publishing](images/setup-02-profile-mix.png)
 
 #### How the profile mix is sequenced
 
@@ -108,62 +133,64 @@ The pattern is an explicit listening preference, not a learned model. Ordinary n
 
 #### Profile mix tracklist
 
-| # | Song | Artist | BPM | Camelot | Mood | Profile |
-| ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | Better If Worse (with Matt Maeson) | HAFFWAY, Matt Maeson | 124 | 11A | 183 | Introspective |
-| 2 | Never Have I Ever | Rainbow Kitten Surprise | 130 | 12A | 195 | Introspective |
-| 3 | No Room in Frame | Death Cab for Cutie | 125 | 12B | 180 | Introspective |
-| 4 | .intoodeep. | Dead Poet Society | 125 | 4B | 177 | Intense |
-| 5 | Dirty Love | Mt. Joy | 125 | 4A | 187 | Introspective |
-| 6 | For I Am Death | The Pretty Reckless | 139 | 4A | 188 | Intense |
-| 7 | COMË N GO | Yeat | 145 | 8A | 179 | Confident |
-| 8 | BURNER PHONE | cleopatrick | 136 | 9A | 181 | Intense |
-| 9 | Landfill | Daughter | 126 | 10A | 149 | Feminist |
-| 10 | I Really Want You to Hate Me | MEG MYERS | 124 | 6A | 156 | Feminist |
-| 11 | Like a Boy | Ciara | 132 | 5A | 185 | Feminist |
-| 12 | exes | Tate McRae | 137 | 4A | 200 | Confident |
-| 13 | The Way She Looks | Two Feet | 135 | 11A | 212 | Introspective |
-| 14 | Hollywood Swinging | Kool &amp; The Gang | 111 | 11A | 201 | Confident |
-| 15 | Messy | Lola Young | 111 | 11B | 200 | Feminist |
-| 16 | Not a Mistake | NOMARKMORE | 120 | 3B | 196 | Intense |
-| 17 | Your Chaos | NOMARKMORE | 124 | 2B | 184 | Intense |
-| 18 | Weirdo | K.Flay | 94 | 2B | 177 | Eccentric |
-| 19 | Starburster | Fontaines D.C. | 98 | 6B | 173 | Eccentric |
-| 20 | When I'm Small | Phantogram | 92 | 6B | 183 | Feminist |
-| 21 | Youth | Glass Animals | 96 | 8A | 216 | Introspective |
-| 22 | Like That | Memphis Bleek | 98 | 10A | 240 | Confident |
-| 23 | Money Ain't A Thang | JAŸ-Z, Jermaine Dupri | 100 | 11A | 242 | Confident |
-| 24 | Trouble’s Coming | Royal Blood | 112 | 12A | 228 | Intense |
-| 25 | HIT ME HARDER | 3OH!3 | 123 | 3A | 226 | Eccentric |
-| 26 | Snap Out Of It | Arctic Monkeys | 130 | 4A | 224 | Eccentric |
-| 27 | Words As Weapons | Seether | 110 | 4A | 210 | Intense |
-| 28 | Piece of Me | Britney Spears | 115 | 1B | 219 | Confident |
-| 29 | Purple Hat | SOFI TUKKER | 94 | 11B | 217 | Eccentric |
-| 30 | Come Baby Come | K7 | 106 | 10B | 211 | Confident |
-| 31 | Life's a Dream | Modest Mouse | 109 | 11B | 162 | Introspective |
-| 32 | Basic Instinct | The Acid | 118 | 9B | 154 | Introspective |
-| 33 | Everybody Supports Women | SOFIA ISELLA | 110 | 8B | 130 | Feminist |
-| 34 | Stem the Flow | Paris Paloma | 129 | 11B | 166 | Feminist |
-| 35 | Get Happy | Matt Maeson | 168 | 11B | 164 | Introspective |
-| 36 | LABOUR - the cacophony | Paris Paloma | 168 | 10A | 161 | Feminist |
-| 37 | Gunpowder &amp; Lead | Miranda Lambert | 188 | 8B | 159 | Feminist |
-| 38 | The Emptiness Machine | Linkin Park | 184 | 9B | 215 | Intense |
-| 39 | Running In Circles | Dead Poet Society | 142 | 5B | 210 | Intense |
-| 40 | Come Around | M.I.A., Timbaland | 120 | 4B | 255 | Eccentric |
-| 41 | MAD GAAL | BEAM | 100 | 4A | 240 | Confident |
-| 42 | Ugly Boy | Die Antwoord | 102 | 3A | 210 | Eccentric |
-| 43 | Vampire Bat | Glass Animals | 90 | 4A | 221 | Eccentric |
-| 44 | Cold Math (settling up) | The Cowboys | 75 | 4A | 156 | Eccentric |
-| 45 | King | Florence + The Machine | 106 | 11A | 127 | Feminist |
-| 46 | Embrace | WYATT | 80 | 12A | 85 | Introspective |
-| 47 | Backseat | Balu Brigada | 126 | 3B | 138 | Eccentric |
-| 48 | WHAAT | cleopatrick | 180 | 3B | 187 | Intense |
-| 49 | Crash Out | Tinashe | 204 | 3B | 161 | Confident |
-| 50 | Baby By Me | 50 Cent, Ne-Yo | 190 | 5A | 180 | Confident |
+| # | Song | Artist | Year | BPM | Camelot | Mood | Profile |
+| ---: | --- | --- | ---: | ---: | --- | ---: | --- |
+| 1 | Better If Worse (with Matt Maeson) | HAFFWAY, Matt Maeson | 2026 | 124 | 11A | 183 | Introspective |
+| 2 | Never Have I Ever | Rainbow Kitten Surprise | 2026 | 130 | 12A | 195 | Introspective |
+| 3 | No Room in Frame | Death Cab for Cutie | 2015 | 125 | 12B | 180 | Introspective |
+| 4 | .intoodeep. | Dead Poet Society | 2021 | 125 | 4B | 177 | Intense |
+| 5 | Dirty Love | Mt. Joy | 2018 | 125 | 4A | 187 | Introspective |
+| 6 | For I Am Death | The Pretty Reckless | 2026 | 139 | 4A | 188 | Intense |
+| 7 | COMË N GO | Yeat | 2025 | 145 | 8A | 179 | Confident |
+| 8 | BURNER PHONE | cleopatrick | 2025 | 136 | 9A | 181 | Intense |
+| 9 | Landfill | Daughter | 2012 | 126 | 10A | 149 | Feminist |
+| 10 | I Really Want You to Hate Me | MEG MYERS | 2013 | 124 | 6A | 156 | Feminist |
+| 11 | Like a Boy | Ciara | 2006 | 132 | 5A | 185 | Feminist |
+| 12 | exes | Tate McRae | 2023 | 137 | 4A | 200 | Confident |
+| 13 | The Way She Looks | Two Feet | 2026 | 135 | 11A | 212 | Introspective |
+| 14 | Hollywood Swinging | Kool &amp; The Gang | 1973 | 111 | 11A | 201 | Confident |
+| 15 | Messy | Lola Young | 2024 | 111 | 11B | 200 | Feminist |
+| 16 | Not a Mistake | NOMARKMORE | 2026 | 120 | 3B | 196 | Intense |
+| 17 | Your Chaos | NOMARKMORE | 2025 | 124 | 2B | 184 | Intense |
+| 18 | Weirdo | K.Flay | 2022 | 94 | 2B | 177 | Eccentric |
+| 19 | Starburster | Fontaines D.C. | 2024 | 98 | 6B | 173 | Eccentric |
+| 20 | When I'm Small | Phantogram | 2010 | 92 | 6B | 183 | Feminist |
+| 21 | Youth | Glass Animals | 2016 | 96 | 8A | 216 | Introspective |
+| 22 | Like That | Memphis Bleek | 2005 | 98 | 10A | 240 | Confident |
+| 23 | Money Ain't A Thang | JAŸ-Z, Jermaine Dupri | 1998 | 100 | 11A | 242 | Confident |
+| 24 | Trouble’s Coming | Royal Blood | 2021 | 112 | 12A | 228 | Intense |
+| 25 | HIT ME HARDER | 3OH!3 | 2025 | 123 | 3A | 226 | Eccentric |
+| 26 | Snap Out Of It | Arctic Monkeys | 2013 | 130 | 4A | 224 | Eccentric |
+| 27 | Words As Weapons | Seether | 2014 | 110 | 4A | 210 | Intense |
+| 28 | Piece of Me | Britney Spears | 2007 | 115 | 1B | 219 | Confident |
+| 29 | Purple Hat | SOFI TUKKER | 2019 | 94 | 11B | 217 | Eccentric |
+| 30 | Come Baby Come | K7 | 1993 | 106 | 10B | 211 | Confident |
+| 31 | Life's a Dream | Modest Mouse | 2026 | 109 | 11B | 162 | Introspective |
+| 32 | Basic Instinct | The Acid | 2014 | 118 | 9B | 154 | Introspective |
+| 33 | Everybody Supports Women | SOFIA ISELLA | 2023 | 110 | 8B | 130 | Feminist |
+| 34 | Stem the Flow | Paris Paloma | 2026 | 129 | 11B | 166 | Feminist |
+| 35 | Get Happy | Matt Maeson | 2023 | 168 | 11B | 164 | Introspective |
+| 36 | LABOUR - the cacophony | Paris Paloma | 2024 | 168 | 10A | 161 | Feminist |
+| 37 | Gunpowder &amp; Lead | Miranda Lambert | 2007 | 188 | 8B | 159 | Feminist |
+| 38 | The Emptiness Machine | Linkin Park | 2024 | 184 | 9B | 215 | Intense |
+| 39 | Running In Circles | Dead Poet Society | 2024 | 142 | 5B | 210 | Intense |
+| 40 | Come Around | M.I.A., Timbaland | 2007 | 120 | 4B | 255 | Eccentric |
+| 41 | MAD GAAL | BEAM | 2019 | 100 | 4A | 240 | Confident |
+| 42 | Ugly Boy | Die Antwoord | 2014 | 102 | 3A | 210 | Eccentric |
+| 43 | Vampire Bat | Glass Animals | 2025 | 90 | 4A | 221 | Eccentric |
+| 44 | Cold Math (settling up) | The Cowboys | 2026 | 75 | 4A | 156 | Eccentric |
+| 45 | King | Florence + The Machine | 2022 | 106 | 11A | 127 | Feminist |
+| 46 | Embrace | WYATT | 2017 | 80 | 12A | 85 | Introspective |
+| 47 | Backseat | Balu Brigada | 2025 | 126 | 3B | 138 | Eccentric |
+| 48 | WHAAT | cleopatrick | 2026 | 180 | 3B | 187 | Intense |
+| 49 | Crash Out | Tinashe | 2026 | 204 | 3B | 161 | Confident |
+| 50 | Baby By Me | 50 Cent, Ne-Yo | 2009 | 190 | 5A | 180 | Confident |
 
 ### 1.3 Set up the research agent
 
 Configure the LLM, search provider, structured response schemas, caching and run-level cost logging. Research each of the 50 songs independently before showing the model its assigned profile, to reduce label-driven rationalization.
+
+Run research from the local app after the configured reference CSVs are loaded. The app provides an explicit start action, a configurable budget, progress, resumable jobs, and reviewable results with sources. Publishing the profile mix to Spotify is optional and does not gate research. Store research results locally; export the completed findings for the website to display.
 
 Research may include:
 
@@ -274,29 +301,31 @@ Report metrics overall, by originating profile, by retrieval source and across w
 
 ![WAX Weekly homepage concept: five profile records arranged around a larger master record](assets/wax-home.png)
 
-Six clickable vinyl records, not a grid of playlist cards. The central WAX Weekly record represents all 50 songs. Five smaller records float in a loose orbit around it, each representing ten discoveries from its associated profile. Keep the dark record aesthetic, distinct label colors and subtle hover/focus motion. Make motion optional and maintain keyboard, touch and mobile accessibility.
+Six clickable vinyl records, not a grid of playlist cards. Initially, the central Profile Mix record represents the finished 50-song reference mix and links to its Spotify playlist. Five smaller records float in a loose orbit around it, each representing one reference profile and its ten songs. Each profile record opens its own page. Keep the dark record aesthetic, distinct label colors and subtle hover/focus motion. Make motion optional and maintain keyboard, touch and mobile accessibility.
 
 ### 3.2 Record interaction and weekly archive
 
 ![WAX record detail and weekly archive concept](assets/wax-detail.png)
 
-Clicking a record reveals its tracklist; the master record exposes all 50 tracks and the Spotify link. Profile records are views into the same weekly pressing, not five separate Spotify playlists. Use an archive tab or week selector to revisit the original record layout and tracklists of previous pressings. Store each pressing as an immutable selection snapshot; feedback can be updated independently. Historical track links should remain useful even after the current Spotify playlist is refreshed.
+Clicking the central record opens the complete profile mix tracklist and Spotify link. Clicking a profile record opens a page with its ten reference songs, the completed song-level research, source links, and the synthesized profile description. For example, the Feminist page explains what the LLM found about the ten songs that define that profile. The five pages belong to the same reference corpus and do not require five additional Spotify playlists.
+
+When weekly discoveries are available, publish their finished tracklists and originating profile groups alongside an archive tab or week selector. Keep the reference profile pages available separately from each week’s discoveries. Store each pressing locally as an immutable selection snapshot and export its presentation data for the website. Historical track links should remain useful even after the current Spotify playlist is refreshed.
 
 Publish one current WAX Weekly Spotify playlist containing 50 tracks. Refresh it each week rather than creating five or six playlists. The website retains the historical pressings even if Spotify only contains the current one.
 
-### 3.3 Lightweight evaluation interface
+### 3.3 Local evaluation and website export
 
 ![WAX weekly feedback and metric concept](assets/wax-feedback.png)
 
-Two unobtrusive yes/no controls per track record whether the listener liked it and whether it was already familiar. Keep feedback optional and independent of the Spotify listening experience. Display aggregate metrics in a compact evaluation view rather than turning the homepage into a dashboard.
+The local app provides two optional yes/no controls per discovered track: whether the listener liked it and whether it was already familiar. Store feedback locally and show acceptance, discovery and yield metrics in the app. The website receives finished presentation data: published mixes, tracklists, profile descriptions, song findings, sources and archive entries. Research execution, calculations and feedback editing remain in the local app.
 
 The mockups are static reconstructions of the interactive concepts developed during planning, with illustrative track rows and example metrics. Layout, colors and UI details are proposed, not an implemented or tested frontend.
 
-**Phase III exit:** The site displays the actual current pressing, supports record selection and weekly archives, links to Spotify, and supports the two feedback fields if implemented in this phase. Confirm the pipeline and budget before automating weekly publication.
+**Phase III exit:** The site displays the finished profile mix, offers five reference profile pages with their ten songs and research findings, and links to Spotify. Once discovery pressings are available, it also displays current and archived weekly results. The local app stores the underlying data, runs the calculations and research, and supports listening feedback. Confirm the pipeline and budget before automating weekly publication.
 
 ## Suggested persistent data
 
-A minimal implementation can use the existing project's storage if suitable. Decide the schema after inspecting the repository; the following are conceptual entities, not a mandated database design.
+A minimal implementation can use the existing project's local storage if suitable. The local app owns these records and exports the finished material needed by the website. Decide the schema after inspecting the repository; the following are conceptual entities, not a mandated database design.
 
 | Entity | Purpose |
 | --- | --- |
