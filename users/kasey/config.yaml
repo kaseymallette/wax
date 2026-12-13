@@ -1,20 +1,34 @@
-# Reference CSV paths are relative to this file.
 username: kasey
+profileMix:
+  name: Wax Weekly - Kasey - Profile Mix
+  coverArtPath: images/profile-mix.png
+  spotifyPlaylistId: 6HUbyxqohmh81lUfmpS4m6
+  firstTrackId: 3TP8KZt9tJGyeBRVyDysp9
+  camelotWeight: 0.5
+  harmonicPattern: similar-similar-different
+research:
+  model: gpt-6.1-sol
+  reasoning: medium
 profiles:
   - id: feminist
     name: Feminist
+    color: "#AC5F75"
     referenceCsvPath: profiles/Feminist.csv
     constraints:
       femaleVocals: true
   - id: intense
     name: Intense
+    color: "#B35B48"
     referenceCsvPath: profiles/Intense.csv
   - id: eccentric
     name: Eccentric
+    color: "#78977C"
     referenceCsvPath: profiles/Eccentric.csv
   - id: confident
     name: Confident
+    color: "#BF9D50"
     referenceCsvPath: profiles/Confident.csv
   - id: introspective
     name: Introspective
+    color: "#748EC3"
     referenceCsvPath: profiles/Introspective.csv

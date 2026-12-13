@@ -32,3 +32,7 @@ users/kasey/profiles/*
 !users/kasey/playlists/
 users/kasey/playlists/*
 !users/kasey/playlists/profile-mix.csv
+
+!users/kasey/images/
+users/kasey/images/*
+!users/kasey/images/profile-mix.png

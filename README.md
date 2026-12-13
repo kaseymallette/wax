@@ -53,7 +53,7 @@ Capture a versioned, human-confirmed snapshot of titles, artists and profile ass
 
 [Listen on Spotify](https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a) · [Playlist CSV](users/kasey/playlists/profile-mix.csv)
 
-<a href="https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a"><img src="images/wax_weekly_kasey_profile_mix.png" alt="Wax Weekly - Kasey - Profile Mix cover art, featuring five profile records around a central WAX record" width="420"></a>
+<a href="https://open.spotify.com/playlist/6HUbyxqohmh81lUfmpS4m6?si=d6bbc735251e4f1a"><img src="users/kasey/images/profile-mix.png" alt="Wax Weekly - Kasey - Profile Mix cover art, featuring five profile records around a central WAX record" width="420"></a>
 
 All 50 reference songs, in playlist order. **Mood = Energy + Dance + Valence** (raw sum, 0–300); the sequencing algorithm standardizes this value internally.
 
