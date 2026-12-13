@@ -34,19 +34,19 @@ The December run is an experiment, not a commitment to a particular weekly relea
 
 ## Local app
 
-Run `npm install`, then `npm run dev` from the repository root and open [the local studio](http://127.0.0.1:3000). The app currently supports:
+Run `npm install`, then `npm run dev` from the repository root and open [the local studio](http://127.0.0.1:3000).
 
-- **Profiles:** automatically load the five Chosic CSVs configured in `users/kasey/config.yaml`, inspect each ten-song reference collection, and save profile names and label colors. To update reference songs, edit the files in `users/kasey/profiles/` and use **Refresh profiles**. The app also reloads the files when its window regains focus.
-- **Profile mix:** choose an opener, adjust Camelot weight and contrast sequencing, generate and download the mix, check the connected Spotify account, and publish the saved order. Changes to source songs or features require regenerating the mix before publication.
-- **Research:** see research status for every song, research or retry individual songs, work through all remaining songs, review saved findings, and synthesize a profile description after its ten analyses are saved. Song-level prompts receive identity only; the profile label is introduced at synthesis.
+- **Profiles:** load the five Chosic CSVs configured in [the user YAML](users/kasey/config.yaml), inspect each ten-song collection, and edit profile names and colors. Update reference songs directly in `users/kasey/profiles/`, then choose **Refresh profiles**. Files also reload when you return to the app window.
+- **Profile mix:** choose an opener, adjust Camelot weighting and contrast sequencing, generate and download the mix, and publish its saved order to the connected Spotify account. Regenerate the mix when its source songs or features change.
+- **Research:** track progress per song, research or retry individual tracks, or choose **Research remaining songs**. Completed findings persist across sessions and are skipped automatically. Once a profile’s ten analyses are saved, synthesize its description.
 
-The cover lives at [`users/kasey/images/profile-mix.png`](users/kasey/images/profile-mix.png). Its relative path, Spotify playlist name, opener, sequencing settings, profile colors and research model are configured in [the user YAML](users/kasey/config.yaml). Generated analyses and run journals stay in ignored `users/kasey/research/`; publishing receipts stay in ignored `users/kasey/state/`.
+The YAML stores profile colors, sequencing settings, Spotify playlist details, the research model, and the [cover path](users/kasey/images/profile-mix.png). Analyses and run journals stay in ignored `users/kasey/research/`; publishing receipts stay in ignored `users/kasey/state/`.
 
-Add `OPENAI_API_KEY` to the ignored root `.env` file and restart the app to enable research. The server uses the selected `gpt-6.1-sol` model with `medium` reasoning through the [OpenAI Responses API](https://developers.openai.com/api/docs/models/gpt-6.1-sol), using hosted web search for this initial reference-research workflow. The Phase II semantic discovery stream still proposes Brave Search. API keys are never included in browser responses.
+To enable research, add `OPENAI_API_KEY` to the ignored root `.env` file and restart the app. The server uses [`gpt-6.1-sol`](https://developers.openai.com/api/docs/models/gpt-6.1-sol) with `medium` reasoning and OpenAI web search. Keys stay on the server. Brave Search remains planned for Phase II semantic discovery.
 
-Research is tracked for each reference song: not researched, queued, researching, researched, needs retry, or interrupted. Completed analyses persist across sessions and are skipped automatically. **Research song** starts one song; **Research remaining songs** works through the unfinished references within the run budget. There is no fixed three-song batch to repeat. Each song request allows at most two web-search tool calls and 6,000 output tokens. The app reserves a conservative $4.40 before each request, reconciles completed token/tool usage against the run budget, and pauses if another reservation will not fit. Interrupted or ambiguous requests retain their reservation in the journal. Cost figures are estimates using the model’s published token rates and [OpenAI tool pricing](https://developers.openai.com/api/docs/pricing), not a provider billing guarantee. Failed analyses are not cached. Profile descriptions are cached against their underlying ten analyses, profile identity, model and prompt version.
+Research starts only when requested and works within the chosen run budget. The app saves each completed analysis and pauses when it cannot reserve another request. Cost figures are estimates; [provider billing](https://developers.openai.com/api/docs/pricing) is authoritative. Song research receives no profile labels; those are introduced during profile synthesis. See [research setup](#13-set-up-the-research-agent) for request limits and caching details.
 
-Validate changes with `npm run check`, `npm test`, and `npm run build`. Automated tests use temporary workspaces and mocked Spotify/OpenAI responses. Live OpenAI behavior still needs its first explicitly started song research; no paid research call was made during the initial app build. Weekly discovery, listening-feedback screens and website export remain later stages.
+Check changes with `npm run check`, `npm test`, and `npm run build`. Tests use temporary workspaces and mocked Spotify/OpenAI responses; live research still needs its first explicit run. Weekly discovery, listening-feedback screens, and website export are later stages.
 
 ## Phase I — Reference corpus and analysis
 
@@ -191,6 +191,8 @@ The pattern is an explicit listening preference, not a learned model. Ordinary n
 Configure the LLM, search provider, structured response schemas, caching and run-level cost logging. Research each of the 50 songs independently before showing the model its assigned profile, to reduce label-driven rationalization.
 
 Run research from the local app after the configured reference CSVs are loaded. The app provides an explicit start action, a configurable budget, progress, resumable jobs, and reviewable results with sources. Publishing the profile mix to Spotify is optional and does not gate research. Store research results locally; export the completed findings for the website to display.
+
+Each song request allows at most two web-search tool calls and 6,000 output tokens. Before each request, the app reserves a conservative $4.40, then reconciles completed token and tool usage against the run budget. Interrupted or ambiguous requests retain their reservation in the journal. Failed analyses are not cached. Completed song analyses are cached by song identity, model, reasoning setting and prompt version; profile descriptions also depend on their ten analyses and profile identity.
 
 Research may include:
 
