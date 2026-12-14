@@ -3,11 +3,11 @@ import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { atomicWrite, fingerprint, ProfileWorkspace } from "./profileWorkspace";
 import { SongResearch } from "./songResearch";
-import { interpretSelectedLyrics, lyricInterpretationPromptVersion } from "./lyricInterpretation";
+import { interpretSelectedLyrics } from "./lyricInterpretation";
 
 const entrySchema = z.object({
   trackId: z.string(), title: z.string(), interpretation: z.string(), basedOn: z.string(),
-  model: z.string(), reasoning: z.string(), promptVersion: z.string(), completedAt: z.string(), inputFingerprint: z.string(),
+  model: z.string(), reasoning: z.string(), completedAt: z.string(), inputFingerprint: z.string(),
 });
 export type ExecutiveSummary = z.infer<typeof entrySchema>;
 
@@ -34,7 +34,7 @@ export class ExecutiveSummaries {
     const reservation = (Buffer.byteLength(JSON.stringify(input), "utf8") + 4000) * 4 / 1e6 + 1800 * 15 / 1e6;
     if (reservation > 0.25) throw new Error("This request exceeds the $0.25 summary budget. Use a shorter excerpt.");
     // Only a fingerprint is persisted. Never write or log the request body or lyrics.
-    const inputFingerprint = fingerprint({ input, settings, promptVersion: lyricInterpretationPromptVersion });
+    const inputFingerprint = fingerprint({ input, settings });
     const journal = this.workspace.file(`research/runs/${randomUUID()}.json`);
     const record = { kind: "executive-summary", trackId, startedAt: new Date().toISOString(),
       status: "running", reservedUsd: reservation, estimatedUsd: null as number | null };
@@ -45,7 +45,7 @@ export class ExecutiveSummaries {
       const result = await interpretSelectedLyrics(input, settings, process.env.OPENAI_API_KEY, this.fetcher);
       const summary: ExecutiveSummary = { ...result.songs[0], title: track.name,
         basedOn: "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
-        ...settings, promptVersion: lyricInterpretationPromptVersion, completedAt: new Date().toISOString(), inputFingerprint };
+        ...settings, completedAt: new Date().toISOString(), inputFingerprint };
       const songs = [...this.list().filter(song => song.trackId !== trackId), summary].sort((a, b) => a.trackId.localeCompare(b.trackId));
       atomicWrite(this.file(), JSON.stringify({ schemaVersion: 1, songs }, null, 2) + "\n");
       record.status = "completed"; record.reservedUsd = 0;

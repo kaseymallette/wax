@@ -8,9 +8,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:49:02.842Z",
       "inputFingerprint": "b44164a02bf97ba6f7205e04815f7b0e4ab406fa7536391c01d9c0a93228f7bd"
+    },
+    {
+      "trackId": "0aYQsp1vZZcX0JBEJvKF7N",
+      "title": "Words As Weapons",
+      "interpretation": "The song turns the wish to express something worthwhile into resistance against a relationship dominated by deceit and verbal harm. The narrator keeps seeking connection while describing the other person as emotionally unreachable. March-like layered drums give that struggle persistence, while expressive singing, chorus harmonies and distorted guitars make the desire for tenderness sound forceful rather than peaceful.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-14T00:00:50.379Z",
+      "inputFingerprint": "bb8f420679abdc03d11b5e4260036ecd1752f9f92db698b061f02c1d7dda6a28"
     },
     {
       "trackId": "0babKgXwpYCxbmgTc2Ikrh",
@@ -19,9 +28,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:54:34.170Z",
       "inputFingerprint": "4e16fad8ec3ec29c541debd96962e22298b1a6a45f015e375705edc3755c5f8c"
+    },
+    {
+      "trackId": "0NdTUS4UiNYCNn5FgVqKQY",
+      "title": "Snap Out Of It",
+      "interpretation": "The narrator treats someone else’s romantic attachment as a kind of hypnosis, making his devotion sound both hopeful and presumptuous. His promise to wait clashes with his urge to force an immediate change. Repeating piano and drums give that impatience a buoyant pulse, while high falsetto vocals and the catchy chorus make his frustrated appeal inviting to sing along with.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T23:56:52.199Z",
+      "inputFingerprint": "b49a1367c27207ba3545e35a6ede06c714e87c536086fe992f233323631e4d30"
     },
     {
       "trackId": "140FZc81yT89NfXsooPWWW",
@@ -30,9 +48,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:43:49.634Z",
       "inputFingerprint": "b26494615ef00d6e3c16a83160fedea1f68347015aef1843c05f8c85233e6641"
+    },
+    {
+      "trackId": "1LPGwuFgIzbJoShfDdw7MY",
+      "title": "Youth",
+      "interpretation": "“Youth” presents parental love as something separation cannot end, with a child's inherited features offering continuity despite a parent's absence. Its promise of lasting happiness feels both tender and impossible, making reassurance inseparable from regret. Floating falsetto and bright synthesizers give that reassurance a lullaby-like lightness, while weighty R&B drums keep its optimism from feeling entirely weightless.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T07:29:33.585Z",
+      "inputFingerprint": "852511e279adaca30920dc754a8eba6431f2ceb712f94308415cdf93e69ff6bf"
     },
     {
       "trackId": "1nUC2uuKUl49tDwQ1m4A1J",
@@ -41,20 +68,38 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:14:04.396Z",
       "inputFingerprint": "a704c64ca7a0140e2ae6ec002f58ac050d49a6e8cf9f55dd1036c77c2e4a488c"
     },
     {
       "trackId": "1U3BASc885MPCYOzYwOIpO",
-      "interpretation": "The song pits a need for love against resistance to another person’s power, with underground imagery suggesting both refuge and entrapment. Light vocal gestures above thumping drums and a threatening low riff make that uncertainty feel physically tense. The expanding arrangement gives the narrator’s refusal greater force without settling whether connection offers safety or further danger.",
       "title": "When I'm Small",
+      "interpretation": "The song pits a need for love against resistance to another person’s power, with underground imagery suggesting both refuge and entrapment. Light vocal gestures above thumping drums and a threatening low riff make that uncertainty feel physically tense. The expanding arrangement gives the narrator’s refusal greater force without settling whether connection offers safety or further danger.",
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:55:21.603Z",
       "inputFingerprint": "7c0fde2aa3cb341341367cab47931cc1be79a226e3ee31e2911370611f105b41"
+    },
+    {
+      "trackId": "2b8RCiPb2rtG5AQ1FwyUZX",
+      "interpretation": "The narrator turns sexual confidence into a playful performance of masculine authority, treating a partner’s pleasure as proof of his skill. The musical wordplay links rising musical intensity with sexual satisfaction, making the boast deliberately theatrical. Brisk call-and-response, contrasting group vocals and an insistent hip-hop groove turn bedroom swagger into a party chant listeners can join.",
+      "title": "Come Baby Come",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-14T00:15:43.566Z",
+      "inputFingerprint": "280633cc9138e28677ca6e67e0a639d76b6251874cfdc70f7b9a4a6097050b05"
+    },
+    {
+      "trackId": "2EvwLVrnYbCZEG6Kx5DCRy",
+      "title": "Piece of Me",
+      "interpretation": "Celebrity scrutiny creates impossible demands, making a working mother’s body and everyday choices targets for contradictory judgments. The narrator answers with cool confrontation, refusing the idea that public visibility entitles everyone to judge her. Layered, electronically chopped vocals give those imposed identities a defiant delivery, while the steady synth-and-bass groove turns resistance into something listeners can dance to.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-14T00:05:48.384Z",
+      "inputFingerprint": "0b0b6099624e3faa7373755b02f2801859ab3a7d35a0acec54df52d4b8ab7d59"
     },
     {
       "trackId": "2mNGL7mZILSqZHxGboJaO9",
@@ -63,7 +108,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
       "completedAt": "2026-12-13T04:39:53.815Z",
       "inputFingerprint": "a724a156575becc792f0c59b0dd94502db0560cd2f92c6a5ee6d9560b28a9c60"
     },
@@ -74,7 +118,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:19:36.960Z",
       "inputFingerprint": "f6a95a971b1633ec353816b524d86802acc2714926ef769841eeba9c66aa65b1"
     },
@@ -85,9 +128,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:37:50.234Z",
       "inputFingerprint": "ed4336732cb1cbcbe4c03675b6b0fbd6ef6cb36f944a855dd86382f9e4828397"
+    },
+    {
+      "trackId": "3dT126FgdirenOn5aDXHBE",
+      "title": "Money Ain't A Thang",
+      "interpretation": "Luxury cars and conspicuous spending make wealth a public performance of freedom rather than something quietly possessed. The invitations to join turn individual status into a shared fantasy of spending without financial limits. Bold horn accents announce that display, while the rappers’ back-and-forth delivery makes the boasting conversational and gives listeners a way to join the celebration.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T23:45:52.070Z",
+      "inputFingerprint": "1813cd5ffc6c3f03ad9509db889345cbb6b3c2b0ea7975786a1ee0d347d6b61b"
     },
     {
       "trackId": "3nc02XsLe3UGX2v6CNyjfa",
@@ -96,7 +148,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
       "completedAt": "2026-12-13T04:42:15.265Z",
       "inputFingerprint": "59a6876b0f688b866ee981fc52ab1595241d3e89895bee24d0857e0d762ff0b5"
     },
@@ -107,7 +158,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:23:28.378Z",
       "inputFingerprint": "a36418000b6d4a92928dc0b30e3c437413637c1f29b96762c1b28ed945d08f4e"
     },
@@ -118,7 +168,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:01:58.913Z",
       "inputFingerprint": "97aea4889f4733414fd6fc6874413472c28c34ead7df8f8a826ba8ad7479e74e"
     },
@@ -129,7 +178,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:17:38.490Z",
       "inputFingerprint": "4fbca26363b2d61e453c82ad15c271641b4c5f0a87162cf0d4002f7f41e45727"
     },
@@ -140,9 +188,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:50:34.169Z",
       "inputFingerprint": "9d5ee1ee3e0f94ff2276f1b1fb7326643c7978c04d97d144760936c892a16b17"
+    },
+    {
+      "trackId": "4yZaGXHJ4b6ToBBAIdK25W",
+      "title": "HIT ME HARDER",
+      "interpretation": "Sex and nightlife have lost their appeal, yet the narrator keeps seeking excitement through old relationships and another disastrous outing. His injured arrival at the bar undercuts the fantasy of partying without consequences, making him the joke rather than the triumphant partygoer. Synth-heavy electro-rap supplies danceable energy while the comparison between musical force and physical injury turns the embarrassment into self-deprecating comedy.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T23:53:20.573Z",
+      "inputFingerprint": "77273a8815dca17bcb2ce2683e6bd08e2c7cae80e9afa780bfba05f1062afef2"
     },
     {
       "trackId": "54jvLVojOWiQRubRfKmZ2k",
@@ -151,7 +208,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:24:13.020Z",
       "inputFingerprint": "8623f69201bfe597360f43cc75dd564d9dc27eb1ac2c0c1eeb31cc508647c644"
     },
@@ -162,9 +218,28 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T06:40:31.435Z",
       "inputFingerprint": "319b931a4d22b1b2fa337b094f888b04feaf9851d29d9c3d87c4ad97adf4da6a"
+    },
+    {
+      "trackId": "5Ohh8csVsOnG7CnDrd2E5W",
+      "title": "Purple Hat",
+      "interpretation": "“Purple Hat” celebrates a crowded dance floor where conspicuous clothes express individuality even as movement blurs the distinction between self and others. Tucker’s low, repeated phrases become part of the bass-heavy groove, turning communal excitement into something listeners can join. Sophie’s raspier responses add playful contrast, reinforcing a party atmosphere that welcomes both standing out and feeling part of the crowd.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-14T00:09:58.287Z",
+      "inputFingerprint": "03974c6894700830226dd590e049098c552d97ffa49a97ef76a2bc40ebbda7e8"
+    },
+    {
+      "trackId": "5yrtAPrprvrdJDCTSFn91U",
+      "title": "Like That",
+      "interpretation": "Financial success becomes a shared club ritual, with public displays of spending presented as recognition of the work behind them. Forceful drums, surging horns and Bleek’s urgent delivery give that invitation the impact of a rallying call. The repeated crowd prompts let listeners participate in the confidence rather than simply witness someone else’s wealth.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T23:41:30.653Z",
+      "inputFingerprint": "e77e511bae2efa4ee3157966a058c986c7f7f69914648199966a6c7dd70aa0fa"
     },
     {
       "trackId": "6bON0csSf7G4LDsUrBwQ54",
@@ -173,7 +248,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v3-lyrics-and-sound",
       "completedAt": "2026-12-13T04:48:37.863Z",
       "inputFingerprint": "5638a20b2e6b40f258cc6750a8d5d39afbae3d35b9c891b29cf4d41765b80bde"
     },
@@ -184,7 +258,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:27:05.006Z",
       "inputFingerprint": "933e246adc54636778e598e1ab958752c8050eb164041d0c75c4a725c52d278a"
     },
@@ -195,9 +268,18 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:57:29.345Z",
       "inputFingerprint": "4eba278a61ffaba3372f82a07e034166214fb98ab92c1d58ff043cd6447417aa"
+    },
+    {
+      "trackId": "6voIJ7OWwRabSZDC77D5Hp",
+      "title": "Trouble’s Coming",
+      "interpretation": "“Trouble’s Coming” presents anxiety as recognizing self-defeating behavior without feeling able to change it. The threat remains undefined, so the repeated vocal hook makes anticipating disaster feel as consuming as any actual event. A bouncing, fuzz-heavy bass riff against steady drums turns that mental repetition into danceable movement, offering physical release without resolving the distress.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-13T23:49:36.601Z",
+      "inputFingerprint": "b8ccfd87683d6aecfe9b19ff464733bbedfefb1fd47ffaa3ce39f2527133048d"
     },
     {
       "trackId": "7DkTneByAopqOjXFG6XlZK",
@@ -206,7 +288,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:15:56.571Z",
       "inputFingerprint": "858251334d2cfc153a0a12b524186309ab8ea5ce1d1f35b58a65e28b7de1a12e"
     },
@@ -217,7 +298,6 @@
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
-      "promptVersion": "selected-lyrics-v5-plain-language",
       "completedAt": "2026-12-13T05:11:46.505Z",
       "inputFingerprint": "f455711265ea6ce74e9f41e5f996b74c5ff260f72d7f0df3146e6be51c99634d"
     }

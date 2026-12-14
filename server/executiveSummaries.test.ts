@@ -32,6 +32,10 @@ test("executive summaries send transient lyrics with store:false and save no lyr
     }) as typeof fetch);
     const summary = await summaries.generate(track.id, lyrics);
     assert.equal(summary.trackId, track.id);
+    assert.equal("promptVersion" in summary, false);
+    assert.ok(summary.model && summary.completedAt && summary.inputFingerprint && summary.basedOn);
+    const exported = JSON.parse(fs.readFileSync(fixture.workspace.file("exports/summary.json"), "utf8"));
+    assert.equal("promptVersion" in exported.songs[0], false);
     assert.equal(summaries.list().length, 1);
     assert.equal(summaries.active, false);
     assert.equal(allText(fixture.workspace.userDir).includes(lyrics), false);
@@ -61,6 +65,7 @@ test("provider errors cannot expose or persist lyrics and a previous summary sur
     assert.equal(summaries.active, false);
     assert.equal(summaries.list().length, 1);
     assert.equal(summaries.list()[0].interpretation, "A previous summary.");
+    assert.equal("promptVersion" in summaries.list()[0], false);
     assert.equal(allText(fixture.workspace.userDir).includes(lyrics), false);
   } finally { if (previousKey === undefined) delete process.env.OPENAI_API_KEY; else process.env.OPENAI_API_KEY = previousKey; fixture.cleanup(); }
 });
