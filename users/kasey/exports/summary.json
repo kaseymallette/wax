@@ -52,6 +52,26 @@
       "inputFingerprint": "b26494615ef00d6e3c16a83160fedea1f68347015aef1843c05f8c85233e6641"
     },
     {
+      "trackId": "1C1PabZfidunDI3xEj0D0H",
+      "title": "Get Happy",
+      "interpretation": "The promise of instant happiness becomes a sarcastic answer to advice that treats serious distress as a choice. Anticipation of relief blurs with self-destructive escape, making the repeated promise sound increasingly unconvincing. Driving guitar and explosive drums give that refusal an anthemic force, offering an outlet for frustration without suggesting that the underlying distress has disappeared.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:23:24.001Z",
+      "inputFingerprint": "ac56d7461c4d7bfba5a2e3d00584a254080905116e8a29f329c58b6dcc0d483d"
+    },
+    {
+      "trackId": "1EDPVGbyPKJPeGqATwXZvN",
+      "title": "The Emptiness Machine",
+      "interpretation": "The song confronts an attachment that demands self-erasure while keeping hope alive even after its promises have proved empty. Bodily injury makes the cost concrete, whether the attachment involves a person or something larger. Driving guitars and hard-hitting drums sustain the pressure as Shinoda’s restrained singing gives way to Armstrong’s rasp and force, making the recognition of harm sound increasingly confrontational.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:42:37.999Z",
+      "inputFingerprint": "5f62cf1d3159853b5915b8cb899617328122c17d392dbe798f6a9d5d7edaec01"
+    },
+    {
       "trackId": "1LPGwuFgIzbJoShfDdw7MY",
       "title": "Youth",
       "interpretation": "“Youth” presents parental love as something separation cannot end, with a child's inherited features offering continuity despite a parent's absence. Its promise of lasting happiness feels both tender and impossible, making reassurance inseparable from regret. Floating falsetto and bright synthesizers give that reassurance a lullaby-like lightness, while weighty R&B drums keep its optimism from feeling entirely weightless.",
@@ -72,6 +92,26 @@
       "inputFingerprint": "a704c64ca7a0140e2ae6ec002f58ac050d49a6e8cf9f55dd1036c77c2e4a488c"
     },
     {
+      "trackId": "1O7JuVMcMWueSkIAf1C6P1",
+      "title": "Stem the Flow",
+      "interpretation": "The song captures how recognizing mistreatment can coexist with bargaining for the smallest sign of care. Her willingness to reward minimal effort and forgive this person uniquely shows how attachment overrides boundaries she otherwise maintains. Persistent drums, soaring vocals and insistent harmonies give this struggle an expansive urgency, even as the ending asserts a firmer boundary.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:16:09.344Z",
+      "inputFingerprint": "adce461077a2778307cfab6c1a9098dd8863f8507754d06797f969bcd1b5937e"
+    },
+    {
+      "trackId": "1pqjOgonZC2T3bB9JAl3Uz",
+      "title": "Everybody Supports Women",
+      "interpretation": "The song attacks a version of solidarity that treats a woman’s success and self-respect as threats. Even kindness and charity become grounds for ridicule, showing how envy and misogyny turn admirable qualities into supposed faults. Layered, ethereal vocals give way to near-screaming and a quiet, interrupted ending, moving the critique of conditional support from disbelief through anger to exhaustion.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:01:15.890Z",
+      "inputFingerprint": "bdccb56b9228541190534c32d664f90d46df8fa10cbde347ef689d4a1837ea07"
+    },
+    {
       "trackId": "1U3BASc885MPCYOzYwOIpO",
       "title": "When I'm Small",
       "interpretation": "The song pits a need for love against resistance to another person’s power, with underground imagery suggesting both refuge and entrapment. Light vocal gestures above thumping drums and a threatening low riff make that uncertainty feel physically tense. The expanding arrangement gives the narrator’s refusal greater force without settling whether connection offers safety or further danger.",
@@ -83,8 +123,8 @@
     },
     {
       "trackId": "2b8RCiPb2rtG5AQ1FwyUZX",
-      "interpretation": "The narrator turns sexual confidence into a playful performance of masculine authority, treating a partner’s pleasure as proof of his skill. The musical wordplay links rising musical intensity with sexual satisfaction, making the boast deliberately theatrical. Brisk call-and-response, contrasting group vocals and an insistent hip-hop groove turn bedroom swagger into a party chant listeners can join.",
       "title": "Come Baby Come",
+      "interpretation": "The narrator turns sexual confidence into a playful performance of masculine authority, treating a partner’s pleasure as proof of his skill. The musical wordplay links rising musical intensity with sexual satisfaction, making the boast deliberately theatrical. Brisk call-and-response, contrasting group vocals and an insistent hip-hop groove turn bedroom swagger into a party chant listeners can join.",
       "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
       "model": "gpt-6.1-sol",
       "reasoning": "medium",
@@ -182,6 +222,26 @@
       "inputFingerprint": "4fbca26363b2d61e453c82ad15c271641b4c5f0a87162cf0d4002f7f41e45727"
     },
     {
+      "trackId": "3z1PqYwMtct2Dm4R9lhWnT",
+      "title": "Gunpowder & Lead",
+      "interpretation": "An abused woman treats her partner’s release on bail as a deadline for armed resistance, exposing how little protection his arrest provides. Her defiance embraces potentially ruinous consequences rather than promising a clean escape. Sparse acoustic verses give way to explosive choruses, while girlish vocal coloring turns to a snarl, making the shift from tense waiting to confrontation forceful and theatrical.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:39:31.320Z",
+      "inputFingerprint": "22e40d9a82a67f115fc519afefcfd587e3eb0ff0e1b68bc2f153598cb0b7bfb4"
+    },
+    {
+      "trackId": "4B0cJGASxVICLW2AsBZhiE",
+      "title": "LABOUR - the cacophony",
+      "interpretation": "The song rejects a domestic ideal that reduces a woman to unpaid service and reproductive duty. It distinguishes freely given care from coerced obligation, exposing how one partner’s comfortable family life can depend on denying the other’s autonomy. Controlled, furious singing and the massed fan choir turn that confrontation into collective refusal, giving a shared voice to experiences often treated as private relationship problems.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:32:42.794Z",
+      "inputFingerprint": "be08d8111cd92ef3120fa370b319de29582c4ef25088ad6fc68a15b7cffb184e"
+    },
+    {
       "trackId": "4E63weMCaNZuGPEFMnuEi8",
       "title": "exes",
       "interpretation": "Romantic unpredictability becomes both a boast and an admission of limited commitment, with emotional inaccessibility presented as part of the attraction. Breathy vocals and synthesizer bursts make that self-criticism sound teasing rather than remorseful, without entirely erasing her acknowledgment of caring. The recurring melody and chord pattern reinforce the contradiction: she celebrates constant change while seeming caught in the same relationship habits.",
@@ -190,6 +250,16 @@
       "reasoning": "medium",
       "completedAt": "2026-12-13T05:50:34.169Z",
       "inputFingerprint": "9d5ee1ee3e0f94ff2276f1b1fb7326643c7978c04d97d144760936c892a16b17"
+    },
+    {
+      "trackId": "4pEU0NT64oiem9lDT7nuJn",
+      "title": "Running In Circles",
+      "interpretation": "Self-criticism makes both effort and escape feel futile, while pretending to be someone else deepens the narrator’s shame. Steady bass and percussion give that frustration a physical drive, contrasting with the narrator’s sense of making no progress. Punchy hooks and increasingly forceful singing turn private distress into an urgent sing-along without promising a way out.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:46:53.503Z",
+      "inputFingerprint": "a9102cc2294b8bf355d0ca6a4bcbad647ff6132351744fc230cfee2c6c909858"
     },
     {
       "trackId": "4yZaGXHJ4b6ToBBAIdK25W",
@@ -210,6 +280,16 @@
       "reasoning": "medium",
       "completedAt": "2026-12-13T05:24:13.020Z",
       "inputFingerprint": "8623f69201bfe597360f43cc75dd564d9dc27eb1ac2c0c1eeb31cc508647c644"
+    },
+    {
+      "trackId": "5E0pS3sXgWdQZMKChqYXHE",
+      "title": "Basic Instinct",
+      "interpretation": "“Basic Instinct” connects tenderness with exhaustion and an inability to speak, making the recurring need for breath feel like a search for relief. Breathy, closely doubled vocals make that physical vulnerability tangible against nylon-string guitar and an isolated kick drum. The eventual distorted-guitar surge releases the restraint without clearly resolving the distress, giving the song force rather than a reassuring recovery.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T11:58:09.540Z",
+      "inputFingerprint": "9e9f50ad40a68af1166a1e9de4c74ba47b46530525f4ecfbab36b106ad432736"
     },
     {
       "trackId": "5N7Cdi5Te9E3rejjuyRwll",
@@ -282,6 +362,16 @@
       "inputFingerprint": "b8ccfd87683d6aecfe9b19ff464733bbedfefb1fd47ffaa3ce39f2527133048d"
     },
     {
+      "trackId": "7aKPErDLvieg4nJTWqCrNc",
+      "title": "Life's a Dream",
+      "interpretation": "Dreaming offers a certainty that waking erases, making ordinary awareness seem less reliable than sleep. The promise of company offers comfort without explaining who is present, leaving reassurance slightly uncanny. Winding guitars and booming drums give the repeated cycle physical momentum, while Brock’s bark-like delivery makes its consolations sound forceful rather than serene.",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T11:56:25.849Z",
+      "inputFingerprint": "fe0475b68e0d97f81f485bfbbca6636a44561c074dc3e667eb688e688c0874c8"
+    },
+    {
       "trackId": "7DkTneByAopqOjXFG6XlZK",
       "title": "No Room in Frame",
       "interpretation": "The song connects a breakup’s lingering pain with the feeling of becoming expendable as a partner attracts public attention. Its driving imagery makes physical distance an inadequate answer to memories that persist after separation. Soft, controlled singing and a rolling swing keep the music moving lightly, contrasting the narrator’s unresolved hurt with an ease that never quite becomes emotional release.",
@@ -300,6 +390,16 @@
       "reasoning": "medium",
       "completedAt": "2026-12-13T05:11:46.505Z",
       "inputFingerprint": "f455711265ea6ce74e9f41e5f996b74c5ff260f72d7f0df3146e6be51c99634d"
+    },
+    {
+      "trackId": "7iO8C8WokR1folp9mPdN2t",
+      "interpretation": "Come Around turns a casual invitation into a shared dance cue, expressing flirtation through repeated calls to meet and move. Short commands give way to wordless syllables, making the voice part of the slower, steady electronic groove. That easy repetition invites participation, while the verses give the pleasure a broader social setting through references to warfare, commerce and cultural identity.",
+      "title": "Come Around",
+      "basedOn": "Listener-selected excerpts and saved research; model interpretation, not confirmed artist intent.",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "completedAt": "2026-12-16T12:49:51.622Z",
+      "inputFingerprint": "349458b513007b2889a0109954777eaec08eec530ba6702a0fb5447ac326b788"
     }
   ]
 }

@@ -549,6 +549,227 @@
       "completedAt": "2026-12-13T06:37:34.353Z"
     },
     {
+      "trackId": "1C1PabZfidunDI3xEj0D0H",
+      "title": "Get Happy",
+      "artists": "Matt Maeson",
+      "album": "Get Happy",
+      "profileId": "introspective",
+      "recordingKey": "c765785da9aaa82643994657e15ec8569a5ee7311756ff2226ff25bcce728949",
+      "analysis": {
+        "summary": "Matt Maeson’s “Get Happy” pairs mental-health strain with a forceful rock setting rather than a reassuring message. Release coverage connects the song to the pressures of touring, parenting and partnership; published descriptions emphasize a driving guitar riff, punchy guitar and explosive drums. The most useful movement cues supported by the research are forward drive and hard impact—not a verified detailed beat pattern. ([music-news.com](https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy))",
+        "facts": [
+          {
+            "text": "The recording is Maeson’s standalone “Get Happy” single, released June 29, 2023 through Neon Gold/Atlantic Records; Apple Music lists it as a one-song release.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/get-happy-single/1691419935",
+              "https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy"
+            ]
+          },
+          {
+            "text": "Mix engineer John O’Mahony lists mixing the “Get Happy” single in his own selected discography.",
+            "sourceUrls": [
+              "https://johnomahony.com/?page_id=28"
+            ]
+          },
+          {
+            "text": "A separate “Get Happy (Live)” appears on the 2024 release That’s My Cue: A Solo Experience. Its production credits should not be treated as credits for the supplied 2023 studio single.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=mly4Pc2t51c",
+              "https://music.apple.com/us/album/get-happy-single/1691419935"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Music-News connects the song specifically to Maeson trying to maintain his mental health while balancing life as a touring musician, parent, partner and artist. This provides reported personal context, although the article does not present a direct songwriting quotation from Maeson.",
+            "sourceUrls": [
+              "https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy"
+            ]
+          },
+          {
+            "text": "Music Daily interprets the song as an account of a mind turning against itself and of superficial advice failing to meet genuine distress. In that reading, the title’s instruction is ironic rather than a straightforward celebration of happiness.",
+            "sourceUrls": [
+              "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+            ]
+          },
+          {
+            "text": "Music Daily frames “Get Happy” as an angrier, more rambunctious counterpart to the preceding single “Rational.” This is a published comparison, not an independently verified statement of Maeson’s songwriting intent.",
+            "sourceUrls": [
+              "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Guitar supplies a central source of propulsion: Music-News identifies a driving riff—a recurring guitar figure that gives the track forward momentum. Music Daily independently characterizes the guitar as punchy. Neither source establishes its exact rhythmic pattern or whether the tone uses distortion.",
+            "sourceUrls": [
+              "https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy",
+              "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+            ]
+          },
+          {
+            "text": "Music Daily describes explosive drums. In movement terms, that description points toward forceful impact and weight, but it does not establish the kick-drum pattern, snare accents, offbeats or relationship between bass and percussion.",
+            "sourceUrls": [
+              "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+            ]
+          },
+          {
+            "text": "Music-News presents the studio single as an especially loud, anthemic rock performance, while Music Daily emphasizes its unruly energy. Together, these descriptions distinguish its broad, forceful presentation from an intimate acoustic approach; they do not document individual builds or section-by-section dynamics.",
+            "sourceUrls": [
+              "https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy",
+              "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+            ]
+          }
+        ],
+        "interpretation": "My reading of the published descriptions is that the song’s physical force offers release without pretending its emotional problem has been solved. The reported guitar drive and drum impact suggest an outlet for frustration, while the ironic title resists the idea that distress can simply be switched off. For movement, that suggests defiance and catharsis rather than uncomplicated cheerfulness. This is an interpretation of the sources, not a claim based on listening to the audio. ([music-news.com](https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy))",
+        "uncertainties": [
+          "No retrieved first-person interview explained this song’s writing session, original inspiration in Maeson’s own words, or studio construction. The personal context comes from release coverage.",
+          "The available recording-specific descriptions establish guitar drive and forceful drums, but not bass instrumentation, kick-and-bass interaction, syncopation, exact downbeat accents, keyboard parts or electronic motifs.",
+          "No retrieved source adequately describes this recording’s vocal register, breath or rasp, rhythmic phrasing, harmonies, doubling, reverb or other vocal processing. Music Daily’s reference to raw vocals describes “Rational,” not “Get Happy.”",
+          "The sources do not document the opening, verse-to-chorus transitions, builds, ending, stereo space or changes in instrumental density.",
+          "John O’Mahony’s studio-single mixing credit is corroborated, but a complete studio personnel and producer list was not established. The Owen Lewis production credit retrieved belongs to the separate 2024 live recording."
+        ],
+        "sources": [
+          {
+            "title": "Singer-songwriter Matt Maeson shares ‘Get Happy’ — Music-News",
+            "url": "https://www.music-news.com/news/Underground/159792/Singer-songwriter-Matt-Maeson-shares-Get-Happy"
+          },
+          {
+            "title": "MD Discovery: ‘Get Happy’ With Matt Maeson’s New Single — Music Daily",
+            "url": "https://musicdaily.com/md-discovery-get-happy-with-matt-maesons-new-single/"
+          },
+          {
+            "title": "Selected Discography — John O’Mahony",
+            "url": "https://johnomahony.com/?page_id=28"
+          },
+          {
+            "title": "Get Happy - Single — Apple Music",
+            "url": "https://music.apple.com/us/album/get-happy-single/1691419935"
+          },
+          {
+            "title": "Get Happy (Live) — Atlantic Records-provided YouTube release",
+            "url": "https://www.youtube.com/watch?v=mly4Pc2t51c"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-14T00:54:45.323Z"
+    },
+    {
+      "trackId": "1EDPVGbyPKJPeGqATwXZvN",
+      "title": "The Emptiness Machine",
+      "artists": "Linkin Park",
+      "album": "From Zero",
+      "profileId": "intense",
+      "recordingKey": "e9a3690d01be34012e456377ac6caba32344eca2f25ec81a5186c3e586d0d14b",
+      "analysis": {
+        "summary": "“The Emptiness Machine” pairs a guitar-and-drum-driven push with a deliberately staged vocal handoff: Mike Shinoda provides the familiar entrance, then Emily Armstrong brings a more forceful presence. Its emotional center is a draining attachment that promises fulfillment while eroding identity—not necessarily a relationship with another person. The studio recording’s clearest documented musical feature is the contrast between the two singers and how that contrast builds intensity. ([dailymotion.com](https://www.dailymotion.com/video/x9a8jf4))",
+        "facts": [
+          {
+            "text": "The From Zero studio recording credits Brad Delson on guitar, Phoenix on bass, Colin Brittain on drums, Joe Hahn on programming, and Mike Shinoda and Emily Armstrong on vocals.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=KBV_zpMm_0Q"
+            ]
+          },
+          {
+            "text": "Mike Shinoda produced the recording, with Brad Delson and Colin Brittain as co-producers. Neal Avron mixed it, and Emerson Mancini mastered it.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=KBV_zpMm_0Q"
+            ]
+          },
+          {
+            "text": "In the Zach Sang interview, Shinoda recalled having a substantially completed demo with his own vocals before Armstrong’s involvement. He and Delson subsequently revised lyrics, while the arrangement was reshaped to make Armstrong’s second-verse entrance a defining moment.",
+            "sourceUrls": [
+              "https://pickscribe.com/v/_OxWsbAov-s/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Shinoda described the subject as an abusive attachment to something that drains the life out of you, rather than necessarily a person. He deliberately left the specific referent open so listeners could bring their own experiences.",
+            "sourceUrls": [
+              "https://pickscribe.com/v/_OxWsbAov-s/"
+            ]
+          },
+          {
+            "text": "The lyric’s central conflict is surrendering identity in pursuit of an unfulfilled promise. Its injury imagery makes that bargain feel destructive rather than merely disappointing; this is a reading of the lyric, not identification of a particular real-world target.",
+            "sourceUrls": [
+              "https://themusicalhype.com/linkin-park-the-emptiness-machine-song-review/",
+              "https://pickscribe.com/v/_OxWsbAov-s/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Drive and weight: The Musical Hype describes the opening through driving guitar and hard-hitting drums. For a movement-oriented listener, those descriptions suggest forward propulsion and impact rather than a floating, weightless entrance. The review does not establish the exact kick-drum pattern or its relationship to the bass.",
+            "sourceUrls": [
+              "https://themusicalhype.com/linkin-park-the-emptiness-machine-song-review/"
+            ]
+          },
+          {
+            "text": "Vocal texture: The Musical Hype contrasts Shinoda’s cleaner, mellower singing with Armstrong’s assertive power. A Nu Metal Agenda contributor additionally describes Armstrong moving between clean and rasped singing—clear pitched tone versus a roughened vocal edge.",
+            "sourceUrls": [
+              "https://themusicalhype.com/linkin-park-the-emptiness-machine-song-review/",
+              "https://numetalagenda.com/review/linkin-park-the-emptiness-machine-the-agenda-reacts/"
+            ]
+          },
+          {
+            "text": "Arrangement and escalation: Shinoda leads through the first chorus; Armstrong takes most of the second verse, with Shinoda joining the following pre-chorus. The Musical Hype highlights their contrast through the bridge and outro and Armstrong’s forceful final chorus. In Genius Verified, Shinoda explains that beginning with his voice was an intentional welcome before introducing someone new.",
+            "sourceUrls": [
+              "https://themusicalhype.com/linkin-park-the-emptiness-machine-song-review/",
+              "https://www.dailymotion.com/video/x9a8jf4"
+            ]
+          },
+          {
+            "text": "Stylistic and production comparisons: Nu Metal Agenda’s roundtable connects the song to Minutes to Midnight-era Linkin Park, emphasizing prominent guitars and immediate hooks. Its contributors disagree aesthetically: one welcomes the momentum, while another finds the production overly rigid and the band's stylistic mixture diluted. These are published judgments, not objective measurements.",
+            "sourceUrls": [
+              "https://numetalagenda.com/review/linkin-park-the-emptiness-machine-the-agenda-reacts/"
+            ]
+          }
+        ],
+        "interpretation": "A useful movement-oriented reading is controlled frustration becoming outward resistance. Shinoda’s comparatively restrained delivery can suggest containment, while Armstrong’s greater vocal force supplies a sense of confrontation and release. This is an aesthetic interpretation of the documented vocal contrast, not a claim about prescribed choreography or an account of listening to the audio.",
+        "uncertainties": [
+          "The retrieved sources do not establish exact downbeats, syncopation, bass figures, kick-and-bass coordination, or percussion accents.",
+          "Programming is credited, but the evidence does not identify a particular electronic motif. Specific keyboard parts, guitar effects, reverb treatments and stereo placement also remain undocumented here.",
+          "The sound descriptions concern the original studio single associated with From Zero. Descriptions of televised performances and other live collaborations were not transferred to this recording.",
+          "The Zach Sang comments were available through a third-party transcript; its wording may contain transcription errors.",
+          "No single institution, industry, religion or personal relationship is established as the song’s definitive subject."
+        ],
+        "sources": [
+          {
+            "title": "Linkin Park — The Emptiness Machine: Warner Records-provided album audio and credits",
+            "url": "https://www.youtube.com/watch?v=KBV_zpMm_0Q"
+          },
+          {
+            "title": "Genius Verified — Linkin Park “The Emptiness Machine” Official Lyrics & Meaning",
+            "url": "https://www.youtube.com/watch?v=kH8k1Eg8nj0"
+          },
+          {
+            "title": "Genius Verified interview — accessible transcript on Dailymotion",
+            "url": "https://www.dailymotion.com/video/x9a8jf4"
+          },
+          {
+            "title": "Zach Sang Show — Mike Shinoda and Emily Armstrong interview transcript",
+            "url": "https://pickscribe.com/v/_OxWsbAov-s/"
+          },
+          {
+            "title": "The Musical Hype — The Emptiness Machine song review",
+            "url": "https://themusicalhype.com/linkin-park-the-emptiness-machine-song-review/"
+          },
+          {
+            "title": "Nu Metal Agenda — The Agenda Reacts: The Emptiness Machine",
+            "url": "https://numetalagenda.com/review/linkin-park-the-emptiness-machine-the-agenda-reacts/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-16T12:27:02.892Z"
+    },
+    {
       "trackId": "1LPGwuFgIzbJoShfDdw7MY",
       "title": "Youth",
       "artists": "Glass Animals",
@@ -773,6 +994,226 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T03:08:41.074Z"
+    },
+    {
+      "trackId": "1O7JuVMcMWueSkIAf1C6P1",
+      "title": "Stem the Flow",
+      "artists": "Paris Paloma",
+      "album": "Pre-Raphaelite",
+      "profileId": "feminist",
+      "recordingKey": "4341e56b78191bcc10535fed48b53969a023a9010a8cd068326514a3b485de1a",
+      "analysis": {
+        "summary": "“Stem the Flow” explores the painful gap between recognizing harmful love and becoming emotionally able to leave it behind. Paloma describes unresolved forgiveness and the need to stop mistaking abuse for love. The artist’s release notes frame it as an angst-ridden indie-pop anthem; recording-specific reviews emphasize soaring vocals, violin, persistent drums and forceful vocal harmonies. The research supports the standard studio song, but does not establish whether its appearance on the supplied Pre-Raphaelite release uses an identical master. ([hitparader.com](https://hitparader.com/in-conversation/a-conversation-on-female-empowerment-between-paris-paloma-and-liv-nevill/))",
+        "facts": [
+          {
+            "text": "Official recording credits name Paris Paloma as songwriter and co-producer, Justin Glasco as producer and engineer, Spike Stent as mixer, and Randy Merrill as mastering engineer.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=cctUuEX7jHA"
+            ]
+          },
+          {
+            "text": "Release-context distinction: the official audio dates the standalone single to May 6, 2026, while the artist’s Bandcamp places the song on The Fatal Flaw. A catalog listing also identifies a five-track Pre-Raphaelite single package dated July 24, 2026, consistent with the supplied release context rather than necessarily indicating a different performance.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=cctUuEX7jHA",
+              "https://parispaloma.bandcamp.com/track/stem-the-flow",
+              "https://arktide.com/artist/paris-paloma"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Paloma told Hit Parader that the song concerns recognizing that a toxic or abusive relationship has been mistaken for love. Breaking that pattern requires acknowledging that the relationship should not become the model for future love.",
+            "sourceUrls": [
+              "https://hitparader.com/in-conversation/a-conversation-on-female-empowerment-between-paris-paloma-and-liv-nevill/"
+            ]
+          },
+          {
+            "text": "In her Apple Music commentary, Paloma describes being unable either to forgive someone fully or condemn them completely. She connects the song’s bleeding imagery to an injury that cannot heal while its cause remains in place, and calls writing it cathartic.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/the-fatal-flaw/1887685858"
+            ]
+          },
+          {
+            "text": "The official published lyrics move between recognizing mistreatment, hoping the other person will finally make an effort, and admitting continued susceptibility to them. The final refrain withdraws the special forgiveness previously granted to that person, suggesting a firmer boundary without erasing the preceding struggle.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=HasPLp596MU"
+            ]
+          },
+          {
+            "text": "Paloma told Hit Parader that this was the song she was most frightened to release because of its vulnerability. She stresses that expressing unresolved feelings is not the same as presenting herself as an authority with a finished answer.",
+            "sourceUrls": [
+              "https://hitparader.com/in-conversation/a-conversation-on-female-empowerment-between-paris-paloma-and-liv-nevill/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "The artist’s Bandcamp description calls the recording an indie-pop anthem: its documented aesthetic is outwardly expansive despite the intimate, distressed subject matter, rather than a purely hushed confession.",
+            "sourceUrls": [
+              "https://parispaloma.bandcamp.com/track/stem-the-flow"
+            ]
+          },
+          {
+            "text": "WRUV’s recording review singles out soaring vocals, violins and a drumline running throughout the song. For a movement-oriented listener, those are useful listening anchors: an ongoing percussion thread beneath elevated vocal and string gestures. The source does not specify the drum pattern or exact accents.",
+            "sourceUrls": [
+              "https://wruv.wordpress.com/2026/09/08/paris-paloma-the-fatal-flaw/"
+            ]
+          },
+          {
+            "text": "The AU Review specifically describes the song’s harmonised vocals as demanding. In plain language, the vocal presentation involves notes sounding together rather than only a lone melodic line, giving the delivery a more insistent character.",
+            "sourceUrls": [
+              "https://www.theaureview.com/music/paris-paloma-the-fatal-flaw-review/"
+            ]
+          },
+          {
+            "text": "PM Studio reports Justin Glasco playing guitar, bass, drums and keyboards, with Eleonore Denig on violin and viola. These establish a band-and-strings palette, but do not establish which instrument dominates each section or how the bass locks to the kick drum.",
+            "sourceUrls": [
+              "https://www.pmstudio.com/music/20260507-28150"
+            ]
+          }
+        ],
+        "interpretation": "A useful interpretive lens is the conflict between intellectual clarity and emotional attachment: the narrator can name the harm before she can fully stop making an exception for its source. The documented combination of sustained percussion, soaring strings and insistent harmonies suggests emotional pressure given a large physical shape—not simply sadness made quiet. This is a synthesis of the artist’s commentary and published descriptions, not a claim based on direct audio listening. ([hitparader.com](https://hitparader.com/in-conversation/a-conversation-on-female-empowerment-between-paris-paloma-and-liv-nevill/))",
+        "uncertainties": [
+          "The retrieved sources do not directly compare the July 24 Pre-Raphaelite package’s audio master with the May 6 standalone single or September album recording. Sound findings therefore concern the standard studio song, not a verified package-specific alternate mix.",
+          "No sufficiently detailed source established tempo, meter, exact downbeats, syncopation, kick-and-bass interaction, electronic motifs, guitar distortion, keyboard figures, or opening-to-ending arrangement changes.",
+          "The available vocal descriptions establish soaring delivery and harmonies, but not exact register, breathiness, rasp, harmony voicings or section-by-section layering.",
+          "Live reviews and the music video’s on-screen band credits were not used to establish the studio arrangement. The retrieved interview’s harp and harpsichord discussion concerns the separate song “Pre-Raphaelite,” not “Stem the Flow.”"
+        ],
+        "sources": [
+          {
+            "title": "Paris Paloma — Stem the Flow, artist Bandcamp",
+            "url": "https://parispaloma.bandcamp.com/track/stem-the-flow"
+          },
+          {
+            "title": "A Conversation Between Paris Paloma and Liv Nevill — Hit Parader",
+            "url": "https://hitparader.com/in-conversation/a-conversation-on-female-empowerment-between-paris-paloma-and-liv-nevill/"
+          },
+          {
+            "title": "The Fatal Flaw — Apple Music, artist track-by-track commentary",
+            "url": "https://music.apple.com/us/album/the-fatal-flaw/1887685858"
+          },
+          {
+            "title": "Stem the Flow — official distributed audio and recording credits",
+            "url": "https://www.youtube.com/watch?v=cctUuEX7jHA"
+          },
+          {
+            "title": "Stem the Flow — official music video and published lyrics",
+            "url": "https://www.youtube.com/watch?v=HasPLp596MU"
+          },
+          {
+            "title": "Paris Paloma – The Fatal Flaw — WRUV Reviews",
+            "url": "https://wruv.wordpress.com/2026/09/08/paris-paloma-the-fatal-flaw/"
+          },
+          {
+            "title": "Paris Paloma returns raw and unflinching on The Fatal Flaw — The AU Review",
+            "url": "https://www.theaureview.com/music/paris-paloma-the-fatal-flaw-review/"
+          },
+          {
+            "title": "Paris Paloma Premieres New Song Stem the Flow on BBC Radio 1 — PM Studio",
+            "url": "https://www.pmstudio.com/music/20260507-28150"
+          },
+          {
+            "title": "Paris Paloma release catalog — Arktide",
+            "url": "https://arktide.com/artist/paris-paloma"
+          },
+          {
+            "title": "Paris Paloma interview — Bedroomdisco",
+            "url": "https://www.bedroomdisco.de/2026/09/paris-paloma-interview-2/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-14T00:53:43.759Z"
+    },
+    {
+      "trackId": "1pqjOgonZC2T3bB9JAl3Uz",
+      "title": "Everybody Supports Women",
+      "artists": "SOFIA ISELLA",
+      "album": "Everybody Supports Women",
+      "profileId": "feminist",
+      "recordingKey": "1195d1da89aafa1c78dbe1bfe85edebff5dcef9ec1c25b6562ad71008599c3e7",
+      "analysis": {
+        "summary": "“Everybody Supports Women” turns conditional solidarity into a pointed critique of envy and internalized misogyny. SOFIA ISELLA says its inspiration came from hearing a concert audience groan at descriptions of another woman’s admirable qualities. The recording’s clearest documented musical feature is its changing vocal delivery: layered and ethereal, then nearly screamed, then quiet and abruptly unfinished. ([rue-morgue.com](https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/))",
+        "facts": [
+          {
+            "text": "The September 1, 2023 single is a solo SOFIA ISELLA recording lasting 4:41. Qobuz credits Sofia Isella Miranda as songwriter and composer/lyricist.",
+            "sourceUrls": [
+              "https://www.qobuz.com/us-en/album/everybody-supports-women-sofia-isella/y8b5t0arx72vc"
+            ]
+          },
+          {
+            "text": "ISELLA identifies “Everybody Supports Women” as a song she produced entirely herself, distinguishing it from her collaborative production process with Mr Hudson. ([altpress.com](https://www.altpress.com/sofia-isella-something-is-a-shell-interview?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.altpress.com/sofia-isella-something-is-a-shell-interview"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "ISELLA recalls attending a concert where an artist described a woman as kind, intelligent, funny, talented, attractive and charitable, prompting groans from the audience. Although she recognized the performer’s irony, the reaction crystallized how people resent seemingly better lives. She wrote the song that night after returning from the show. ([rue-morgue.com](https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/))",
+            "sourceUrls": [
+              "https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/"
+            ]
+          },
+          {
+            "text": "The intended subject extends beyond celebrity: ISELLA says women who have experienced even small-scale success may recognize the hostility the song describes. Its emotional context is support becoming conditional when another woman begins to excel. ([rue-morgue.com](https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/))",
+            "sourceUrls": [
+              "https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/"
+            ]
+          },
+          {
+            "text": "Reviewer Sophie Lindberg reads the song as confronting internalized misogyny, particularly the habit of turning a woman’s positive attributes into accusations against her. This is the reviewer’s interpretation rather than a separate artist statement.",
+            "sourceUrls": [
+              "https://themaneater.com/115126/move/review-everybody-supports-women-by-sofia-isella-is-a-painful-stroke-of-genius/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Lindberg describes the first chorus as ethereal, with ISELLA’s voice layered over itself—multiple vocal recordings creating a floating texture. The second chorus becomes angry and close to desperate screaming. For movement, this documented contrast offers a shift from suspension toward forceful attack, rather than simply repeating the same emotional gesture. ([themaneater.com](https://themaneater.com/115126/move/review-everybody-supports-women-by-sofia-isella-is-a-painful-stroke-of-genius/))",
+            "sourceUrls": [
+              "https://themaneater.com/115126/move/review-everybody-supports-women-by-sofia-isella-is-a-painful-stroke-of-genius/"
+            ]
+          },
+          {
+            "text": "The same review describes the final chorus as quiet and defeated, stopping before its third line is completed. The ending therefore withdraws and interrupts rather than delivering a fully resolved refrain; its potential as a gesture of collapse or arrested movement is an interpretive application.",
+            "sourceUrls": [
+              "https://themaneater.com/115126/move/review-everybody-supports-women-by-sofia-isella-is-a-painful-stroke-of-genius/"
+            ]
+          }
+        ],
+        "interpretation": "My reading is that the vocal trajectory makes the argument bodily: apparent admiration becomes aggression, then exhaustion and silencing. For a dancer, changing the quality of an action—from floating to attacking to being cut short—may express that arc more effectively than increasing intensity throughout. This is an interpretation of the published descriptions, not an independent listening assessment.",
+        "uncertainties": [
+          "The retrieved recording-specific evidence does not establish the kick-drum/bass relationship, downbeat pattern, syncopation, percussion sounds, guitar or keyboard parts, or electronic motifs.",
+          "Vocal layering and broad dynamic contrasts are documented, but exact harmonies, register, reverb, distortion and detailed verse-to-chorus transitions remain unverified.",
+          "The Rue Morgue interview’s piano-and-waltz songwriting anecdote concerns “Us and Pigs,” not this recording. Its general comments about violin and industrial influences do not establish this song’s instrumentation.",
+          "Alternative Press’s indexed interview excerpt supplied the self-production statement, but the full page could not be opened. No audio was independently auditioned."
+        ],
+        "sources": [
+          {
+            "title": "Radio Macabre: Alternative Musician SOFIA ISELLA On Crafting Dark Pop From The Horrors Of Society — Rue Morgue",
+            "url": "https://rue-morgue.com/radio-macabre-alternative-musician-sofia-isella-on-crafting-dark-pop-from-societys-horrors/"
+          },
+          {
+            "title": "REVIEW: “Everybody Supports Women” by Sofia Isella is a painful stroke of genius — The Maneater",
+            "url": "https://themaneater.com/115126/move/review-everybody-supports-women-by-sofia-isella-is-a-painful-stroke-of-genius/"
+          },
+          {
+            "title": "SOFIA ISELLA: Behind Something is a shell . EP — Alternative Press",
+            "url": "https://www.altpress.com/sofia-isella-something-is-a-shell-interview"
+          },
+          {
+            "title": "Everybody Supports Women — Qobuz",
+            "url": "https://www.qobuz.com/us-en/album/everybody-supports-women-sofia-isella/y8b5t0arx72vc"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-14T00:50:12.446Z"
     },
     {
       "trackId": "1U3BASc885MPCYOzYwOIpO",
@@ -1988,6 +2429,225 @@
       "completedAt": "2026-12-13T02:27:40.842Z"
     },
     {
+      "trackId": "3z1PqYwMtct2Dm4R9lhWnT",
+      "title": "Gunpowder & Lead",
+      "artists": "Miranda Lambert",
+      "album": "Crazy Ex-Girlfriend",
+      "profileId": "feminist",
+      "recordingKey": "d96bddc96194455aab8b739653d79086c553caf3d366f30c50426d68d26da759",
+      "analysis": {
+        "summary": "Miranda Lambert’s original Crazy Ex-Girlfriend recording pairs a domestic-abuse survival narrative with a dramatic quiet-to-loud arrangement. Contemporary criticism describes spare, ominous acoustic-guitar verses opening into explosive choruses, with Lambert shifting from deliberately girlish vocal coloring to a snarl. Lambert connects the subject to abused women and children her family sheltered, while emphasizing that the narrator is a character rather than a literal self-portrait.",
+        "facts": [
+          {
+            "text": "Lambert co-wrote the song with Heather Little. The label-supplied album recording credits Frank Liddell and Mike Wrucke as producers.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=aWQdEDtveB0"
+            ]
+          },
+          {
+            "text": "The researched recording is the original album version, released on Crazy Ex-Girlfriend on May 1, 2007. Its subsequent release as the album’s third single came in January 2008.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=aWQdEDtveB0",
+              "https://theboot.com/story-behind-the-song-miranda-lambert-gunpowder-and-lead/"
+            ]
+          },
+          {
+            "text": "Lambert told The Boot that her parents took abused women and their children into their home, giving her firsthand knowledge of domestic abuse’s effects on families. She described the song as partly lighthearted in presentation but rooted in something real to her.",
+            "sourceUrls": [
+              "https://theboot.com/story-behind-the-song-miranda-lambert-gunpowder-and-lead/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The narrator is an abused woman preparing for her partner’s return after he makes bail. Country Universe emphasizes the first-person perspective: the listener inhabits her tense waiting rather than hearing the situation described by an outside storyteller.",
+            "sourceUrls": [
+              "https://www.countryuniverse.net/2007/12/15/review-miranda-lambert-gunpowder-lead/"
+            ]
+          },
+          {
+            "text": "Country Universe interprets the narrator’s defiance as a mixture of desperation and determination to survive, with an implied criticism of the society that has failed to protect her. This is a critic’s reading, not a separately documented statement of the writers’ intentions.",
+            "sourceUrls": [
+              "https://www.countryuniverse.net/2007/12/15/review-miranda-lambert-gunpowder-lead/"
+            ]
+          },
+          {
+            "text": "Lambert explicitly distinguishes the song’s character from herself. In a Cowboys & Indians interview, she compared performing such material to acting in a movie and rejected a literal autobiographical reading of the threatened violence.",
+            "sourceUrls": [
+              "https://www.cowboysindians.com/2024/09/miranda-lambert-best-of-cowboys-indians-interviews/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Slant describes the verses as built around little more than an ominous acoustic-guitar figure—a repeating guitar pattern with substantial space around it—before the chorus expands explosively. For a dancer, that documented contrast offers a clear distinction between contained tension and a larger release of energy.",
+            "sourceUrls": [
+              "https://www.slantmagazine.com/music/miranda-lambert-crazy-ex-girlfriend/"
+            ]
+          },
+          {
+            "text": "Slant hears Lambert deliberately emphasizing girlish tones in the verses, then delivering a snarling warning elsewhere in the song. The expressive contrast is between apparent smallness and forceful resistance, rather than one unchanging aggressive vocal tone.",
+            "sourceUrls": [
+              "https://www.slantmagazine.com/music/miranda-lambert-crazy-ex-girlfriend/"
+            ]
+          },
+          {
+            "text": "The label-supplied recording metadata lists guitars, bass, drums and percussion, alongside keyboards, steel guitar, fiddle, mandolin, banjo and background vocals. Named rhythm-section players include Glenn Worf on bass and Chad Cromwell on drums; Natalie Hemby and Mike Wrucke receive background-vocal credits. These credits identify personnel and instrument categories, not their prominence or exact entrances.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=aWQdEDtveB0"
+            ]
+          },
+          {
+            "text": "Slant specifically identifies a gunshot sound effect at the end of the album track. That abrupt theatrical punctuation belongs to the researched album arrangement and should not automatically be assumed for every edit or performance.",
+            "sourceUrls": [
+              "https://www.slantmagazine.com/music/miranda-lambert-crazy-ex-girlfriend/"
+            ]
+          }
+        ],
+        "interpretation": "A useful movement-oriented reading is restraint turning into confrontation: the documented sparse verses suggest held-in energy, while the expanded choruses suggest taking up space. The vocal contrast reinforces that reversal. This is an aesthetic interpretation of published descriptions, not an account based on direct audio listening.",
+        "uncertainties": [
+          "No direct audio listening was performed. The retrieved evidence does not establish precise kick-and-bass interaction, downbeat accents, syncopation, tempo, vocal register, harmony placement, reverb or distortion settings.",
+          "The label-supplied metadata contains an extensive instrumental roster, but the retrieved descriptions do not independently establish how prominently every credited instrument appears in this particular track.",
+          "Country Universe’s single review treats the narrative outcome as unresolved, whereas Slant documents a gunshot ending on the album recording. The lyrical outcome and the album’s sound-effect implication should therefore be distinguished; a single-edit difference was not independently verified."
+        ],
+        "sources": [
+          {
+            "title": "Gunpowder & Lead (Album) — label-supplied recording and credits",
+            "url": "https://www.youtube.com/watch?v=aWQdEDtveB0"
+          },
+          {
+            "title": "Story Behind the Song: Miranda Lambert, ‘Gunpowder & Lead’ — The Boot",
+            "url": "https://theboot.com/story-behind-the-song-miranda-lambert-gunpowder-and-lead/"
+          },
+          {
+            "title": "Review: Miranda Lambert, Crazy Ex-Girlfriend — Slant Magazine",
+            "url": "https://www.slantmagazine.com/music/miranda-lambert-crazy-ex-girlfriend/"
+          },
+          {
+            "title": "Review: Miranda Lambert, ‘Gunpowder & Lead’ — Country Universe",
+            "url": "https://www.countryuniverse.net/2007/12/15/review-miranda-lambert-gunpowder-lead/"
+          },
+          {
+            "title": "Greatest Hits: The Eras of Miranda Lambert — Cowboys & Indians interview excerpts",
+            "url": "https://www.cowboysindians.com/2024/09/miranda-lambert-best-of-cowboys-indians-interviews/"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-16T12:26:14.327Z"
+    },
+    {
+      "trackId": "4B0cJGASxVICLW2AsBZhiE",
+      "title": "LABOUR - the cacophony",
+      "artists": "Paris Paloma",
+      "album": "LABOUR (the cacophony)",
+      "profileId": "feminist",
+      "recordingKey": "35a00bb6b75a7135f9a7afda08417721e67df5b383284177c9c9ad92b0936f47",
+      "analysis": {
+        "summary": "“LABOUR - the cacophony” is Paris Paloma’s communal reworking of “labour,” made for the original song’s first anniversary. Its defining feature is a worldwide fan choir: private exhaustion and anger become a collective confrontation. The artist’s release page reports contributions from more than 400 fans. Evidence is strong on the vocal collaboration and feminist context, but limited on this version’s instrumental arrangement. ([parispaloma.bandcamp.com](https://parispaloma.bandcamp.com/album/labour-the-cacophony))",
+        "facts": [
+          {
+            "text": "Released March 29, 2024, this is the fan-vocal version, distinct from both the original recording and the bedroom demo included in the same three-track release. It should also be distinguished from the later full-length album Cacophony. ([parispaloma.bandcamp.com](https://parispaloma.bandcamp.com/album/labour-the-cacophony))",
+            "sourceUrls": [
+              "https://parispaloma.bandcamp.com/album/labour-the-cacophony",
+              "https://nettwerk.com/news/paris-paloma-rallies-fans-voices-in-visceral-new-version-of-labour-the-cacophony-announces-u-s-tour"
+            ]
+          },
+          {
+            "text": "Fans submitted vocals and videos to create an international choir. Paloma explained that she wanted the anniversary version to reflect the solidarity listeners had already built around the song, rather than take credit herself for that community. ([parispaloma.bandcamp.com](https://parispaloma.bandcamp.com/album/labour-the-cacophony))",
+            "sourceUrls": [
+              "https://parispaloma.bandcamp.com/album/labour-the-cacophony",
+              "https://1883magazine.com/paris-paloma/"
+            ]
+          },
+          {
+            "text": "The label-supplied recording credits name Paris Paloma as composer, Justin Glasco and Marshall Altman as producers/engineers, and Ryan Lipman as mixer. ([youtube.com](https://www.youtube.com/watch?v=kJZ4lrEvzkw&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=kJZ4lrEvzkw"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Paloma says the original song arose from frustration and a need to have a voice: the exhaustion of not being heard, witnessing women around her treated similarly, and seeing womanhood exploited. This is songwriting context shared by the anniversary reworking, not evidence of a separate newly written narrative. ([1883magazine.com](https://1883magazine.com/paris-paloma/))",
+            "sourceUrls": [
+              "https://1883magazine.com/paris-paloma/"
+            ]
+          },
+          {
+            "text": "The narrator confronts a partner who treats domestic work, emotional care and sexual or reproductive availability as obligations. The lyrics expose deliberate helplessness as a means of control, rather than innocent inability. ([parispaloma.bandcamp.com](https://parispaloma.bandcamp.com/track/labour-the-cacophony))",
+            "sourceUrls": [
+              "https://parispaloma.bandcamp.com/track/labour-the-cacophony"
+            ]
+          },
+          {
+            "text": "Imagining a daughter inheriting the same treatment changes the stakes: leaving becomes a way to interrupt a cycle. Repeated questions about whether the relationship ending would truly be disastrous suggest movement from endurance toward refusal. ([parispaloma.bandcamp.com](https://parispaloma.bandcamp.com/track/labour-the-cacophony))",
+            "sourceUrls": [
+              "https://parispaloma.bandcamp.com/track/labour-the-cacophony"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "The recording-specific distinction is its massed human voices. Nettwerk describes the fan contributions as empowered and roaring, distributed throughout the song; Ticketmaster’s interview introduction describes Paloma backed by an angry, newly energised choir. For a dancer, the supported expressive cue is collective vocal force—many people reinforcing the accusation—not a verified change in drum groove. ([nettwerk.com](https://nettwerk.com/news/paris-paloma-rallies-fans-voices-in-visceral-new-version-of-labour-the-cacophony-announces-u-s-tour?utm_source=openai))",
+            "sourceUrls": [
+              "https://nettwerk.com/news/paris-paloma-rallies-fans-voices-in-visceral-new-version-of-labour-the-cacophony-announces-u-s-tour",
+              "https://discover.ticketmaster.co.uk/interview/paris-paloma-interview-62286/"
+            ]
+          },
+          {
+            "text": "Dork’s profile of this specific version characterizes the singing as controlled fury. That description suggests anger held in focus rather than simply an unrestrained scream; it is a published characterization, not an independent listening assessment. ([readdork.com](https://readdork.com/track/paris-paloma-labour-the-cacophony-2024?utm_source=openai))",
+            "sourceUrls": [
+              "https://readdork.com/track/paris-paloma-labour-the-cacophony-2024"
+            ]
+          }
+        ],
+        "interpretation": "My interpretation is that the fan choir makes solidarity part of the song’s argument: an accusation voiced by one narrator is reinforced by people who recognize the experience. Its emotional weight therefore comes not only from anger, but from the transformation of isolation into shared refusal. This reading follows the documented purpose of the collaboration, rather than an independent assessment of the audio. ([1883magazine.com](https://1883magazine.com/paris-paloma/?utm_source=openai))",
+        "uncertainties": [
+          "The fan count differs across official sources: Nettwerk’s pre-release announcement says more than 100 voices, while the artist’s release page says more than 400. The latter is the release-page figure; the sources do not explain the difference.",
+          "Retrieved descriptions did not establish this version’s kick-drum/bass relationship, downbeat accents, syncopation, exact instruments, electronic motifs, reverb treatment or section-by-section instrumental dynamics.",
+          "Descriptions of percussive acoustic strumming and swirling vocals were found for the original “labour,” while broader reviews discuss the later Cacophony album. Those arrangement descriptions have not been transferred to this fan-choir recording.",
+          "No audio was independently auditioned; musical findings above are limited to attributed written evidence."
+        ],
+        "sources": [
+          {
+            "title": "Paris Paloma — LABOUR (the cacophony), official release page",
+            "url": "https://parispaloma.bandcamp.com/album/labour-the-cacophony"
+          },
+          {
+            "title": "Paris Paloma — LABOUR (the cacophony), official track and lyrics",
+            "url": "https://parispaloma.bandcamp.com/track/labour-the-cacophony"
+          },
+          {
+            "title": "Nettwerk — Paris Paloma Rallies Fans’ Voices in Visceral New Version",
+            "url": "https://nettwerk.com/news/paris-paloma-rallies-fans-voices-in-visceral-new-version-of-labour-the-cacophony-announces-u-s-tour"
+          },
+          {
+            "title": "1883 Magazine — Paris Paloma interview",
+            "url": "https://1883magazine.com/paris-paloma/"
+          },
+          {
+            "title": "Ticketmaster — Paris Paloma: Women shouldn’t have to be angry",
+            "url": "https://discover.ticketmaster.co.uk/interview/paris-paloma-interview-62286/"
+          },
+          {
+            "title": "Dork — LABOUR (the cacophony) track profile",
+            "url": "https://readdork.com/track/paris-paloma-labour-the-cacophony-2024"
+          },
+          {
+            "title": "LABOUR (the cacophony) — label-supplied YouTube recording credits",
+            "url": "https://www.youtube.com/watch?v=kJZ4lrEvzkw"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-16T12:25:27.839Z"
+    },
+    {
       "trackId": "4E63weMCaNZuGPEFMnuEi8",
       "title": "exes",
       "artists": "Tate McRae",
@@ -2114,6 +2774,128 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T05:39:37.245Z"
+    },
+    {
+      "trackId": "4pEU0NT64oiem9lDT7nuJn",
+      "title": "Running In Circles",
+      "artists": "Dead Poet Society",
+      "album": "FISSION",
+      "profileId": "intense",
+      "recordingKey": "d313ee57d7e2f56c7738b7134e3b5b6b435a3c617a2151ae5b78f67870abf0f0",
+      "analysis": {
+        "summary": "“Running In Circles” pairs an outwardly forceful, hook-driven rock arrangement with inward anxiety about authenticity and shame. Jack Underkofler identifies the subject as the mental struggle of being true to yourself; published descriptions emphasize a bass-and-percussion opening, active drum grooves, punchy melodies and increasingly forceful singing. The result is described as urgent and anthemic rather than subdued. ([rocksound.tv](https://rocksound.tv/features/dead-poet-society-fission-track-by-track))",
+        "facts": [
+          {
+            "text": "The FISSION recording credits Jack Underkofler with lead vocals and guitar, Jack Collins with guitar and background vocals, and Willard Goodroad with drums. Anton Delost and Benjamin Rice are credited as producers, with Delost also credited for mixing.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0Ov4PGV7zCM"
+            ]
+          },
+          {
+            "text": "The song appeared alongside “HURT” as a double single with a shared music video in September 2023, before its inclusion on FISSION.",
+            "sourceUrls": [
+              "https://www.onestowatch.com/en/blog/dead-poet-society-drop-poignant-double-single-running-in-circles-hurt-ahead-of-us-tour-the-noise"
+            ]
+          },
+          {
+            "text": "This research concerns the original band recording, not “Running In Circles (Stripped).” Spinefarm announced the latter on July 21, 2025: a piano-driven reimagining inspired by fan Marissa’s Instagram cover, subsequently recorded with Underkofler singing.",
+            "sourceUrls": [
+              "https://www.spinefarmrecords.com/575/news/dead-poet-society-share-running-in-circles-stripped"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "In Rock Sound’s artist-led track-by-track, Underkofler explains that the song concerns paranoid internal voices, difficulty remaining authentic, and the shame that follows acting against your true self.",
+            "sourceUrls": [
+              "https://rocksound.tv/features/dead-poet-society-fission-track-by-track"
+            ]
+          },
+          {
+            "text": "Bring the Noise interprets the lyric as a contrast between internal turmoil and an outward appearance of indifference or concealment. This is the reviewer’s reading, complementing the artist’s explanation rather than establishing a separate autobiographical event.",
+            "sourceUrls": [
+              "https://www.bringthenoiseuk.com/202401/reviews/music-reviews/album-review-dead-poet-society-fission"
+            ]
+          },
+          {
+            "text": "When the Horn Blows hears the song’s urgency as expressing an anxious desire to escape, connecting its anthemic presentation to its emotional subject.",
+            "sourceUrls": [
+              "https://whenthehornblows.com/content/2024/1/30/album-review-dead-poet-society-fission"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Opening and pulse: The Noise specifically describes the original single opening with steady percussion and bass beneath Underkofler’s entrance. For a movement-focused listener, these are the documented parts to follow for the opening’s grounded pulse; the article does not establish an exact kick-drum pattern or how tightly individual bass notes match it.",
+            "sourceUrls": [
+              "https://www.onestowatch.com/en/blog/dead-poet-society-drop-poignant-double-single-running-in-circles-hurt-ahead-of-us-tour-the-noise"
+            ]
+          },
+          {
+            "text": "Groove and accents: Bring the Noise singles out ambitious drum grooves, punchy melodies and substantial instrumental texture. In plain language, its account emphasizes rhythmic activity and strongly defined melodic gestures—not merely a heavy, uniform wash of sound.",
+            "sourceUrls": [
+              "https://www.bringthenoiseuk.com/202401/reviews/music-reviews/album-review-dead-poet-society-fission"
+            ]
+          },
+          {
+            "text": "Vocal force and build: The Noise reports that the track intensifies into a passage it calls the bridge, with Underkofler belting—singing with a stronger, projected attack. This supports a contrast between the established opening pulse and a later vocal surge, but not a complete section-by-section arrangement map.",
+            "sourceUrls": [
+              "https://www.onestowatch.com/en/blog/dead-poet-society-drop-poignant-double-single-running-in-circles-hurt-ahead-of-us-tour-the-noise"
+            ]
+          },
+          {
+            "text": "Instrumental and vocal personnel: Recording credits establish two guitarists, drums, lead vocals and background vocals. They confirm a supporting vocal contribution from Collins, but do not specify whether it consists of harmonies, doubled lines or responses, nor where those layers enter.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0Ov4PGV7zCM"
+            ]
+          },
+          {
+            "text": "Hooks and overall character: Bring the Noise compares the song specifically to early-to-mid-2000s Muse and The White Stripes, while When the Horn Blows calls it urgent, addictive and arena-ready. These are published aesthetic comparisons: useful pointers toward emphatic rock hooks and an expansive sing-along character, not proof of identical instrumentation or production techniques.",
+            "sourceUrls": [
+              "https://www.bringthenoiseuk.com/202401/reviews/music-reviews/album-review-dead-poet-society-fission",
+              "https://whenthehornblows.com/content/2024/1/30/album-review-dead-poet-society-fission"
+            ]
+          }
+        ],
+        "interpretation": "A useful movement-oriented reading is propulsion without escape: the documented steady low-end foundation and forceful melodic hooks suggest forward motion, while the artist’s explanation describes a mind trapped in self-questioning. The later vocal intensification can therefore be understood as emotional pressure pushing outward. This is an interpretation of the sourced descriptions and commentary, not a claim based on direct audio listening. ([onestowatch.com](https://www.onestowatch.com/en/blog/dead-poet-society-drop-poignant-double-single-running-in-circles-hurt-ahead-of-us-tour-the-noise))",
+        "uncertainties": [
+          "No direct audio listening was performed; sound descriptions are attributed to published accounts and recording credits.",
+          "Retrieved song-specific sources do not establish precise syncopation, offbeat accents, kick-and-bass alignment, guitar effects, electronic motifs, keyboard parts, reverb treatment or stereo placement.",
+          "Beyond the opening and reported later intensification, the sources do not document the full verse/chorus progression, instrumental breaks or ending.",
+          "Background vocals are credited, but their register, harmonic intervals, texture and placement are not documented.",
+          "The piano arrangement and fan-cover origin belong to the 2025 stripped recording and must not be transferred to the FISSION version. Likewise, album reviews’ descriptions of neighboring songs were not treated as descriptions of this track."
+        ],
+        "sources": [
+          {
+            "title": "Dead Poet Society, ‘FISSION’ | Track By Track — Rock Sound",
+            "url": "https://rocksound.tv/features/dead-poet-society-fission-track-by-track"
+          },
+          {
+            "title": "Dead Poet Society Drop Poignant Double Single “Running in Circles” + “HURT” — The Noise / Ones to Watch",
+            "url": "https://www.onestowatch.com/en/blog/dead-poet-society-drop-poignant-double-single-running-in-circles-hurt-ahead-of-us-tour-the-noise"
+          },
+          {
+            "title": "ALBUM REVIEW: Dead Poet Society – FISSION — Bring the Noise UK",
+            "url": "https://www.bringthenoiseuk.com/202401/reviews/music-reviews/album-review-dead-poet-society-fission"
+          },
+          {
+            "title": "Album Review: Dead Poet Society — ‘FISSION’ — When the Horn Blows",
+            "url": "https://whenthehornblows.com/content/2024/1/30/album-review-dead-poet-society-fission"
+          },
+          {
+            "title": "Running In Circles — PIAS-provided FISSION recording credits on YouTube",
+            "url": "https://www.youtube.com/watch?v=0Ov4PGV7zCM"
+          },
+          {
+            "title": "Dead Poet Society Share “Running In Circles (Stripped)” — Spinefarm Records",
+            "url": "https://www.spinefarmrecords.com/575/news/dead-poet-society-share-running-in-circles-stripped"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-16T12:27:49.779Z"
     },
     {
       "trackId": "4yZaGXHJ4b6ToBBAIdK25W",
@@ -2350,6 +3132,139 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T02:54:12.721Z"
+    },
+    {
+      "trackId": "5E0pS3sXgWdQZMKChqYXHE",
+      "title": "Basic Instinct",
+      "artists": "The Acid",
+      "album": "Liminal",
+      "profileId": "introspective",
+      "recordingKey": "00ca4dcd65534f1b4e043724b7012aedda7664ce28f7ae2a702db7338adf65da",
+      "analysis": {
+        "summary": "“Basic Instinct” combines intimate acoustic songwriting with restrained electronic rhythm, then pushes toward a rougher, distorted-guitar climax. Reviews of the Liminal recording emphasize an isolated kick drum, nylon-string guitar and closely doubled vocals: a sparse foundation whose eventual increase in weight offers a useful tension-and-release cue for movement. ([themusic.com.au](https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14))",
+        "facts": [
+          {
+            "text": "The recording appears as track eight on Liminal. The US album listing gives July 15, 2014 as the release date.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/liminal/883014508"
+            ]
+          },
+          {
+            "text": "The album-era group comprised RY X, Adam Freeland and Steve Nalepa. RY X described track creation as an equal collaboration rather than a fixed singer-and-producer partnership. ([thelineofbestfit.com](https://www.thelineofbestfit.com/new-music/introducing/introducing-the-acid-148207))",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/new-music/introducing/introducing-the-acid-148207"
+            ]
+          },
+          {
+            "text": "“Basic Instinct” originated in the band's debut-EP period. Nalepa recalled writing one song per day during the first four days together, followed by further development; RY X described the EP and album sessions as closely connected phases.",
+            "sourceUrls": [
+              "https://northerntransmissions.com/interview-steve-nalepa-acid/",
+              "https://www.thelineofbestfit.com/new-music/introducing/introducing-the-acid-148207"
+            ]
+          },
+          {
+            "text": "The music video was co-directed by RY X and Dugan O’Neal, with WIFE providing choreography, performance and costumes. The band said its concept began during their earliest studio days, inspired by Toby Burrows's Fallen photographs. ([nowness.com](https://www.nowness.com/story/the-acid-basic-instinct?utm_source=openai))",
+            "sourceUrls": [
+              "https://www.nowness.com/story/the-acid-basic-instinct"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "Pitchfork interprets the chorus's recurring breathing imagery as relief within an otherwise oppressive album atmosphere, describing this particular track as unusually direct and anxiety-laden. This is a critic's reading, not a confirmed autobiographical explanation from the writers. ([pitchfork.com](https://pitchfork.com/reviews/albums/19595-the-acid-liminal/?utm_source=openai))",
+            "sourceUrls": [
+              "https://pitchfork.com/reviews/albums/19595-the-acid-liminal/"
+            ]
+          },
+          {
+            "text": "RY X's account of the broader writing process emphasizes intimacy and subconscious expression: hooks and words could emerge spontaneously in the studio. He did not identify “Basic Instinct” specifically as one of the tracks whose initial vocal or lyrics remained unchanged.",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/new-music/introducing/introducing-the-acid-148207"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Pulse and space: The Music identifies an isolated kick drum among the track's essential elements. This supports hearing the low drum as an exposed rhythmic anchor rather than assuming a busy percussion groove; the review does not establish its exact beat pattern. ([themusic.com.au](https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14))",
+            "sourceUrls": [
+              "https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14"
+            ]
+          },
+          {
+            "text": "Acoustic texture: The Music specifies a nylon-string guitar melody, while The Skinny emphasizes subdued acoustic strumming. Together these descriptions identify a clearly articulated, organic guitar presence within the electronic setting.",
+            "sourceUrls": [
+              "https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14",
+              "https://www.theskinny.co.uk/music/reviews/albums/the-acid-liminal"
+            ]
+          },
+          {
+            "text": "Vocal intimacy: Apple Music specifically associates “Basic Instinct” with breathy singing and acoustic guitar. The Music describes double-tracked vocals—two closely aligned vocal recordings—that preserve unusually intimate mouth detail rather than presenting a large ensemble sound.",
+            "sourceUrls": [
+              "https://music.apple.com/us/album/liminal/883014508",
+              "https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14"
+            ]
+          },
+          {
+            "text": "Dynamic release: The Music describes an increasingly jagged, emotionally uncomfortable climax; Pitchfork identifies distorted guitar as its driving element. For movement, the supported distinction is between the sparse, intimate foundation and this rougher surge—not a documented timestamp or precisely mapped drop. ([themusic.com.au](https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14))",
+            "sourceUrls": [
+              "https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14",
+              "https://pitchfork.com/reviews/albums/19595-the-acid-liminal/"
+            ]
+          },
+          {
+            "text": "Additional early-version detail: The Line of Best Fit's February 2014 video review describes clap-like synth accents, repeated vocal phrases, layered acoustics and wordless vocal sounds. These observations concern the pre-album video presentation; identical editing or mastering on Liminal is not established.",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/new-music/song-of-the-day/the-acid-basic-instinct-146317"
+            ]
+          }
+        ],
+        "interpretation": "A cautious aesthetic reading is that the track turns vulnerability into pressure and then partial release: exposed voice and guitar suggest closeness, while the documented distorted climax makes that closeness feel less secure. A dancer might explore containment versus expansion rather than treating the song only as a steady groove. This is an interpretation of published descriptions, not a claim of direct listening. ([themusic.com.au](https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14))",
+        "uncertainties": [
+          "No retrieved artist statement explains this song's specific lyrical narrative or autobiographical subject.",
+          "Sources do not establish the bass part, its interaction with the kick, exact downbeats, syncopation, tempo or meter.",
+          "Track-specific evidence does not establish precise reverb settings, a complete verse/chorus arrangement map or the ending.",
+          "Early EP/video commentary is distinguished from album reviews; live-session and remix arrangements were not used to characterize this recording.",
+          "The findings summarize written evidence; no direct audio listening or measurement was performed."
+        ],
+        "sources": [
+          {
+            "title": "The Acid — Liminal: Apple Music album listing and editorial",
+            "url": "https://music.apple.com/us/album/liminal/883014508"
+          },
+          {
+            "title": "Introducing: The Acid — RY X interview",
+            "url": "https://www.thelineofbestfit.com/new-music/introducing/introducing-the-acid-148207"
+          },
+          {
+            "title": "Our interview with Steve Nalepa of The Acid",
+            "url": "https://northerntransmissions.com/interview-steve-nalepa-acid/"
+          },
+          {
+            "title": "The Acid: Basic Instinct — NOWNESS",
+            "url": "https://www.nowness.com/story/the-acid-basic-instinct"
+          },
+          {
+            "title": "Album Review: The Acid — Liminal — The Music",
+            "url": "https://themusic.com.au/reviews/the-acid-liminal-tyler-mcloughlan/BnEZGBsaHRw/30-06-14"
+          },
+          {
+            "title": "The Acid: Liminal — Pitchfork",
+            "url": "https://pitchfork.com/reviews/albums/19595-the-acid-liminal/"
+          },
+          {
+            "title": "The Acid — Liminal — The Skinny",
+            "url": "https://www.theskinny.co.uk/music/reviews/albums/the-acid-liminal"
+          },
+          {
+            "title": "Watch: The Acid — Basic Instinct — The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/new-music/song-of-the-day/the-acid-basic-instinct-146317"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-14T00:26:25.153Z"
     },
     {
       "trackId": "5N7Cdi5Te9E3rejjuyRwll",
@@ -3175,6 +4090,139 @@
       "completedAt": "2026-12-13T07:06:15.278Z"
     },
     {
+      "trackId": "7aKPErDLvieg4nJTWqCrNc",
+      "title": "Life's a Dream",
+      "artists": "Modest Mouse",
+      "album": "An Eraser And A Maze",
+      "profileId": "introspective",
+      "recordingKey": "c06fedc046cf78ffb3668335a7b8743b0d10c64309ca451f636e2520c2542cc7",
+      "analysis": {
+        "summary": "“Life’s a Dream” pairs circular lyrics about waking, sleeping and forgetting with a substantial guitar-driven arrangement. Published reviews emphasize interwoven guitar lines, booming drums, rumbling bass and a brief hollow-sounding percussion bridge. The emotional tension is between disorientation and reassurance: repeated assurances of companionship interrupt the cycle of uncertainty. These descriptions concern the album recording, not a live or acoustic version. ([ca.rollingstone.com](https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/))",
+        "facts": [
+          {
+            "text": "The recording credits name Isaac Brock, Russell Higbee, Ben Massarella and Simon O’Connor as composer-lyricists. Producers are Brock, Jacknife Lee and Suzy Shinn; Noel Heroux is credited with mixing and assistant production.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=eJG5lGGHVzs",
+              "https://www.qobuz.com/us-en/album/an-eraser-and-a-maze-modest-mouse/ndyn0u6e5fi1t"
+            ]
+          },
+          {
+            "text": "The Line of Best Fit reports that the track samples late musician and friend Sam Jayne. This supplies a specific connection to remembrance, although the review does not identify the sampled recording or explain its placement. ([thelineofbestfit.com](https://www.thelineofbestfit.com/albums/modest-mouse-an-eraser-and-a-maze-hosts-growing-pains))",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/albums/modest-mouse-an-eraser-and-a-maze-hosts-growing-pains"
+            ]
+          },
+          {
+            "text": "Brock directed the official video, with Zach Storer and Chris Raab as co-directors. In GQ’s account of the video-making period, Brock explains his preference for avoiding narratives that permanently fix a song’s meaning. That is useful context for preserving ambiguity, rather than treating the video as a definitive explanation.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0H-ZTUhDjy4",
+              "https://www.gq.com/story/isaac-brock-modest-mouse-feature"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The official lyrics repeatedly cycle through waking, returning to sleep and forgetting. Rather than developing a detailed story, they revisit nearly identical situations; repetition itself becomes part of the subject. This supports a reading about habit, uncertain awareness and days passing without resolution. ([youtube.com](https://www.youtube.com/watch?v=0H-ZTUhDjy4&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0H-ZTUhDjy4"
+            ]
+          },
+          {
+            "text": "Repeated assurances that the sleeper is not alone counter the imagery of forgetting. As an interpretation, this can feel comforting or faintly uncanny: the words promise company without specifying who or what accompanies the sleeper.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0H-ZTUhDjy4"
+            ]
+          },
+          {
+            "text": "Rolling Stone hears irony and self-persuasion in Brock’s delivery of the central idea, rather than uncomplicated dreaminess. Its reading places the song within the album’s broader contemplation of existence and mortality.",
+            "sourceUrls": [
+              "https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Guitar motion is the clearest recurring observation across reviews. Rolling Stone describes a lattice of guitars, while No Ripcord emphasizes winding, groove-oriented guitar lines. In plain language, the reported attraction is several guitar shapes weaving around one another rather than a single block of strumming—a useful listening focus for following motion across the heavier foundation. ([ca.rollingstone.com](https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/))",
+            "sourceUrls": [
+              "https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/",
+              "https://www.noripcord.com/modest-mouse-an-eraser-and-a-maze/"
+            ]
+          },
+          {
+            "text": "Rolling Stone specifically identifies booming drums and rumbling bass beneath the guitars. That description suggests low-end weight supporting the more mobile upper lines. Credits identify Damon Cox on drums, Russell Higbee on bass guitar and Ben Massarella on percussion, but do not establish an exact kick-and-bass pattern.",
+            "sourceUrls": [
+              "https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/",
+              "https://www.youtube.com/watch?v=eJG5lGGHVzs"
+            ]
+          },
+          {
+            "text": "The Line of Best Fit describes dry, chugging guitars: a relatively direct guitar texture with a persistent pushing quality, rather than a description of lush, reverberant wash. It also characterizes Brock’s vocal presence as commanding and bark-like. These are the reviewer’s listening impressions, not independently measured production properties. ([thelineofbestfit.com](https://www.thelineofbestfit.com/albums/modest-mouse-an-eraser-and-a-maze-hosts-growing-pains))",
+            "sourceUrls": [
+              "https://www.thelineofbestfit.com/albums/modest-mouse-an-eraser-and-a-maze-hosts-growing-pains"
+            ]
+          },
+          {
+            "text": "Lollipop identifies a short bridge distinguished by hollow-sounding percussion. This is the clearest retrieved evidence of an internal arrangement contrast: a localized change in texture, although the review gives neither its timing nor the precise instruments involved.",
+            "sourceUrls": [
+              "https://lollipopmagazine.com/2026/07/modest-mouse-an-eraser-and-a-maze-review/"
+            ]
+          },
+          {
+            "text": "Track-specific credits establish a broader palette beyond guitars, bass and drums: Mellotron, Wurlitzer, Farfisa, glockenspiel and concertina, with Jacknife Lee also supplying keyboards and background vocals. These credits document participation, not which color dominates or where each enters.",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=eJG5lGGHVzs",
+              "https://www.qobuz.com/us-en/album/an-eraser-and-a-maze-modest-mouse/ndyn0u6e5fi1t"
+            ]
+          }
+        ],
+        "interpretation": "A useful interpretation is circular thought carried by physical momentum: the words keep returning to the same uncertainty while the published descriptions emphasize winding guitars over a weighty rhythm section. For movement, that suggests attending separately to grounded weight and the guitar lines moving above it—not assuming every lyrical repetition requires the same gesture. This is an aesthetic inference from the documented lyrics and reviews, not an audio-listening report.",
+        "uncertainties": [
+          "No retrieved artist interview directly explains this song’s origin or confirms a single intended meaning.",
+          "The Sam Jayne sample is reported by The Line of Best Fit, but its source recording, duration and audible location were not established.",
+          "The sources do not establish tempo, meter, exact downbeat accents, syncopation, kick-and-bass alignment, or a detailed opening-to-ending arrangement map.",
+          "Credits establish background vocals and multiple keyboard colors, but not their prominence, specific phrasing, harmony layout or entrances. No audio was auditioned for this research."
+        ],
+        "sources": [
+          {
+            "title": "Modest Mouse — Life’s a Dream (Official): lyrics and video credits",
+            "url": "https://www.youtube.com/watch?v=0H-ZTUhDjy4"
+          },
+          {
+            "title": "Life’s a Dream — label-delivered recording credits",
+            "url": "https://www.youtube.com/watch?v=eJG5lGGHVzs"
+          },
+          {
+            "title": "Qobuz — An Eraser And A Maze: track credits",
+            "url": "https://www.qobuz.com/us-en/album/an-eraser-and-a-maze-modest-mouse/ndyn0u6e5fi1t"
+          },
+          {
+            "title": "Rolling Stone — Modest Mouse Have Some Good News and Some Bad News",
+            "url": "https://ca.rollingstone.com/music/music-features/modest-mouse-an-eraser-and-a-maze-review/"
+          },
+          {
+            "title": "The Line of Best Fit — An Eraser And A Maze hosts Modest Mouse’s growing pains",
+            "url": "https://www.thelineofbestfit.com/albums/modest-mouse-an-eraser-and-a-maze-hosts-growing-pains"
+          },
+          {
+            "title": "No Ripcord — Modest Mouse: An Eraser and A Maze",
+            "url": "https://www.noripcord.com/modest-mouse-an-eraser-and-a-maze/"
+          },
+          {
+            "title": "Lollipop Magazine — Modest Mouse: An Eraser and a Maze review",
+            "url": "https://lollipopmagazine.com/2026/07/modest-mouse-an-eraser-and-a-maze-review/"
+          },
+          {
+            "title": "GQ — Isaac Brock Is Still Trying to Grow Up",
+            "url": "https://www.gq.com/story/isaac-brock-modest-mouse-feature"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-14T00:25:18.612Z"
+    },
+    {
       "trackId": "7DkTneByAopqOjXFG6XlZK",
       "title": "No Room in Frame",
       "artists": "Death Cab for Cutie",
@@ -3430,6 +4478,116 @@
       "reasoning": "medium",
       "promptVersion": "song-research-v3-search-strategy",
       "completedAt": "2026-12-13T03:11:29.873Z"
+    },
+    {
+      "trackId": "7iO8C8WokR1folp9mPdN2t",
+      "title": "Come Around",
+      "artists": "M.I.A.,Timbaland",
+      "album": "Kala",
+      "profileId": "eccentric",
+      "recordingKey": "c2ad216d61c03ec400ac91f1ff6c0695775371430e00c5b37e86282f5f2c7553",
+      "analysis": {
+        "summary": "“Come Around” closes Kala with M.I.A. and Timbaland sharing vocals. Published descriptions point to a relatively relaxed, steady electronic groove and a strongly repetitive vocal hook: more of a rolling, chant-led finish than an explosive finale. Its lyrics juxtapose nightlife and flirtation with images of warfare, commerce and Indian identity. Sound & Vision characterized it as a hip-hop ballad, while other reviewers found the collaboration less adventurous than the surrounding album. ([soundandvision.com](https://www.soundandvision.com/content/cd-review-mia))",
+        "facts": [
+          {
+            "text": "The researched recording is the Kala album track featuring Timbaland, rather than a live, acoustic or remix version. The label-delivered recording lists Maya Arulpragasam, Timothy Clayton and Timothy Mosley as composer-lyricists, and Arulpragasam and Mosley as producers. ([youtube.com](https://www.youtube.com/watch?v=BCv3N8IEgGQ&utm_source=openai))",
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=BCv3N8IEgGQ"
+            ]
+          },
+          {
+            "text": "The collaboration sits within a larger project that changed direction: Oliver Wang’s Heat Rocks discussion explains that Timbaland was originally expected to produce much of Kala, but M.I.A.’s difficulty obtaining a U.S. visa helped redirect recording toward international travel and collaboration with Switch. This is album-making context, not a documented account of writing this particular song.",
+            "sourceUrls": [
+              "https://maximumfun.org/transcripts/heat-rocks/transcript-ep-102-lorraine-ali-on-m-i-a-s-kala-2007/"
+            ]
+          }
+        ],
+        "lyricsAndThemes": [
+          {
+            "text": "The lyric moves between ordinary club-night details—checking a coat, receiving messages and arranging a meeting—and references to air raids, military invasion, luxury goods and black markets. Reading these together suggests that pleasure and global violence occupy the same imaginative space; this is textual interpretation, not a confirmed statement of authorial intent. ([tone.tr](https://tone.tr/en/song/come-around))",
+            "sourceUrls": [
+              "https://tone.tr/en/song/come-around"
+            ]
+          },
+          {
+            "text": "M.I.A.’s verse invokes Indian identity through a mixture of glamour, sexual confidence and confrontational imagery. Timbaland’s verse shifts toward sexual pursuit and explicitly avoids romantic commitment. The contrast makes the song less a unified love duet than two differently framed performances of confidence.",
+            "sourceUrls": [
+              "https://tone.tr/en/song/come-around"
+            ]
+          },
+          {
+            "text": "The cultural imagery in Timbaland’s verse has drawn criticism. On Heat Rocks, Oliver Wang objects to its conflation of South Asian identity with Native American imagery. That is a documented critical response, rather than evidence of what either performer intended.",
+            "sourceUrls": [
+              "https://maximumfun.org/transcripts/heat-rocks/transcript-ep-102-lorraine-ali-on-m-i-a-s-kala-2007/"
+            ]
+          }
+        ],
+        "musicalQualities": [
+          {
+            "text": "Pulse and movement: the Heat Rocks transcript describes the Kala recording as a slower electronic dance song with a steady beat. For a dancer, that supports thinking in terms of sustained bounce and an even underlying pulse, rather than assuming a fast, constantly changing rhythmic attack. No exact drum pattern is established. ([maximumfun.org](https://maximumfun.org/transcripts/heat-rocks/transcript-ep-102-lorraine-ali-on-m-i-a-s-kala-2007/))",
+            "sourceUrls": [
+              "https://maximumfun.org/transcripts/heat-rocks/transcript-ep-102-lorraine-ali-on-m-i-a-s-kala-2007/"
+            ]
+          },
+          {
+            "text": "Vocal repetition is a central organizing feature. The lyric transcription repeatedly cycles short commands and wordless rhythmic syllables between the longer verses. These offer recurring vocal shapes to recognize and move with. Cornell’s contemporary Kala review also singles out the repetitive hook, although it evaluates that repetition negatively. ([tone.tr](https://tone.tr/en/song/come-around))",
+            "sourceUrls": [
+              "https://tone.tr/en/song/come-around",
+              "https://www.cornellsun.com/article/2007/09/record-review-m-i-a"
+            ]
+          },
+          {
+            "text": "Vocal organization: the transcription presents M.I.A.’s extended verse, returning refrain material, Timbaland’s verse and further refrain returns. This supports a description of alternating vocal spotlights anchored by recurring hooks, but does not establish simultaneous harmonies, vocal register or processing.",
+            "sourceUrls": [
+              "https://tone.tr/en/song/come-around"
+            ]
+          },
+          {
+            "text": "Overall energy: Brett Milano’s Sound & Vision review calls the Kala closer a hip-hop ballad and finds it less expansive than the rest of the record. This is useful evidence for its comparatively relaxed character, not proof of acoustic instrumentation or a conventional romantic-ballad arrangement.",
+            "sourceUrls": [
+              "https://www.soundandvision.com/content/cd-review-mia"
+            ]
+          }
+        ],
+        "interpretation": "A useful movement-oriented reading is repetition under pressure: the steady pulse and recurring vocal shapes provide continuity, while the words jump between social invitation, swagger and disturbing political imagery. The resulting tension can be understood as pleasure that never completely escapes the outside world. This is an interpretation of the documented lyrics and published descriptions, not a claim based on listening to the audio.",
+        "uncertainties": [
+          "No direct artist interview explaining this song’s writing session or intended meaning was located.",
+          "The retrieved sources do not securely establish the exact kick-and-bass relationship, percussion instruments, keyboard or guitar textures, reverb, distortion, stereo space, or detailed dynamic changes.",
+          "The lyric transcription supports broad vocal sequencing, but cannot verify the precise timing of entrances, overlaps, instrumental breaks or the ending.",
+          "Exclaim!’s April 2007 review describes the Shock Value UK bonus-track presentation, not explicitly the Kala master. Its descriptions of a swaying beat and bouncing rhymes were therefore not transferred to this recording.",
+          "Production-role listings vary across retrieved databases. The credits reported here follow the label-delivered recording rather than combining incompatible role assignments."
+        ],
+        "sources": [
+          {
+            "title": "Come Around — label-delivered recording and credits",
+            "url": "https://www.youtube.com/watch?v=BCv3N8IEgGQ"
+          },
+          {
+            "title": "Heat Rocks Ep. 102: Lorraine Ali on M.I.A.’s Kala — transcript",
+            "url": "https://maximumfun.org/transcripts/heat-rocks/transcript-ep-102-lorraine-ali-on-m-i-a-s-kala-2007/"
+          },
+          {
+            "title": "Come Around — lyric transcription",
+            "url": "https://tone.tr/en/song/come-around"
+          },
+          {
+            "title": "CD Review: M.I.A. — Sound & Vision",
+            "url": "https://www.soundandvision.com/content/cd-review-mia"
+          },
+          {
+            "title": "Record Review: M.I.A. — The Cornell Daily Sun",
+            "url": "https://www.cornellsun.com/article/2007/09/record-review-m-i-a"
+          },
+          {
+            "title": "Timbaland featuring M.I.A.: Come Around — Exclaim!",
+            "url": "https://exclaim.ca/music/article/timbaland-featuring_mia_come_around"
+          }
+        ]
+      },
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "promptVersion": "song-research-v3-search-strategy",
+      "completedAt": "2026-12-16T12:28:50.406Z"
     }
   ]
 }
